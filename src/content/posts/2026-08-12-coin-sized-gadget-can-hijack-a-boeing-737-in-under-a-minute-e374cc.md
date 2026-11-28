@@ -1,15 +1,17 @@
 ---
 title: "Coin‑Sized Gadget Can Hijack a Boeing 737 in Under a Minute"
 date: 2026-08-12T15:01:13.559Z
+modified_date: 2026-11-28T22:21:28.946Z
 tags: ["aviation","cybersecurity","hardware"]
 hero_image: "/hero/2026-08-12-coin-sized-gadget-can-hijack-a-boeing-737-in-under-a-minute-e374cc.jpg"
 hero_image_credit_name: "Markus Spiske"
 hero_image_credit_url: "https://www.pexels.com/@markusspiske"
 visual_keyword: "coin-sized device plugged into aircraft hatch"
 description: "Researchers demonstrated a pocket‑sized device that opens a plane hatch, plugs in, and redirects autopilot in 60 seconds, exposing a glaring physical security gap in aviation."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 A tiny metal box can take control of a Boeing 737 in less than a minute, and the proof is already on the public record.
 
@@ -42,3 +44,7 @@ Regulators have issued advisory notices reminding carriers to audit physical acc
 ## What to watch
 
 The next step will likely be a formal safety directive from the FAA or EASA that mandates physical‑access logging on commercial jets. Keep an eye on any upcoming rulemaking that requires aircraft manufacturers to embed tamper‑detect sensors in exterior panels. Also watch for litigation or insurance claims stemming from the Delta fake‑hotspot probe; a court ruling could set precedent for liability when a passenger’s device is used as an attack vector. The convergence of cheap hardware, open‑source hacking guides, and lax physical safeguards means the threat surface will keep expanding unless regulators and airlines act quickly.
+
+## Updates
+
+- **2026-11-28** — Police reportedly turn water cannons on protesters outside Meta offices in India ([source](https://www.theverge.com/tech/1045256/indian-police-reportedly-turn-water-cannons-on-protesters-outside-meta-offices))

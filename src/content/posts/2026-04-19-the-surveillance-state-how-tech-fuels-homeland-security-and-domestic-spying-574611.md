@@ -1,16 +1,17 @@
 ---
 title: "Inside the Surveillance State: Tech and Domestic Spying"
 date: 2026-04-19T16:32:36.394Z
-modified_date: 2026-09-28T19:07:02.321Z
+modified_date: 2026-11-28T22:22:37.340Z
 tags: ["surveillance","homeland security","tech","privacy"]
 hero_image: "/hero/2026-04-19-the-surveillance-state-how-tech-fuels-homeland-security-and-domestic-spying-574611.jpg"
 hero_image_credit_name: "Xayriddin Baxromxo'jayev"
 hero_image_credit_url: "https://www.pexels.com/@xayriddin"
 visual_keyword: "surveillance state"
 description: "Big tech companies are fueling the rise of Homeland Security and domestic surveillance, raising concerns about privacy and civil liberties."
-sources_count: 19
+sources_count: 20
 author: "lena-volkov"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ The next step in this debate is likely to be a renewed focus on reforming survei
 
 ## Updates
 
+- **2026-11-28** — What is the globe icon on your MacBook keyboard used for? ([source](https://www.engadget.com/2326040/what-is-macbook-keyboard-globe-icon/))
 - **2026-09-28** — Commonwealth Fusion Systems’ Brandon Sorbom and Helion’s David Kirtley on bringing fusion to the grid at TechCrunch Disrupt 2026 ([source](https://techcrunch.com/2026/09/28/commonwealth-fusion-systems-brandon-sorbom-and-helions-david-kirtley-on-bringing-fusion-to-the-grid-at-techcrunch-disrupt-2026/))
 - **2026-09-11** — John Ternus and Greg Joswiak reveal why now is the time for iPhone Duo ([source](https://9to5mac.com/2026/09/11/john-ternus-and-greg-joswiak-reveal-why-now-is-the-time-for-iphone-duo/))
 - **2026-08-25** — Sony phones in an update to the midrange Xperia 10 and slaps a sizable price hike on it ([source](https://www.engadget.com/2243639/sony-phones-in-an-update-to-the-midrange-xperia-10/))

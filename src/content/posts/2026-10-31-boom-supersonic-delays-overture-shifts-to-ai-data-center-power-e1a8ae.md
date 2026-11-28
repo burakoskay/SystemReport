@@ -1,18 +1,20 @@
 ---
 title: "Boom Supersonic Delays Overture, Shifts to AI Data Center Power"
 date: 2026-10-31T14:22:25.069Z
+modified_date: 2026-11-28T22:21:19.036Z
 tags: ["boom","supersonic","ai data centers"]
 hero_image: "/hero/2026-10-31-boom-supersonic-delays-overture-shifts-to-ai-data-center-power-e1a8ae.jpg"
 hero_image_credit_name: "Hümeyra"
 hero_image_credit_url: "https://www.pexels.com/@humeyra-689599688"
 visual_keyword: "silhouette of a sleek supersonic jet over clouds with a data center tower in the background"
 description: "Boom Supersonic pushes back Overture’s launch and abandons a data‑center power contract, exposing the strain between supersonic dreams and AI compute demand."
-sources_count: 5
-author: "maya-chen"
+sources_count: 6
 audio_path: "/audio/2026-10-31-boom-supersonic-delays-overture-shifts-to-ai-data-center-power-e1a8ae.mp3"
 audio_bytes: 589157
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Boom pivots from passenger jet to AI power
 Boom Supersonic announced that Overture, its 65‑seat Mach‑2 passenger jet, will miss its 2029 entry‑into‑service target. The company also confirmed that its nascent data‑center power subsidiary lost a major customer this quarter. The two setbacks arrived together, forcing a strategic rethink.
@@ -38,3 +40,7 @@ Meanwhile, AI‑focused power providers like Green Revolution and FlexEnergy hav
 
 ## What to watch
 Track Boom’s next earnings release for an updated Overture timeline and any new data‑center client announcements. Pay attention to FAA certification filings, which will reveal whether the noise‑abatement redesign passes regulatory thresholds. Finally, monitor hyperscale operators’ procurement notices for alternative turbine solutions, as a shift there could signal a broader industry move away from aviation‑derived power tech.
+
+## Updates
+
+- **2026-11-28** — You can save $20 on Nimble’s splittable 10,000mAh power bank right now ([source](https://www.theverge.com/gadgets/1044906/nimble-sharepower-portable-charger-black-friday-2026-deal-sale))

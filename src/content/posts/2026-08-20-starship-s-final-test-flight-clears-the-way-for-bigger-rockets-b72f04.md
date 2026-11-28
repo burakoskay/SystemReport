@@ -1,15 +1,17 @@
 ---
 title: "Starship's final test flight clears the way for bigger rockets"
 date: 2026-08-20T01:15:18.539Z
+modified_date: 2026-11-28T22:21:09.285Z
 tags: ["space","starship","nasa","satellite-junk","spaceflight"]
 hero_image: "/hero/2026-08-20-starship-s-final-test-flight-clears-the-way-for-bigger-rockets-b72f04.jpg"
 hero_image_credit_name: "SpaceX"
 hero_image_credit_url: "https://www.pexels.com/@spacex"
 visual_keyword: "SpaceX Starship rocket launching against a sunset sky at Starbase Texas"
 description: "SpaceX’s Oct 13 Starship test ends Version 2, NASA rescues stranded ISS crew, and researchers warn megaconstellations could thin Earth’s magnetosphere."
-sources_count: 4
+sources_count: 5
 author: "sam-whitfield"
 ---
+
 
 ## Starship’s swan song
 
@@ -38,3 +40,7 @@ Solter‑Hunt estimates that between 500 000 and 1 million private satellite
 ## What to watch
 
 SpaceX plans to fly the larger Version 3 Starship in 2025, with a full orbital test expected before the end of the decade. NASA’s next crewed launch will follow Crew‑10, while the agency reviews re‑entry monitoring standards in light of the dust hypothesis. Tracking those launches and any policy shifts on satellite deorbiting will reveal whether the industry can keep both its ambitions and the planet’s shield intact.
+
+## Updates
+
+- **2026-11-28** — People are pissed about Shrek 5’s new look ([source](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look))
