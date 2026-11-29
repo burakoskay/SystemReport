@@ -1,19 +1,20 @@
 ---
 title: "Apple Music Tiers May Soon Get an Overhaul"
 date: 2026-05-30T06:52:47.199Z
-modified_date: 2026-11-08T08:27:51.226Z
+modified_date: 2026-11-29T22:26:44.327Z
 tags: ["Apple Music","music streaming","subscription tiers"]
 hero_image: "/hero/2026-05-30-apple-music-tiers-may-soon-get-an-overhaul-1b96d0.jpg"
 hero_image_credit_name: "Filipe Alves"
 hero_image_credit_url: "https://www.pexels.com/@filipe-alves-3413871"
 visual_keyword: "Apple Music logo"
 description: "Apple Music may introduce new subscription tiers based on strings found in the Android app beta."
-sources_count: 6
+sources_count: 7
 audio_path: "/audio/2026-05-30-apple-music-tiers-may-soon-get-an-overhaul-1b96d0.mp3"
 audio_bytes: 576201
 author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -67,6 +68,7 @@ In conclusion, Apple's potential introduction of new subscription tiers marks a 
 
 ## Updates
 
+- **2026-11-29** — Give your old iPad new purpose as a home video call station ([source](https://www.engadget.com/2326685/give-old-ipad-new-purpose-home-video-call-station/))
 - **2026-11-08** — Syncing Apple Music across your devices is easier than you think ([source](https://www.engadget.com/2307469/how-to-sync-apple-music-across-devices/))
 - **2026-10-26** — Some seven years later, the iTunes Store is making an unlikely come-back ([source](https://9to5mac.com/2026/10/26/some-27-years-later-the-itunes-store-is-making-an-unlikely-come-back/))
 - **2026-10-21** — The new human-crafted Apple Music brand matters in an AI world ([source](https://arstechnica.com/culture/2026/10/the-new-human-crafted-apple-music-brand-matters-in-an-ai-world/))

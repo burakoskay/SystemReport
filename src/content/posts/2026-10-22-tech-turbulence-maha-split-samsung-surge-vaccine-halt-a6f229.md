@@ -1,19 +1,20 @@
 ---
 title: "Tech Turbulence – MAHA Split, Samsung Surge, Vaccine Halt"
 date: 2026-10-22T23:04:01.314Z
-modified_date: 2026-11-23T02:09:36.205Z
+modified_date: 2026-11-29T22:26:50.324Z
 tags: ["tech","policy","consumer","privacy"]
 hero_image: "/hero/2026-10-22-tech-turbulence-maha-split-samsung-surge-vaccine-halt-a6f229.jpg"
 hero_image_credit_name: "Thirdman"
 hero_image_credit_url: "https://www.pexels.com/@thirdman"
 visual_keyword: "collage of foldable phone, vaccine vial, music streaming app, political rally"
 description: "MAHA leader quits, Samsung foldable interest spikes after iPhone Duo, US infant vaccine trial canceled, and Spotify adds QR verification to its Family plan."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-10-22-tech-turbulence-maha-split-samsung-surge-vaccine-halt-a6f229.mp3"
 audio_bytes: 618832
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 The tech world woke to a cascade of setbacks, from a political health group’s leadership loss to a sudden surge in foldable phone searches, a halted infant vaccine trial, and a new Spotify family verification hurdle. Ars Technica reported that the Make America Healthy Again movement lost its leader, Samsung foldable interest spiked after Apple’s iPhone Duo reveal, the US‑backed vaccine trial on babies was canceled last week, and Spotify rolled out a QR‑code check for Family plan members.
@@ -64,6 +65,7 @@ The convergence of political, consumer, and regulatory turbulence highlights how
 
 ## Updates
 
+- **2026-11-29** — Starlink was reportedly used in Iran's drone attacks against the US ([source](https://www.engadget.com/2330294/starlink-was-reportedly-used-in-irans-drone-attacks-against-the-us/))
 - **2026-11-23** — I joined the NTP Pool, but not with my Stratum 1 Pi ([source](https://www.jeffgeerling.com/blog/2026/i-joined-the-ntp-pool/))
 
 [^1]: [cristinaiglesias.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGAz0CvwKI8wyLbU1tLoPB3R5vQp_aVGNO0orMyjDl9h5KilTnxmbZO1O5AA4Abyzs_Y97PPz8ZDRjJlK39wA0MUZqtSrWzIk4lIDcbXnFZWoUY3u3Pq0QiUQLxtCwekJPoMrkeLFGTi1GSWxR0hJG0zZ83oCPA2l1I_g49QnQPmbJJlEdnrGus2jWJnOHqsXBah4ITk9-OkWlmifTnT-3ETOwJnAZ79YfLCRJmVeepTgFtJnelBly1xYIh-jODhMQOkxXCTRT5SuYsjoE=)

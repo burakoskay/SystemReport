@@ -1,16 +1,17 @@
 ---
 title: "Nonprofit Hospitals' Billions in Consulting Fees Raise Questions"
 date: 2026-05-08T06:07:40.947Z
-modified_date: 2026-11-27T22:28:26.800Z
+modified_date: 2026-11-29T22:26:06.883Z
 tags: ["Nonprofit Hospitals","Consulting Fees","Healthcare Industry"]
 hero_image: "/hero/2026-05-08-nonprofit-hospitals-billions-in-consulting-fees-raise-questions-a0a25c.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "Healthcare"
 description: "Hospitals spend billions on consultants with unclear impact"
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -40,6 +41,7 @@ The future of healthcare consulting is likely to be shaped by the evolving needs
 
 ## Updates
 
+- **2026-11-29** — The 31+ Very Best Amazon Black Friday Deals (2026): Up to 50% Off ([source](https://www.wired.com/story/amazon-black-friday-deals-11-29-2026/))
 - **2026-11-27** — The 24 Very Best Amazon Black Friday Deals (2026): Up to 60% Off ([source](https://www.wired.com/story/amazon-black-friday-deals-11-27-2026/))
 - **2026-11-07** — The 10 Best Early Black Friday Headphone Deals (2026) ([source](https://www.wired.com/story/best-early-black-friday-headphone-deals-11-6-26/))
 - **2026-09-08** — The best things I saw at IFA 2026 ([source](https://www.engadget.com/2252471/best-of-ifa-2026/))

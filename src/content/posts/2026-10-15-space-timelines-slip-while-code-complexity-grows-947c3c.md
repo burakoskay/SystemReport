@@ -1,19 +1,20 @@
 ---
 title: "Space Timelines Slip While Code Complexity Grows"
 date: 2026-10-15T19:45:31.400Z
-modified_date: 2026-10-30T07:58:44.098Z
+modified_date: 2026-11-29T22:26:19.446Z
 tags: ["space","software","nasa","rocketlab","async"]
 hero_image: "/hero/2026-10-15-space-timelines-slip-while-code-complexity-grows-947c3c.jpg"
 hero_image_credit_name: "Fabio Mariano"
 hero_image_credit_url: "https://www.pexels.com/@fabio-mariano-2406887"
 visual_keyword: "lunar module orbiting moon with stars background"
 description: "NASA’s Artemis III rehearsal, Rocket Lab’s Neutron delay, and the tangled async/await landscape reveal how progress in space and software is often slower than hype."
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-10-15-space-timelines-slip-while-code-complexity-grows-947c3c.mp3"
 audio_bytes: 571186
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Artemis III is a dress rehearsal, not a landing
@@ -48,4 +49,5 @@ Track NASA’s Artemis IV launch window, which will attempt the first lunar su
 
 ## Updates
 
+- **2026-11-29** — Lip Critic’s Theft World is a thrilling blast of electro-punk ([source](https://www.theverge.com/entertainment/1045986/lip-critic-theft-world-review))
 - **2026-10-30** — El Niño is flooding California's coasts with the highest tides to come ([source](https://gizmodo.com/el-nino-is-already-flooding-californias-coasts-and-the-years-highest-tides-havent-arrived-2000832574))
