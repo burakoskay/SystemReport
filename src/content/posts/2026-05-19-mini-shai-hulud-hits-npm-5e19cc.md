@@ -1,16 +1,17 @@
 ---
 title: "Mini Shai-Hulud Hits npm"
 date: 2026-05-19T15:36:03.151Z
-modified_date: 2026-11-26T20:51:47.120Z
+modified_date: 2026-11-29T05:01:44.635Z
 tags: ["npm","supply chain attack","open source software"]
 hero_image: "/hero/2026-05-19-mini-shai-hulud-hits-npm-5e19cc.jpg"
 hero_image_credit_name: "Miguel Á. Padriñán"
 hero_image_credit_url: "https://www.pexels.com/@padrinan"
 visual_keyword: "npm"
 description: "Hackers compromise dozens of popular open source packages in ongoing supply chain attack"
-sources_count: 10
+sources_count: 11
 author: "priya-raman"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ The Mini Shai-Hulud campaign is a significant threat to the security of open sou
 
 ## Updates
 
+- **2026-11-29** — The importance of understanding what the fuck is going on ([source](https://blog.jsbarretto.com/post/understanding))
 - **2026-11-26** — Check out this beautiful wallpaper to celebrate the opening of the latest Apple Store ([source](https://9to5mac.com/2026/11/26/check-out-this-beautiful-wallpaper-to-celebrate-the-opening-of-the-latest-apple-store/))
 - **2026-09-09** — Understanding the recent DDoS attack against Read the Docs ([source](https://about.readthedocs.com/blog/2026/09/2026-ddos-attack/))
 - **2026-05-27** — Did the Pope use AI to write about the dangers of AI? ([source](https://www.theverge.com/ai-artificial-intelligence/937801/pope-leo-xiv-magnifica-humanitas-ai-pangram))

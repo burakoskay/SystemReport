@@ -1,15 +1,17 @@
 ---
 title: "Deep Discounts Hit Tempo, HBO Max, Norton, Lenovo"
 date: 2026-05-19T07:58:31.506Z
+modified_date: 2026-11-29T05:01:52.444Z
 tags: ["consumer tech","discounts","marketing strategy"]
 hero_image: "/hero/2026-05-19-deep-discounts-hit-tempo-hbo-max-norton-lenovo-90d6ee.jpg"
 hero_image_credit_name: "Max Fischer"
 hero_image_credit_url: "https://www.pexels.com/@max-fischer"
 visual_keyword: "discounts"
 description: "WIRED finds steep discounts on meals, streaming, security, and hardware, changing how consumers budget essentials."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 
 Tempo is offering 60% off high-protein, ready-to-heat meals. HBO Max has a 50% off promotion. Norton is offering up to 58% off security suites. Lenovo has multiple coupon codes for May 2026.
@@ -77,3 +79,7 @@ Lenovo's May 2026 coupon rollout has provided discounts on ThinkPads, Yoga lapto
 The deep discounts offered by Tempo, HBO Max, Norton, and Lenovo are changing the way consumers budget essentials. The discounts have an immediate benefit for consumers, but the long-term impact remains to be seen. The success of these promotions will depend on various factors, including the target audience, the discount amount, and the duration of the promotion. Companies will need to carefully analyze the data and adjust their strategies accordingly.
 
 The trend of deep discounts in consumer tech products and services is likely to continue. Companies will use discounts to drive sales, increase customer loyalty, and gain a competitive edge. The downstream implications of these discounts will be significant, leading to increased competition and innovation in the tech industry.
+
+## Updates
+
+- **2026-11-29** — Show HN: I made a tiny live replica of SFO ([source](https://tinysfo.com/))
