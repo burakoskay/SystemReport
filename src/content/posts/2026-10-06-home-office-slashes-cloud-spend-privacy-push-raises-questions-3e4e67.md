@@ -1,15 +1,17 @@
 ---
 title: "Home Office slashes cloud spend, privacy push raises questions"
 date: 2026-10-06T08:41:40.826Z
+modified_date: 2026-11-29T14:55:09.639Z
 tags: ["home office","cloud cost","facial recognition","government tech"]
 hero_image: "/hero/2026-10-06-home-office-slashes-cloud-spend-privacy-push-raises-questions-3e4e67.jpg"
 hero_image_credit_name: "Christina Morillo"
 hero_image_credit_url: "https://www.pexels.com/@divinetechygirl"
 visual_keyword: "government server racks with cloud icons and facial recognition camera overlay"
 description: "The Home Office’s Immigration Technology team cut cloud bills by 40% using spot instances and automated shutdowns, while a secret facial‑recognition push sparks privacy concerns."
-sources_count: 5
+sources_count: 6
 author: "maya-chen"
 ---
+
 
 ## Cloud Cost Cut by Immigration Technology
 
@@ -40,3 +42,7 @@ Civil‑rights group Big Brother Watch’s advocacy manager Mark Johnson called 
 The next ICO response will reveal whether the regulator will tolerate a government‑backed rollout of Facewatch cameras. Watch for any formal letter, public statement, or ruling that clarifies the regulator’s stance on private facial‑recognition in retail.
 
 On the cloud side, the Immigration Technology team plans to publish quarterly metrics on its ongoing optimisation. Tracking whether the promised additional 20% savings materialise will indicate how far cost discipline can stretch across a large, mission‑critical government codebase.
+
+## Updates
+
+- **2026-11-29** — The AO3 outage that threw the fanfic world into chaos ([source](https://www.theverge.com/column/1042107/ao3-outage-fanfic))

@@ -1,19 +1,20 @@
 ---
 title: "AI YouTube Show Hits Theaters"
 date: 2026-06-02T21:04:49.048Z
-modified_date: 2026-11-20T18:16:30.052Z
+modified_date: 2026-11-29T14:54:53.097Z
 tags: ["AI","YouTube","Theaters"]
 hero_image: "/hero/2026-06-02-ai-youtube-show-hits-theaters-505655.jpg"
 hero_image_credit_name: "Denys Gromov"
 hero_image_credit_url: "https://www.pexels.com/@jdgromov"
 visual_keyword: "The Amazing Digital Circus"
 description: "The Amazing Digital Circus finale expands to 4,000 theaters before YouTube release."
-sources_count: 6
+sources_count: 7
 audio_path: "/audio/2026-06-02-ai-youtube-show-hits-theaters-505655.mp3"
 audio_bytes: 590412
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -63,6 +64,7 @@ The Amazing Digital Circus's leap to theaters is a significant test of the power
 
 ## Updates
 
+- **2026-11-29** — The tech blogger’s portable espresso grinder of choice is on sale ([source](https://www.theverge.com/gadgets/1045326/outin-fino-portable-espresso-grinder-cyber-monday-2026))
 - **2026-11-20** — Regular Tech Bros Are Worried About Honeypots ([source](https://www.wired.com/story/regular-tech-bros-are-worried-about-honeypots/))
 - **2026-10-19** — JB Pritzker thinks AI could help us live to 100 — or threaten us like nukes ([source](https://www.theverge.com/podcast/1012839/pritzker-ai-privacy-data-centers-flock-congress-laws))
 - **2026-09-18** — It Still Feels Like Summer in Parts of the US. Blame El Niño ([source](https://www.wired.com/story/september-feels-like-summer-blame-el-nino/))

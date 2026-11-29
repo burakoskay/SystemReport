@@ -1,19 +1,20 @@
 ---
 title: "Legacy's NFT Collapse Exposes Developer Risks"
 date: 2026-04-27T12:19:09.718Z
-modified_date: 2026-11-28T14:55:14.407Z
+modified_date: 2026-11-29T14:54:20.945Z
 tags: ["NFT","software patents","play-to-earn games"]
 hero_image: "/hero/2026-04-27-legacy-s-nft-collapse-exposes-developer-risks-7698c5.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "NFT"
 description: "Peter Molyneux's Legacy game lost millions, leaving players with worthless NFTs and raising concerns about software patents."
-sources_count: 15
+sources_count: 16
 audio_path: "/audio/2026-04-27-legacy-s-nft-collapse-exposes-developer-risks-7698c5.mp3"
 audio_bytes: 587068
 author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -63,6 +64,7 @@ In conclusion, the collapse of Legacy serves as a reminder of the risks and chal
 
 ## Updates
 
+- **2026-11-29** — I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max ([source](https://www.wired.com/story/black-friday-streaming-deals-11-29-2026/))
 - **2026-11-28** — I Found the Best Black Friday Streaming Deals (2026): Apple TV, Disney, HBO Max ([source](https://www.wired.com/story/black-friday-streaming-deals-11-28-2026/))
 - **2026-10-06** — Bluesky wants to give you your own domain on the open web ([source](https://techcrunch.com/2026/10/06/bluesky-wants-to-give-you-your-own-domain-on-the-open-web/))
 - **2026-09-14** — TIFF 2026: The latest movie reviews from Toronto ([source](https://www.theverge.com/entertainment/994834/tiff-2026-movie-reviews))
