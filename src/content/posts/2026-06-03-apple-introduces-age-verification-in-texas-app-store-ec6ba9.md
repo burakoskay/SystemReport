@@ -1,18 +1,20 @@
 ---
 title: "Apple Introduces Age Verification in Texas App Store"
 date: 2026-06-03T23:49:29.204Z
+modified_date: 2026-11-30T18:03:36.781Z
 tags: ["Apple","age verification","Texas App Store"]
 hero_image: "/hero/2026-06-03-apple-introduces-age-verification-in-texas-app-store-ec6ba9.jpg"
 hero_image_credit_name: "Nataliya Vaitkevich"
 hero_image_credit_url: "https://www.pexels.com/@n-voitkevich"
 visual_keyword: "age verification"
 description: "Apple verifies age for new Texas accounts"
-sources_count: 2
-author: "ryan-tanaka"
+sources_count: 3
 audio_path: "/audio/2026-06-03-apple-introduces-age-verification-in-texas-app-store-ec6ba9.mp3"
 audio_bytes: 592502
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Age Verification Hits Texas
 Apple starts age verification in the Texas App Store on June 4th, following a federal appeals court decision allowing Texas' App Store Accountability Act to take effect.
@@ -39,3 +41,7 @@ The Texas App Store Accountability Act is not the first law to regulate app use 
 App developers will need to adapt to the new regulations in Texas, which may involve implementing age-restricted content and obtaining parental consent for minors. This could be a significant challenge for developers, particularly those who cater to younger audiences.
 ## Future of App Regulation
 The introduction of age verification in the Texas App Store is likely to be followed by similar laws in other states and countries. This could lead to a shift in how app stores operate, with increased scrutiny of app usage and potentially limited access to certain apps for minors.
+
+## Updates
+
+- **2026-11-30** — Spotify confirms Wrapped 2026 ‘drops soon,’ probably this week ([source](https://9to5google.com/2026/11/30/spotify-confirms-wrapped-2026-drops-soon-probably-this-week/))

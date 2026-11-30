@@ -1,19 +1,20 @@
 {
   "groq:llama-3.3-70b-versatile": {
-    "consecutive_failures": 136,
+    "consecutive_failures": 186,
     "last_error": "Groq 404: {\"error\":{\"message\":\"The model `llama-3.3-70b-versatile` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
-    "last_failure": "2026-11-30T05:43:08.338Z"
+    "last_failure": "2026-11-30T18:32:33.313Z"
   },
   "groq:meta-llama/llama-4-scout-17b-16e-instruct": {
-    "consecutive_failures": 175,
+    "consecutive_failures": 227,
     "last_error": "Groq 404: {\"error\":{\"message\":\"The model `meta-llama/llama-4-scout-17b-16e-instruct` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
-    "last_failure": "2026-11-30T05:43:08.425Z"
+    "last_failure": "2026-11-30T18:32:33.393Z"
   },
   "cloudflare:@cf/meta/llama-3.3-70b-instruct-fp8-fast": {
-    "consecutive_failures": 0,
-    "last_error": "Cloudflare 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (c35dfadf-84c7-445b-84d3-22c4843719a5)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[",
-    "last_failure": "2026-11-29T22:27:03.119Z",
-    "last_success": "2026-11-30T05:43:18.203Z"
+    "consecutive_failures": 1,
+    "last_error": "Cloudflare 429: {\"errors\":[{\"message\":\"AiError: AiError: you have used up your daily free allocation of 10,000 neurons, please upgrade to Cloudflare's Workers Paid plan if you would like to continue usage. (27f4619f-c8b1-4a76-a70c-0fd10a568a85)\",\"code\":4006}],\"success\":false,\"result\":{},\"messages\":[",
+    "last_failure": "2026-11-30T18:32:15.893Z",
+    "last_success": "2026-11-30T18:32:06.422Z",
+    "cooldown_until": "2026-11-30T18:42:15.549Z"
   },
   "gemini:gemini-2.5-flash": {
     "last_success": "2026-11-21T23:04:59.885Z",
@@ -23,38 +24,38 @@
     "cooldown_until": "2026-12-21T23:05:11.634Z"
   },
   "groq:qwen/qwen3-32b": {
-    "consecutive_failures": 9,
+    "consecutive_failures": 11,
     "last_error": "Groq 404: {\"error\":{\"message\":\"The model `qwen/qwen3-32b` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
-    "last_failure": "2026-11-29T22:27:23.842Z"
+    "last_failure": "2026-11-30T18:16:58.525Z"
   },
   "cloudflare:@cf/meta/llama-3.1-8b-instruct": {
-    "consecutive_failures": 3,
-    "last_error": "Cloudflare 410: {\"errors\":[{\"message\":\"AiError: Model has been deprecated: @cf/meta/infire-llama-3.1-8b-instruct was deprecated on 2026-05-30. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (8534573d-1c59-4bf9-a064-7e870a24b3bb)\",\"code\":5028}],\"success\":",
-    "last_failure": "2026-11-21T23:05:00.043Z"
+    "consecutive_failures": 5,
+    "last_error": "Cloudflare 410: {\"errors\":[{\"message\":\"AiError: Model has been deprecated: @cf/meta/infire-llama-3.1-8b-instruct was deprecated on 2026-05-30. See the model catalog for alternatives: https://developers.cloudflare.com/workers-ai/models/ (fcd7fca6-5f82-4f54-92a7-731baeb4a56a)\",\"code\":5028}],\"success\":",
+    "last_failure": "2026-11-30T18:16:58.439Z"
   },
   "groq:openai/gpt-oss-20b": {
     "last_success": "2026-11-21T23:05:00.901Z",
     "consecutive_failures": 0
   },
   "groq:openai/gpt-oss-120b": {
-    "last_success": "2026-11-29T15:01:44.760Z",
+    "last_success": "2026-11-30T18:25:13.313Z",
     "consecutive_failures": 1,
-    "last_error": "Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kpb9rjadf9rbvhqydpeaxq17` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5976, Requested 4458. Please try again in 18.255s. Need more tokens? Upgrade to Dev Tier today at h",
-    "last_failure": "2026-11-29T15:01:44.789Z",
-    "cooldown_until": "2026-11-29T15:11:44.763Z"
+    "last_error": "Groq 429: {\"error\":{\"message\":\"Rate limit reached for model `openai/gpt-oss-120b` in organization `org_01kpb9rjadf9rbvhqydpeaxq17` service tier `on_demand` on tokens per minute (TPM): Limit 8000, Used 5430, Requested 4398. Please try again in 13.71s. Need more tokens? Upgrade to Dev Tier today at ht",
+    "last_failure": "2026-11-30T18:28:40.372Z",
+    "cooldown_until": "2026-11-30T18:38:40.270Z"
   },
   "groq:llama-3.1-8b-instant": {
-    "consecutive_failures": 28,
+    "consecutive_failures": 33,
     "last_error": "Groq 404: {\"error\":{\"message\":\"The model `llama-3.1-8b-instant` does not exist or you do not have access to it.\",\"type\":\"invalid_request_error\",\"code\":\"model_not_found\"}}\n",
-    "last_failure": "2026-11-29T22:28:32.497Z"
+    "last_failure": "2026-11-30T18:32:33.478Z"
   },
   "gemini:gemini-2.5-flash-lite": {
-    "consecutive_failures": 1,
+    "consecutive_failures": 3,
     "last_error": "{\"error\":{\"code\":404,\"message\":\"This model models/gemini-2.5-flash-lite is no longer available to new users. Please update your code to use models/gemini-3.5-flash-lite for the latest features and improvements. We recommend you to use the Interactions API (https://aistudio.google.com/docs/get-starte",
-    "last_failure": "2026-11-21T23:02:12.039Z"
+    "last_failure": "2026-11-30T18:16:58.610Z"
   },
   "cloudflare:@cf/qwen/qwen2.5-coder-32b-instruct": {
-    "last_success": "2026-11-29T15:02:35.266Z",
+    "last_success": "2026-11-30T18:31:48.225Z",
     "consecutive_failures": 0
   }
 }

@@ -1,19 +1,20 @@
 ---
 title: "Spotify's Party of the Year(s) Recaps Your Music History"
 date: 2026-05-12T14:36:21.113Z
-modified_date: 2026-10-09T22:08:01.280Z
+modified_date: 2026-11-30T18:03:06.748Z
 tags: ["Spotify","Music Streaming","Personalization"]
 hero_image: "/hero/2026-05-12-spotify-s-party-of-the-year-s-recaps-your-music-history-db5e2b.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "Spotify Party of the Year(s)"
 description: "Spotify launches feature to recap entire music streaming history"
-sources_count: 3
+sources_count: 4
 audio_path: "/audio/2026-05-12-spotify-s-party-of-the-year-s-recaps-your-music-history-db5e2b.mp3"
 audio_bytes: 566588
 author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Introduction to Spotify's Party of the Year(s)
@@ -51,4 +52,5 @@ As Spotify continues to develop and refine the Party of the Year(s) feature, we 
 
 ## Updates
 
+- **2026-11-30** — Apple Music Replay 2026 arrives with a look at your entire listening history ([source](https://www.theverge.com/tech/1046601/apple-music-replay-2026-all-time))
 - **2026-10-09** — Pixelated 120: The definitive Pixel tier list ([source](https://9to5google.com/2026/10/09/pixelated-120-the-definitive-pixel-tier-list/))

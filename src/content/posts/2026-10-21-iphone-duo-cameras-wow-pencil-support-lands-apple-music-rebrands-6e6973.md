@@ -1,15 +1,17 @@
 ---
 title: "iPhone Duo cameras wow Pencil support lands Apple Music rebrands"
 date: 2026-10-21T20:09:33.155Z
+modified_date: 2026-11-30T18:04:46.787Z
 tags: ["iphone","apple","security","music"]
 hero_image: "/hero/2026-10-21-iphone-duo-cameras-wow-pencil-support-lands-apple-music-rebrands-6e6973.jpg"
 hero_image_credit_name: "thiago japyassu"
 hero_image_credit_url: "https://www.pexels.com/@japy"
 visual_keyword: "close-up of iPhone Duo camera module with Apple Pencil beside it"
 description: "Apple's iPhone Duo delivers strong camera performance, gains Apple Pencil support next week, refreshes Apple Music branding, and faces lingering Mac certificate revocation issues."
-sources_count: 5
+sources_count: 6
 author: "ryan-tanaka"
 ---
+
 
 ## iPhone Duo cameras earn a photographer’s nod
 
@@ -46,3 +48,7 @@ The gap leaves a sizable portion of the Mac user base exposed to phishing attack
 ## What to watch next
 
 The next week will reveal whether the iPhone Duo’s Pencil integration lives up to the hype in real‑world workflows, especially as third‑party apps roll out updates to leverage pressure data. Apple’s design team will likely release more visual assets for Apple Music in the coming months, testing whether the sound‑derived logo resonates with users beyond novelty. Finally, keep an eye on macOS updates that address certificate revocation; a patch that forces real‑time checks could close the lingering vulnerability that security researchers flagged this week.
+
+## Updates
+
+- **2026-11-30** — UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch ([source](https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/))

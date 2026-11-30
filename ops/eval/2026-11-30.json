@@ -1,40 +1,51 @@
 {
-  "generated_at": "2026-11-30T05:47:21.131Z",
+  "generated_at": "2026-11-30T18:35:48.582Z",
   "window_days": 7,
-  "total_records": 643,
+  "total_records": 1078,
   "variants": {
     "draft:v4-1100w": {
-      "calls": 383,
-      "success": 148,
-      "success_rate": 0.38642297650130547,
-      "latency_p50": 8174,
-      "latency_p95": 12083,
-      "response_chars_mean": 1442,
+      "calls": 474,
+      "success": 183,
+      "success_rate": 0.3860759493670886,
+      "latency_p50": 8198,
+      "latency_p95": 12364,
+      "response_chars_mean": 1632,
       "error_classes": {
-        "unknown": 234,
-        "rate_limit": 1
+        "unknown": 289,
+        "rate_limit": 2
       }
     },
     "revise:v2-800w": {
-      "calls": 15,
-      "success": 5,
+      "calls": 42,
+      "success": 14,
       "success_rate": 0.3333333333333333,
       "latency_p50": 7616,
-      "latency_p95": 9497,
-      "response_chars_mean": 1257,
+      "latency_p95": 10376,
+      "response_chars_mean": 1227,
       "error_classes": {
-        "unknown": 10
+        "unknown": 28
       }
     },
     "lengthen:v1": {
-      "calls": 18,
-      "success": 6,
+      "calls": 42,
+      "success": 14,
       "success_rate": 0.3333333333333333,
-      "latency_p50": 7775,
-      "latency_p95": 11953,
-      "response_chars_mean": 1227,
+      "latency_p50": 9059,
+      "latency_p95": 12239,
+      "response_chars_mean": 1229,
       "error_classes": {
-        "unknown": 12
+        "unknown": 28
+      }
+    },
+    "rewrite-headline:v1": {
+      "calls": 8,
+      "success": 0,
+      "success_rate": 0,
+      "latency_p50": null,
+      "latency_p95": null,
+      "response_chars_mean": null,
+      "error_classes": {
+        "unknown": 8
       }
     }
   }

@@ -1,16 +1,17 @@
 ---
 title: "Apple's AI Play: Siri Engineers Head to Intensive Bootcamp for"
 date: 2026-04-16T05:32:12.504Z
-modified_date: 2026-10-19T21:56:26.455Z
+modified_date: 2026-11-30T18:05:17.133Z
 tags: ["apple","siri","artificial intelligence","generative ai","tech innovation"]
 hero_image: "/hero/2026-04-16-apple-s-ai-play-siri-engineers-head-to-intensive-bootcamp-for-generative-future-3f160e.jpg"
 hero_image_credit_name: "Sanket  Mishra"
 hero_image_credit_url: "https://www.pexels.com/@sanketgraphy"
 visual_keyword: "Siri AI upgrade"
 description: "Apple is reportedly sending Siri engineers to an intensive multi-week AI coding bootcamp, signaling a major strategic push to integrate advanced AI into its virtual assistant."
-sources_count: 22
+sources_count: 23
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -45,6 +46,7 @@ As the tech world eagerly anticipates Apple's next major software releases, all 
 
 ## Updates
 
+- **2026-11-30** — Nvdriver is a clean-room, open-source Rust Linux kernel driver for Nvidia GPUs ([source](https://github.com/QuixiAI/nvdriver))
 - **2026-10-19** — The Best Mixbook Sale for Holiday Cards (2026) ([source](https://www.wired.com/story/mixbook-photo-card-fall-sale-2026/))
 - **2026-10-12** — Meta releases its first frontier model, Muse Wonder ([source](https://techcrunch.com/2026/10/12/meta-releases-its-first-frontier-model-muse-wonder/))
 - **2026-09-30** — Nintendo's Mario Kart Tour mobile game is officially dead ([source](https://www.engadget.com/2273291/nintendos-mario-kart-tour-mobile-game-is-officially-dead/))
