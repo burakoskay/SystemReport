@@ -1,16 +1,17 @@
 ---
 title: "Speed of Innovation: Outpacing Dependence on Rare Earths"
 date: 2026-04-18T01:04:55.535Z
-modified_date: 2026-10-13T22:12:14.946Z
+modified_date: 2026-12-01T09:14:21.087Z
 tags: ["space exploration","rare earths","innovation"]
 hero_image: "/hero/2026-04-18-speed-of-innovation-outpacing-dependence-on-rare-earths-eb2cf0.jpg"
 hero_image_credit_name: "SpaceX"
 hero_image_credit_url: "https://www.pexels.com/@spacex"
 visual_keyword: "astronauts in space with earth in background"
 description: "Astronauts and nations alike are breaking free from limitations, harnessing physics and underwater discoveries to propel forward."
-sources_count: 8
+sources_count: 9
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -24,6 +25,7 @@ As astronauts soar through the cosmos, a peculiar challenge arises: measuring th
 
 ## Updates
 
+- **2026-12-01** — Apple releases beta 3 for iPadOS 27.3, watchOS 27.3, and more ([source](https://9to5mac.com/2026/11/30/apple-releases-beta-3-for-ipados-27-3-watchos-27-3-and-more/))
 - **2026-10-13** — YouTube bringing automatic background play to Android Automotive cars ([source](https://9to5google.com/2026/10/13/youtube-bringing-automatic-background-play-to-android-automotive-cars/))
 - **2026-08-22** — An okay laptop with 16GB of RAM is better than a nice laptop with 8GB, and this $520 HP OmniBook proves it ([source](https://www.theverge.com/tech/983554/hp-omnibook-3-16-snapdragon-laptop-review))
 - **2026-08-05** — Two of Ring&#8217;s latest video doorbells are a lot cheaper than usual ([source](https://www.theverge.com/gadgets/975723/ring-wired-doorbell-pro-battery-doorbell-plus-deal-sale))
