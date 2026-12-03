@@ -1,18 +1,20 @@
 ---
 title: "Zero‑click ads deliver mercenary spyware, exposing platform gaps"
 date: 2026-10-15T19:44:04.930Z
+modified_date: 2026-12-03T09:44:06.818Z
 tags: ["cybersecurity","spyware","advertising","twitter","nation-state"]
 hero_image: "/hero/2026-10-15-zero-click-ads-deliver-mercenary-spyware-exposing-platform-gaps-9f2b07.jpg"
 hero_image_credit_name: "Ron Lach"
 hero_image_credit_url: "https://www.pexels.com/@ron-lach"
 visual_keyword: "silhouette of a smartphone overlaid with malicious ad code"
 description: "Researchers reveal zero‑click spyware spread through targeted ads, while Twitter whistleblower exposes systemic security failures, underscoring a war‑era cyber threat."
-sources_count: 7
-author: "priya-raman"
+sources_count: 8
 audio_path: "/audio/2026-10-15-zero-click-ads-deliver-mercenary-spyware-exposing-platform-gaps-9f2b07.mp3"
 audio_bytes: 572858
+author: "priya-raman"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Zero‑click spyware hits media via malicious ads
 Researchers at the Citizen Lab released the first technical evidence that sophisticated mercenary spyware can be delivered through online advertising. The evidence shows that the payload lands on a device without any user interaction. The attack vector sidesteps traditional phishing defenses because the code executes as soon as the ad loads.
@@ -32,3 +34,7 @@ In that context, the ability to infiltrate devices without user interaction rais
 
 ## What to watch
 Track the next set of technical disclosures from Citizen Lab for clues about the ad networks involved. Monitor any legal actions or regulatory inquiries sparked by Zatko’s allegations, especially around data‑deletion compliance and executive accountability at Twitter. Finally, watch NATO‑related policy statements for concrete steps toward a coordinated defensive posture against zero‑click and other stealthy intrusion techniques.
+
+## Updates
+
+- **2026-12-03** — GameStop is auctioning off the ‘Game Informer Vault’ ([source](https://www.theverge.com/games/1049178/gamestop-game-informer-vault-auction))

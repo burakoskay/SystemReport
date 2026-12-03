@@ -1,15 +1,17 @@
 ---
 title: "Apple TV’s $6.99 Blitz Signals a New Living‑Room Play"
 date: 2026-11-30T18:28:58.525Z
+modified_date: 2026-12-03T09:45:58.214Z
 tags: ["apple","streaming","tv"]
 hero_image: "/hero/2026-11-30-apple-tv-s-6-99-blitz-signals-a-new-living-room-play-f49bd0.jpg"
 hero_image_credit_name: "Kartikey Das"
 hero_image_credit_url: "https://www.pexels.com/@k23d"
 visual_keyword: "modern living room with sleek streaming device and glowing Apple logo"
 description: "Apple cuts Apple TV to $6.99, lands a $750 M F1 streaming deal and a massive fantasy‑rights pact, while rumors of an iOS‑based set‑top box stir the living‑room battle."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 Apple just slashed Apple TV to $6.99 a month, a move that reads like a lifeline for a service that’s been flirting with relevance for two decades. The discount runs for up to six months, a stark contrast to the regular $14.99 price tag, and it lands on the same day Apple rebranded its streaming tier from “Apple TV+” to simply “Apple TV.”
 
@@ -58,3 +60,7 @@ Apple is betting that a cheap entry point, a blockbuster sports package, and a d
 ---
 
 *Ryan Tanaka*
+
+## Updates
+
+- **2026-12-03** — Apple exploring ways to sell its products through AI agents, per report ([source](https://9to5mac.com/2026/12/02/apple-exploring-ways-to-sell-its-products-through-ai-agents-per-report/))

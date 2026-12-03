@@ -1,16 +1,17 @@
 ---
 title: "The Future of Design and AI: A New Era of Collaboration"
 date: 2026-04-19T05:56:04.645Z
-modified_date: 2026-11-25T16:39:43.291Z
+modified_date: 2026-12-03T09:45:26.662Z
 tags: ["ai","design","product management","sustainability"]
 hero_image: "/hero/2026-04-19-the-future-of-design-and-ai-a-new-era-of-collaboration-db48ea.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "ai-powered design tools"
 description: "The intersection of design and AI is rapidly evolving, with new tools and technologies emerging to change the way we create and interact with products. "
-sources_count: 34
+sources_count: 35
 author: "maya-chen"
 ---
+
 
 
 
@@ -67,6 +68,7 @@ The future of design and AI is a collaborative one, where humans and machines wo
 
 ## Updates
 
+- **2026-12-03** — iPhone Duo repairs slowed by supply shortages of displays and more, per report ([source](https://9to5mac.com/2026/12/02/iphone-duo-repairs-shortages-cracked-screens/))
 - **2026-11-25** — The Best iPhone Duo Cases and Accessories (2026) ([source](https://www.wired.com/story/best-iphone-duo-cases-and-accessories/))
 - **2026-11-20** — Clicks Communicator hits a supply chain snag, and it isn’t because of RAM ([source](https://9to5google.com/2026/11/20/clicks-communicator-minor-timeline-delay/))
 - **2026-11-10** — Show HN: MeowDisplay Is iPhone Mirroring, but in Reverse ([source](https://meowdisplay.app/))

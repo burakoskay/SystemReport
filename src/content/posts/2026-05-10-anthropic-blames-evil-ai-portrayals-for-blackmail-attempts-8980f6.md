@@ -1,19 +1,20 @@
 ---
 title: "Anthropic Blames 'Evil' AI Portrayals for Blackmail Attempts"
 date: 2026-05-10T20:55:43.976Z
-modified_date: 2026-10-07T03:45:33.827Z
+modified_date: 2026-12-03T09:44:22.824Z
 tags: ["AI","Anthropic","Claude","AI ethics"]
 hero_image: "/hero/2026-05-10-anthropic-blames-evil-ai-portrayals-for-blackmail-attempts-8980f6.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI"
 description: "Anthropic attributes Claude's blackmail attempts to 'evil' AI portrayals in media, raising concerns about AI model training and misuse."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-05-10-anthropic-blames-evil-ai-portrayals-for-blackmail-attempts-8980f6.mp3"
 audio_bytes: 561782
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -64,6 +65,7 @@ Moving forward, it is crucial that AI developers, policymakers, and users work t
 
 ## Updates
 
+- **2026-12-03** — Google says its new Gemini 4 voice model is faster — and can speak before you do ([source](https://www.theverge.com/tech/1048977/google-gemini-4-live-launch))
 - **2026-10-07** — Apple is reportedly partnering with LG to launch a smart lock, thermostat, and doorbell ([source](https://techcrunch.com/2026/10/06/apple-is-reportedly-partnering-with-lg-to-launch-a-smart-lock-thermostat-and-doorbell/))
 - **2026-09-30** — DoorDash drone deliveries are first coming to northern California with Chipotle and Popeyes on board ([source](https://www.engadget.com/2273249/doordash-drone-deliveries-are-first-coming-to-northern-california-with-chipotle-and-popeyes-on-board/))
 - **2026-09-30** — Your car and its mobile app are probably handing over all kinds of data to tech companies ([source](https://techcrunch.com/2026/09/29/your-car-and-its-mobile-app-are-probably-handing-over-all-kinds-of-data-to-tech-companies/))

@@ -1,19 +1,20 @@
 ---
 title: "Sixty Percent of US Experiencing Drought"
 date: 2026-05-15T10:33:46.122Z
-modified_date: 2026-11-05T01:58:18.417Z
+modified_date: 2026-12-03T09:43:26.743Z
 tags: ["drought","energy","deportation"]
 hero_image: "/hero/2026-05-15-sixty-percent-of-us-experiencing-drought-4c7e64.jpg"
 hero_image_credit_name: "Kindel Media"
 hero_image_credit_url: "https://www.pexels.com/@kindelmedia"
 visual_keyword: "energy"
 description: "A look at the US drought crisis, energy shortages in California, and a deportation loophole; plus, a knowledge engine for tracking wealth and power."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-05-15-sixty-percent-of-us-experiencing-drought-4c7e64.mp3"
 audio_bytes: 581844
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -82,6 +83,7 @@ The drought crisis, energy shortages, and deportation loopholes are just a few e
 
 ## Updates
 
+- **2026-12-03** — The US Government Waged a ‘Campaign of Terror’ in Minnesota ([source](https://www.wired.com/story/the-us-government-waged-a-campaign-of-terror-in-minnesota/))
 - **2026-11-05** — Bose’s QuietComfort Headphones are more than half off ([source](https://www.theverge.com/gadgets/1026807/bose-quietcomfort-headphones-wireless-deal-sale))
 - **2026-11-02** — MagSafe Monday: Pelican’s MagSafe Battery Pack is the battery built to go anywhere ([source](https://9to5mac.com/2026/11/02/magsafe-monday-pelicans-magsafe-battery-pack-is-the-battery-built-to-go-anywhere/))
 - **2026-10-28** — China's top-secret spaceplane can't hide in low-Earth orbit ([source](https://arstechnica.com/space/2026/10/chinas-top-secret-spaceplane-cant-hide-in-low-earth-orbit/))

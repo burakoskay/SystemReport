@@ -1,16 +1,17 @@
 ---
 title: "April 2026 Promo Codes: Hoka, Verizon, Dermstore Slash Prices"
 date: 2026-04-23T17:42:55.310Z
-modified_date: 2026-11-23T02:09:27.796Z
+modified_date: 2026-12-03T09:46:22.172Z
 tags: ["promo codes","e-commerce","discounts"]
 hero_image: "/hero/2026-04-23-april-2026-promo-codes-hoka-verizon-dermstore-slash-prices-3c3d05.jpg"
 hero_image_credit_name: "www.kaboompics.com"
 hero_image_credit_url: "https://www.pexels.com/@karola-g"
 visual_keyword: "shopping cart with discount tags and tech brand logos"
 description: "Hoka, Verizon and Dermstore roll out April 2026 coupon codes offering up to 30% off, $200 gift cards, and 25% savings, reshaping e‑commerce discounts."
-sources_count: 16
+sources_count: 17
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -65,6 +66,7 @@ The next quarter will reveal whether the Hoka, Verizon and Dermstore coupons tra
 
 ## Updates
 
+- **2026-12-03** — Fujifilm's X-T6 camera finally arrives with faster autofocus and 8K video ([source](https://www.engadget.com/2333300/fujifilms-x-t6-camera-finally-arrives-with-faster-autofocus-and-8k-video/))
 - **2026-11-23** — Progress map for the Lean formalization of Alessandro Masullo's manuscript ([source](https://claude.ai/artifact/CtQyX8qfYAF822bgHJHHE3))
 - **2026-11-13** — Jonathan Blow – If AI Solved Coding, Why Is My Software Still the Same? [video] ([source](https://www.youtube.com/watch?v=IRK8h67ol7Q))
 - **2026-10-27** — From cheap tool to premium subscription: When a beloved app's price skyrockets ([source](https://arstechnica.com/gadgets/2026/10/from-cheap-tool-to-premium-subscription-when-a-beloved-apps-price-skyrockets/))

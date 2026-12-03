@@ -1,16 +1,17 @@
 ---
 title: "Uber's Robotaxis Get Clean and Charged by Hertz's New Affiliate"
 date: 2026-04-30T17:29:25.462Z
-modified_date: 2026-10-25T22:16:00.313Z
+modified_date: 2026-12-03T09:43:02.391Z
 tags: ["autonomous vehicles","ride-hailing","fleet management"]
 hero_image: "/hero/2026-04-30-uber-s-robotaxis-get-clean-and-charged-by-hertz-s-new-affiliate-8dec85.jpg"
 hero_image_credit_name: "Stephen Leonardi"
 hero_image_credit_url: "https://www.pexels.com/@stephen-leonardi-587681991"
 visual_keyword: "robotaxi"
 description: "Uber partners with Hertz to manage its Lucid Motors robotaxis through a new affiliate called Oro Mobility, aiming to improve fleet management."
-sources_count: 11
+sources_count: 12
 author: "maya-chen"
 ---
+
 
 
 
@@ -80,6 +81,7 @@ Furthermore, the use of autonomous vehicles in ride-hailing services has the pot
 
 ## Updates
 
+- **2026-12-03** — 20% Off Sephora Promo Code | December 2026 ([source](https://www.wired.com/story/sephora-promo-code/))
 - **2026-10-25** — 9to5Mac Overtime 087: Happy iPhone Duo day ([source](https://9to5mac.com/2026/10/23/9to5mac-overtime-087-happy-iphone-duo-day/))
 - **2026-09-22** — PITAKA’s iPhone 18 Pro cases bring stunning designs and protection from $59.99 [Save 10%] ([source](https://9to5mac.com/2026/09/22/pitaka-iphone-18-cases/))
 - **2026-09-13** — The iPhone Duo didn’t reinvent Android foldables, but I fear the copycats anyway ([source](https://9to5google.com/2026/09/13/iphone-duo-didnt-reinvent-android-foldables/))
