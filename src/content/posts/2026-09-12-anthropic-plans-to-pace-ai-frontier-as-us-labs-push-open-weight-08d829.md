@@ -1,19 +1,20 @@
 ---
 title: "Anthropic Plans to Pace AI Frontier as US Labs Push Open‑Weight"
 date: 2026-09-12T16:43:11.431Z
-modified_date: 2026-10-22T19:43:40.587Z
+modified_date: 2026-12-04T16:37:23.039Z
 tags: ["ai","frontier-models","open-weight","mathematics","policy"]
 hero_image: "/hero/2026-09-12-anthropic-plans-to-pace-ai-frontier-as-us-labs-push-open-weight-08d829.jpg"
 hero_image_credit_name: "Sylvain Cls"
 hero_image_credit_url: "https://www.pexels.com/@sylvain-cls-3918566"
 visual_keyword: "concerned mathematician staring at AI code on screen"
 description: "Anthropic's CEO outlines a pacing strategy while Garry Tan urges US labs to distill frontier models, sparking pushback from mathematicians worried about AI's reach."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-09-12-anthropic-plans-to-pace-ai-frontier-as-us-labs-push-open-weight-08d829.mp3"
 audio_bytes: 609638
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Anthropic Sets a Pace for Frontier AI
@@ -47,4 +48,5 @@ Track whether Anthropic publishes concrete pacing metrics in the next quarter. M
 
 ## Updates
 
+- **2026-12-04** — AI Kids Toys Are Close to Extinction This Christmas ([source](https://www.wired.com/story/ai-kids-toys-are-close-to-extinction-this-christmas/))
 - **2026-10-22** — LineageOS 24 review: Easier than ever to recommend [Video] ([source](https://9to5google.com/2026/10/22/lineageos-24-review/))

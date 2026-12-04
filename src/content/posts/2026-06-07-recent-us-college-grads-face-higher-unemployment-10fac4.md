@@ -1,19 +1,20 @@
 ---
 title: "Recent US College Grads Face Higher Unemployment"
 date: 2026-06-07T04:22:02.536Z
-modified_date: 2026-10-01T01:01:02.580Z
+modified_date: 2026-12-04T16:38:01.903Z
 tags: ["unemployment","education","job market"]
 hero_image: "/hero/2026-06-07-recent-us-college-grads-face-higher-unemployment-10fac4.jpg"
 hero_image_credit_name: "Ron Lach"
 hero_image_credit_url: "https://www.pexels.com/@ron-lach"
 visual_keyword: "unemployment"
 description: "New data shows recent US college graduates now face higher unemployment rates than the average worker, sparking concerns about the job market and education."
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-06-07-recent-us-college-grads-face-higher-unemployment-10fac4.mp3"
 audio_bytes: 581008
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -73,4 +74,5 @@ The recent shift in unemployment trends highlights the need for a more nuanced u
 
 ## Updates
 
+- **2026-12-04** — The Google Pixel Watch 5 is still nearly 30 percent off following Black Friday ([source](https://www.theverge.com/gadgets/1049666/google-pixel-watch-5-jbl-go-4-bluetooth-speaker-deal-sale))
 - **2026-10-01** — The new and huger Paramount has a new co-CEO ([source](https://www.theverge.com/news/1003037/paramount-david-ellison-co-ceo-ynon-kriez))

@@ -1,18 +1,20 @@
 ---
 title: "Google Updates Chrome with Autoplay Muting and Ad Blocking"
 date: 2026-05-29T18:39:49.494Z
+modified_date: 2026-12-04T16:37:32.809Z
 tags: ["Google Chrome","ad blocking","autoplay muting"]
 hero_image: "/hero/2026-05-29-google-updates-chrome-with-autoplay-muting-and-ad-blocking-0d4ea8.jpg"
 hero_image_credit_name: "AS Photography"
 hero_image_credit_url: "https://www.pexels.com/@asphotography"
 visual_keyword: "Google Chrome"
 description: "Google Chrome now lets users permanently mute websites that autoplay videos, and will soon gain a built-in ad blocker to prevent intrusive ads."
-sources_count: 6
-author: "maya-chen"
+sources_count: 7
 audio_path: "/audio/2026-05-29-google-updates-chrome-with-autoplay-muting-and-ad-blocking-0d4ea8.mp3"
 audio_bytes: 576410
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Google Chrome Tackles Annoying Web Experiences
@@ -82,3 +84,7 @@ The company will continue to work on improving the web browsing experience, and 
 ## Conclusion
 
 The latest update to Google Chrome marks a significant step towards improving the web browsing experience. With the introduction of autoplay muting and a built-in ad blocker, users can expect a more streamlined and enjoyable browsing experience. As the ad-blocking landscape continues to evolve, it will be interesting to see how publishers and advertisers adapt to the changing landscape.
+
+## Updates
+
+- **2026-12-04** — Sonos adds iPhone home screen widgets to its iOS app ([source](https://www.theverge.com/tech/1050352/sonos-ios-mobile-app-iphone-home-screen-widgets))

@@ -1,16 +1,17 @@
 ---
 title: "Plastic Pollution"
 date: 2026-05-13T10:35:16.594Z
-modified_date: 2026-09-27T18:01:47.999Z
+modified_date: 2026-12-04T16:38:50.310Z
 tags: ["Plastic Pollution","Microplastics","Nanoparticles"]
 hero_image: "/hero/2026-05-13-plastic-pollution-8c5e83.jpg"
 hero_image_credit_name: "Gaurav Ranjitkar"
 hero_image_credit_url: "https://www.pexels.com/@gaurav-ranjitkar-2476729"
 visual_keyword: "plastic"
 description: "Plastic products release microscopic particles into water"
-sources_count: 8
+sources_count: 9
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -41,6 +42,7 @@ Consumer awareness of the risks associated with plastic pollution is growing, wi
 
 ## Updates
 
+- **2026-12-04** — An OS with no threads: The Actor Model ([source](https://www.timdbg.com/posts/dbgos-actor-model/))
 - **2026-09-27** — Sennheiser Momentum 5 review: Great sound, incredible battery life, and few compromises ([source](https://techcrunch.com/2026/09/27/sennheiser-momentum-5-review-great-sound-incredible-battery-life-and-few-compromises/))
 - **2026-08-27** — CoMaps integration with the wider FLOSS ecosystem ([source](https://www.comaps.app/news/2026-08-23/comaps-integration-with-the-wider-floss-ecosystem/))
 - **2026-08-13** — The Google Pixelsnap Charger With Stand Is 50 Percent Off Right Now ([source](https://www.wired.com/story/google-pixelsnap-charger-and-stand-50-percent-off/))
