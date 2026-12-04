@@ -1,19 +1,20 @@
 ---
 title: "Tech Shifts"
 date: 2026-06-05T23:16:14.886Z
-modified_date: 2026-09-18T14:04:10.600Z
+modified_date: 2026-12-04T07:06:12.999Z
 tags: ["Tech","AI","SpaceX"]
 hero_image: "/hero/2026-06-05-tech-shifts-cd02a9.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "AI"
 description: "Reid Hoffman leaves Microsoft's board, Google pays SpaceX $920M per month"
-sources_count: 12
+sources_count: 13
 audio_path: "/audio/2026-06-05-tech-shifts-cd02a9.mp3"
 audio_bytes: 632417
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Introduction to Recent Developments
@@ -42,4 +43,5 @@ The tech industry is expected to continue evolving, with new developments and pa
 
 ## Updates
 
+- **2026-12-04** — Pixel Camera 11.3 rolling out to older phones with ‘Quick access’ slider redesign, Launch mode ([source](https://9to5google.com/2026/12/03/pixel-camera-11-3/))
 - **2026-09-18** — Bend 2 and the Vibe-Coding Trap ([source](https://blog.liampwll.com/posts/bend_vibe_coding/))

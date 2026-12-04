@@ -1,16 +1,17 @@
 ---
 title: "Plug‑in hybrids fall far short of official fuel claims"
 date: 2026-05-21T22:05:58.476Z
-modified_date: 2026-11-20T18:16:39.636Z
+modified_date: 2026-12-04T07:04:29.934Z
 tags: ["plug-in hybrids","europe","emissions"]
 hero_image: "/hero/2026-05-21-plug-in-hybrids-fall-far-short-of-official-fuel-claims-8f666b.jpg"
 hero_image_credit_name: "paul"
 hero_image_credit_url: "https://www.pexels.com/@paul-2332870"
 visual_keyword: "urban street with mixed electric and gasoline cars, blurred traffic, overcast sky"
 description: "European data shows real‑world PHEV fuel use is three to five times higher than lab tests, prompting new Euro 7G rules and tougher incentives."
-sources_count: 9
+sources_count: 10
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ Stakeholders—from fleet managers to climate policymakers—should track the up
 
 ## Updates
 
+- **2026-12-04** — The Apollo 11 memorabilia hiding in Rocky for 50 years ([source](https://arstechnica.com/space/2026/12/the-apollo-11-memorabilia-hiding-in-rocky-for-50-years/))
 - **2026-11-20** — The Best Gifts for the Techie in Your Life (2026) ([source](https://www.wired.com/story/best-tech-gifts-2026/))
 - **2026-10-12** — The Best Gifts for the Techie in Your Life (2026) ([source](https://www.wired.com/story/best-tech-gifts/))
 - **2026-08-17** — Election Officials Are Preparing for Prediction Markets to Sow Chaos in the Midterms ([source](https://www.wired.com/story/election-officials-are-preparing-for-prediction-markets-to-sow-chaos-in-the-midterms/))

@@ -1,15 +1,17 @@
 ---
 title: "Hacker News Highlights: Efficient AI and Misinformation Tactics"
 date: 2026-05-16T13:42:30.911Z
+modified_date: 2026-12-04T07:05:04.201Z
 tags: ["AI","Misinformation","Efficient Models"]
 hero_image: "/hero/2026-05-16-hacker-news-highlights-efficient-ai-and-misinformation-tactics-6e2a25.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI Models"
 description: "New AI models and discussions on misinformation"
-sources_count: 4
+sources_count: 5
 author: "maya-chen"
 ---
+
 
 # Efficient AI Models
 Orthrus-Qwen3 achieves up to 7.8× tokens/forward on Qwen3 with identical output distribution. According to the GitHub repository, this is due to its novel architecture. The implications of such a significant improvement in efficiency are substantial, as it can enable the deployment of AI models in a wider range of applications, from natural language processing to image recognition.
@@ -40,3 +42,7 @@ The impact of AI models on various industries will be significant. In healthcare
 
 ## Future Developments
 The future of AI development is uncertain, but one thing is clear: the need for transparency and accountability will only continue to grow. As AI models become more widely available, it is essential that developers and users prioritize responsible development and deployment. This will require ongoing discussions about the implications of AI models and the need for transparency and accountability.
+
+## Updates
+
+- **2026-12-04** — Gaia telescope maps thousands of possible exoplanets and 23 new dormant black holes in the Milky Way ([source](https://www.engadget.com/2334980/gaia-telescope-maps-thousands-of-possible-exoplanets-and-23-new-dormant-black-holes-in-the-milky-way/))

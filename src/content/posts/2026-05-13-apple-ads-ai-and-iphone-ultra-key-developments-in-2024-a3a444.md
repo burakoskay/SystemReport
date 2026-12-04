@@ -1,19 +1,20 @@
 ---
 title: "Apple Ads, AI, and iPhone Ultra: Key Developments in 2024"
 date: 2026-05-13T21:39:06.868Z
-modified_date: 2026-11-29T22:26:38.188Z
+modified_date: 2026-12-04T07:05:09.911Z
 tags: ["apple","ai","iphone","ads","wwdc"]
 hero_image: "/hero/2026-05-13-apple-ads-ai-and-iphone-ultra-key-developments-in-2024-a3a444.jpg"
 hero_image_credit_name: "Tim Witzdam"
 hero_image_credit_url: "https://www.pexels.com/@tim-witzdam-1081250691"
 visual_keyword: "foldable iphone on lab table with holographic interface"
 description: "Apple forms Emerging Team to boost ad spending, confirms iPhone Ultra features, and pushes AI integration—key 2024 developments analyzed."
-sources_count: 22
+sources_count: 23
 audio_path: "/audio/2026-05-13-apple-ads-ai-and-iphone-ultra-key-developments-in-2024-a3a444.mp3"
 audio_bytes: 637641
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -59,6 +60,7 @@ Apple's Emerging Team will report results at Q1 earnings in October. WWDC 2024's
 
 ## Updates
 
+- **2026-12-04** — WhatsApp will make it harder for strangers to contact you by username ([source](https://9to5mac.com/2026/12/03/whatsapp-will-make-it-harder-for-strangers-to-contact-you-by-username/))
 - **2026-11-29** — This important Apple Mail security setting makes you harder to track ([source](https://www.engadget.com/2326749/important-apple-mail-security-setting-harder-to-track/))
 - **2026-11-22** — Building your own mini PC is harder than you would think ([source](https://www.engadget.com/2319272/build-mini-pc-cost-harder-than-expected/))
 - **2026-11-14** — Apple @ Work: The spiritual successor to the Xserve is here, thanks to Apple silicon and MLX ([source](https://9to5mac.com/2026/11/14/apple-work-the-spiritual-successor-to-the-xserve-is-here-and-apple-never-had-to-ship-an-llm-to-get-there/))

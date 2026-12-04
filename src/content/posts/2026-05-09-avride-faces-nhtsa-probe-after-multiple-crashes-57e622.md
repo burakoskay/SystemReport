@@ -1,19 +1,20 @@
 ---
 title: "Avride Faces NHTSA Probe After Multiple Crashes"
 date: 2026-05-09T03:31:19.471Z
-modified_date: 2026-11-24T11:58:17.259Z
+modified_date: 2026-12-04T07:05:44.428Z
 tags: ["Avride","NHTSA","Self-Driving Cars"]
 hero_image: "/hero/2026-05-09-avride-faces-nhtsa-probe-after-multiple-crashes-57e622.jpg"
 hero_image_credit_name: "Daniel Andraski"
 hero_image_credit_url: "https://www.pexels.com/@daniel-andraski-197681005"
 visual_keyword: "self-driving"
 description: "NHTSA investigates Avride over self-driving crashes"
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-05-09-avride-faces-nhtsa-probe-after-multiple-crashes-57e622.mp3"
 audio_bytes: 618833
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -62,6 +63,7 @@ Another technical challenge facing the industry is the development of robust and
 
 ## Updates
 
+- **2026-12-04** — 9to5Mac Daily: December 3, 2026 – App Store Award winners, iPhone Duo ([source](https://9to5mac.com/2026/12/03/daily-december-3-2026/))
 - **2026-11-24** — Apple releasing Product(RED) versions of two products soon, per report ([source](https://9to5mac.com/2026/11/23/apple-releasing-productred-homepod-mini-and-airpods-max-per-report/))
 - **2026-09-26** — You can check your Samsung Galaxy's health with a built-in test ([source](https://www.engadget.com/2265327/how-to-check-samsung-galaxy-phone-health-diagnostics-test/))
 - **2026-09-18** — FCC lets Paramount sell 49.5% equity stake to Saudi Arabia, UAE, and Qatar ([source](https://arstechnica.com/tech-policy/2026/09/fcc-lets-paramount-sell-49-5-equity-stake-to-saudi-arabia-uae-and-qatar/))

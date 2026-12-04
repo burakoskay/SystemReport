@@ -1,19 +1,20 @@
 ---
 title: "iOS 26.4 Adds Missing Apple Watch Alarm Feature"
 date: 2026-04-28T18:03:40.124Z
-modified_date: 2026-12-03T09:45:18.704Z
+modified_date: 2026-12-04T07:05:38.620Z
 tags: ["ios","apple","security","touch-id","apple-watch"]
 hero_image: "/hero/2026-04-28-ios-26-4-adds-missing-apple-watch-alarm-feature-e3be68.jpg"
 hero_image_credit_name: "Brett Jordan"
 hero_image_credit_url: "https://www.pexels.com/@brettjordan"
 visual_keyword: "iPhone with iOS interface showing Touch ID settings"
 description: "iOS 26.4 introduces an alarm tailored for Apple Watch users, alongside security updates and UI overhauls."
-sources_count: 18
+sources_count: 19
 audio_path: "/audio/2026-04-28-ios-26-4-adds-missing-apple-watch-alarm-feature-e3be68.mp3"
 audio_bytes: 610265
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -49,6 +50,7 @@ For now, iOS 26.4 is a mixed bag. The Apple Watch alarm fills a glaring gap, but
 
 ## Updates
 
+- **2026-12-04** — iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works ([source](https://9to5mac.com/2026/12/03/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/))
 - **2026-12-03** — iOS 27.2 adds new age verification feature using selfie ([source](https://9to5mac.com/2026/12/02/ios-27-2-introduces-new-age-verification-feature-using-selfie/))
 - **2026-11-04** — With iOS 27.3, Apple will start checking iCloud public links for ‘harmful content’ ([source](https://9to5mac.com/2026/11/04/with-ios-27-3-apple-will-start-checking-icloud-public-links-for-harmful-content/))
 - **2026-10-13** — Apple releases fourth iOS 27.2 developer beta for iPhone [U: Public] ([source](https://9to5mac.com/2026/10/13/apple-releases-fourth-ios-27-2-developer-beta-for-iphone/))
