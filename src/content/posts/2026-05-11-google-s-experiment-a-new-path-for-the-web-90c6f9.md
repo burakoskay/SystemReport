@@ -1,16 +1,17 @@
 ---
 title: "Google's Experiment: A New Path for the Web"
 date: 2026-05-11T15:31:23.368Z
-modified_date: 2026-12-04T07:04:58.577Z
+modified_date: 2026-12-05T10:03:48.291Z
 tags: ["Google","Subscription-based model","Ad revenue","Web funding","Technology industry"]
 hero_image: "/hero/2026-05-11-google-s-experiment-a-new-path-for-the-web-90c6f9.jpg"
 hero_image_credit_name: "alleksana"
 hero_image_credit_url: "https://www.pexels.com/@alleksana"
 visual_keyword: "Google's experiment with subscription-based funding"
 description: "Google's Contributor program aims to replace ad revenue with a monthly subscription fee, but will it succeed?"
-sources_count: 6
+sources_count: 7
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -74,5 +75,6 @@ Google's experiment with subscription-based funding
 
 ## Updates
 
+- **2026-12-05** — NYC bans the fastest class of e-bikes ([source](https://www.engadget.com/2336160/nyc-bans-the-fastest-class-of-e-bikes/))
 - **2026-12-04** — Sony is offering preorders for refurbished PS5s — this is where we’re at ([source](https://www.theverge.com/gadgets/1049862/sony-playstation-5-refurbished-preorders))
 - **2026-09-22** — Oppo’s new phone is the first with three 200-megapixel cameras ([source](https://www.theverge.com/gadgets/998688/oppo-find-x10-pro-max-200-megapixel-cameras-china))

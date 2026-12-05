@@ -1,16 +1,17 @@
 ---
 title: "Sri Lanka Loses $3M in Cybersecurity Incidents"
 date: 2026-04-29T14:16:33.875Z
-modified_date: 2026-11-30T18:04:56.815Z
+modified_date: 2026-12-05T10:02:30.043Z
 tags: ["Cybersecurity","Data Protection","Privacy","Geofence Warrants"]
 hero_image: "/hero/2026-04-29-sri-lanka-loses-3m-in-cybersecurity-incidents-1735b3.jpg"
 hero_image_credit_name: "Efrem  Efre"
 hero_image_credit_url: "https://www.pexels.com/@efrem-efre-2786187"
 visual_keyword: "lock"
 description: "Recent cybersecurity incidents cost Sri Lanka $3 million, while the US Supreme Court considers the legality of geofence warrants, highlighting growing concerns over data protection and privacy."
-sources_count: 23
+sources_count: 24
 author: "david-okafor"
 ---
+
 
 
 
@@ -89,6 +90,7 @@ The growth of cybersecurity awareness training has led to an increase in the dem
 
 ## Updates
 
+- **2026-12-05** — Drugs aren’t good for everyone ([source](https://www.theverge.com/tldr/1050779/dare-for-adults))
 - **2026-11-30** — Should revamped iPhone notifications allow us to block promos? [Poll] ([source](https://9to5mac.com/2026/11/30/should-revamped-iphone-notifications-allow-us-to-block-promos-poll/))
 - **2026-11-27** — The 25 best gaming deals we’ve found so far for Black Friday ([source](https://www.theverge.com/gadgets/1042951/best-black-friday-gaming-deals-ps5-nintendo-2026-sale))
 - **2026-11-15** — Jensen Huang might be plotting a return and more of the latest Nvidia drama ([source](https://www.theverge.com/tech/1033999/jensen-huang-return-nvidia-megaspeed))

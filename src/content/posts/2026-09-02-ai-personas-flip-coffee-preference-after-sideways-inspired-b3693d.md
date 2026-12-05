@@ -1,16 +1,17 @@
 ---
 title: "AI Personas Flip Coffee Preference After Sideways‑Inspired"
 date: 2026-09-02T02:40:35.668Z
-modified_date: 2026-11-18T09:38:32.071Z
+modified_date: 2026-12-05T10:03:06.284Z
 tags: ["ai","marketing","simulation","coffee","media-effects"]
 hero_image: "/hero/2026-09-02-ai-personas-flip-coffee-preference-after-sideways-inspired-b3693d.jpg"
 hero_image_credit_name: "Pixabay"
 hero_image_credit_url: "https://www.pexels.com/@pixabay"
 visual_keyword: "AI personas analyzing coffee preferences on a screen"
 description: "Rally’s new memory feature showed a 76‑point swing from Folgers to Ethiopian beans when AI personas were primed with a Sideways‑style narrative."
-sources_count: 4
+sources_count: 5
 author: "sam-whitfield"
 ---
+
 
 
 Rally’s memory feature turned a coffee taste test on its head. In a controlled simulation, AI personas that absorbed a Sideways‑inspired memory dumped Folgers and gravitated toward single‑origin Ethiopian beans.
@@ -57,4 +58,5 @@ Rally plans to open the memory feature to a broader developer audience later thi
 
 ## Updates
 
+- **2026-12-05** — Apple TV earns 15 Critics Choice Awards nominations, with comedies leading the way ([source](https://9to5mac.com/2026/12/04/apple-tv-earns-15-critics-choice-awards-nominations-with-comedies-leading-the-way/))
 - **2026-11-18** — Here's what you can do if your PC won't read an external hard drive ([source](https://www.engadget.com/2315721/pc-wont-read-external-hard-drive-fixes/))

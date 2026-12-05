@@ -1,15 +1,17 @@
 ---
 title: "Hotel Reservation Scams Trick Victims with Spear-Phishing"
 date: 2026-05-28T10:16:12.174Z
+modified_date: 2026-12-05T10:02:18.223Z
 tags: ["cybersecurity","hotel industry","spear-phishing"]
 hero_image: "/hero/2026-05-28-hotel-reservation-scams-trick-victims-with-spear-phishing-89a663.jpg"
 hero_image_credit_name: "Gustavo Fring"
 hero_image_credit_url: "https://www.pexels.com/@gustavo-fring"
 visual_keyword: "phishing"
 description: "Scammers exploit real hotel reservations to launch targeted spear-phishing attacks, compromising customer data from over 350 hotels worldwide."
-sources_count: 1
+sources_count: 2
 author: "priya-raman"
 ---
+
 
 
 ## Spear-Phishing Attacks Hit Hotel Industry
@@ -48,3 +50,6 @@ Hotels and regulators must work together to prevent such attacks. This includes 
 
 If left unchecked, these types of scams could have significant consequences for the hotel industry. The loss of customer trust and confidence could lead to a decline in bookings and revenue, ultimately affecting the bottom line. Moreover, the reputational damage could be severe, with hotels facing negative publicity and potential financial penalties. It is essential that hotels and regulators take immediate action to prevent such attacks and protect customer data.
 
+## Updates
+
+- **2026-12-05** — Chamberlain is giving itself a permanent license to your data and may use it to train AI ([source](https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license))

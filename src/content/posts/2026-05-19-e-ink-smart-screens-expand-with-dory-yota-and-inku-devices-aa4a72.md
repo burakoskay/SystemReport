@@ -1,16 +1,17 @@
 ---
 title: "E-ink smart screens expand with Dory, Yota, and Inku devices"
 date: 2026-05-19T04:05:59.636Z
-modified_date: 2026-11-19T18:48:20.780Z
+modified_date: 2026-12-05T10:03:42.410Z
 tags: ["e-ink","smart screens","Dory","Yota","Inku"]
 hero_image: "/hero/2026-05-19-e-ink-smart-screens-expand-with-dory-yota-and-inku-devices-aa4a72.jpg"
 hero_image_credit_name: "freestocks.org"
 hero_image_credit_url: "https://www.pexels.com/@freestocks"
 visual_keyword: "e-ink display"
 description: "New e-ink devices from Dory, Yota, and Inku showcase low-power displays moving beyond niche readers."
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -90,6 +91,7 @@ In conclusion, the e-ink devices from Dory, Yota, and Inku showcase the versatil
 
 ## Updates
 
+- **2026-12-05** — US teens, and only teens, can have a 'Following' feed as a default on Instagram ([source](https://www.engadget.com/2336210/us-teens-and-only-teens-can-now-opt-out-of-the-instagram-algorithm/))
 - **2026-11-19** — Sonos is taking up to 30 percent off speakers and soundbars right now ([source](https://www.theverge.com/gadgets/1037042/sonos-black-friday-2026-speaker-soundbar-deals-sale))
 - **2026-10-17** — Why your Wi-Fi speeds can drop in the evening, and what to do about it ([source](https://www.engadget.com/2284612/wifi-speeds-drop-evening-reason-why/))
 - **2026-09-22** — 'We hacked the FBI:' Hackers say they have data on all FBI employees ([source](https://www.404media.co/we-hacked-the-fbi-hackers-say-they-have-data-on-all-fbi-employees/))

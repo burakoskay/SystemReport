@@ -1,19 +1,20 @@
 ---
 title: "Bitchat ban, gaming routers and gadget clutter"
 date: 2026-10-04T18:03:24.930Z
-modified_date: 2026-10-08T12:39:11.430Z
+modified_date: 2026-12-05T10:02:35.964Z
 tags: ["bitchat","gaming routers","wifi","privacy","india"]
 hero_image: "/hero/2026-10-04-bitchat-ban-gaming-routers-and-gadget-clutter-25d5b7.jpg"
 hero_image_credit_name: "Déji Fadahunsi"
 hero_image_credit_url: "https://www.pexels.com/@deji-fadahunsi-458107704"
 visual_keyword: "smartphone app icon vanishing from app store, surrounded by USB dongles and a gaming router"
 description: "India blocks Jack Dorsey’s Bitchat while gaming routers and USB clutter reveal why sleek gadgets often miss real network and privacy needs."
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-10-04-bitchat-ban-gaming-routers-and-gadget-clutter-25d5b7.mp3"
 audio_bytes: 569096
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Bitchat’s abrupt exit from India
@@ -52,4 +53,5 @@ Regulators in other large markets may follow India’s lead if Bitchat’s data 
 
 ## Updates
 
+- **2026-12-05** — Trump is flip-flopping on Jensen Huang — or is he? ([source](https://www.theverge.com/policy/1050553/trump-jensen-huang-testimony-babe-ruth))
 - **2026-10-08** — 50 Best Last Minute Prime Day Deals You Can Still Shop Today (2026) ([source](https://www.wired.com/story/absolute-best-amazon-prime-day-deals-10-08-2026/))

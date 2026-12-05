@@ -1,16 +1,17 @@
 ---
 title: "Apple's iOS 27 adds subtitles, Siri extensions, and APFS shift"
 date: 2026-05-19T18:29:02.804Z
-modified_date: 2026-09-03T19:03:36.810Z
+modified_date: 2026-12-05T10:02:47.993Z
 tags: ["apple","ios27","siri","apfs"]
 hero_image: "/hero/2026-05-19-apple-s-ios-27-adds-subtitles-siri-extensions-and-apfs-shift-00159a.jpg"
 hero_image_credit_name: "Tim Witzdam"
 hero_image_credit_url: "https://www.pexels.com/@tim-witzdam-1081250691"
 visual_keyword: "iPhone screen showing generated subtitles and Siri interface"
 description: "iOS 27 brings generated subtitles, a Siri app with third‑party extensions, and a rollout of APFS across iPhones and iPads, while Siri’s AI rollout stalls."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -48,5 +49,6 @@ Keep an eye on the first iOS 27 beta in June. If the generated subtitles work re
 
 ## Updates
 
+- **2026-12-05** — “Unbelievable”: Jensen Huang’s biggest stumbles at the Senate hearing ([source](https://arstechnica.com/tech-policy/2026/12/10-times-nvidias-jensen-huang-looked-dumb-during-senate-hearing/))
 - **2026-09-03** — Anker is combining its Eufy, Soundcore, and brands into two ‘Anker’ groups ([source](https://9to5google.com/2026/09/03/anker-eufy-soundcore-brands-merging/))
 - **2026-08-10** — Peer review is overwhelmed—can it survive in the AI era? ([source](https://arstechnica.com/science/2026/08/peer-review-is-overwhelmed-can-it-survive-in-the-ai-era/))
