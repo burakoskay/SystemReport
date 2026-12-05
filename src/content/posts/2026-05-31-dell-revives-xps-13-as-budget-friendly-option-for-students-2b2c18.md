@@ -1,19 +1,20 @@
 ---
 title: "Dell Revives XPS 13 as Budget-Friendly Option for Students"
 date: 2026-05-31T23:05:35.223Z
-modified_date: 2026-08-21T20:18:49.189Z
+modified_date: 2026-12-05T19:45:48.415Z
 tags: ["Dell","XPS 13","Budget-Friendly Laptops"]
 hero_image: "/hero/2026-05-31-dell-revives-xps-13-as-budget-friendly-option-for-students-2b2c18.jpg"
 hero_image_credit_name: "Sóc Năng Động"
 hero_image_credit_url: "https://www.pexels.com/@soc-nang-d-ng-2150345854"
 visual_keyword: "Laptop"
 description: "Dell launches XPS 13 at $599 for students"
-sources_count: 4
+sources_count: 5
 audio_path: "/audio/2026-05-31-dell-revives-xps-13-as-budget-friendly-option-for-students-2b2c18.mp3"
 audio_bytes: 663764
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## The Dell XPS 13 Re-launch
@@ -37,4 +38,5 @@ The laptop market is part of the larger tech industry. The tech industry has see
 
 ## Updates
 
+- **2026-12-05** — Scientists Found the Universe’s Oldest ‘Little Red Dot’ Yet. They Still Don’t Know What It Is ([source](https://www.wired.com/story/scientists-found-the-universes-oldest-little-red-dot-yet-they-still-dont-know-what-it-is/))
 - **2026-08-21** — Last chance: Save up to $300 on your TechCrunch Disrupt 2026 ticket today ([source](https://techcrunch.com/2026/08/21/last-chance-save-up-to-300-on-your-techcrunch-disrupt-2026-ticket-today/))

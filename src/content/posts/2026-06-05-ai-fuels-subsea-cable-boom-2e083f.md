@@ -1,19 +1,20 @@
 ---
 title: "AI Fuels Subsea Cable Boom"
 date: 2026-06-05T20:03:27.217Z
-modified_date: 2026-09-05T19:48:45.862Z
+modified_date: 2026-12-05T19:45:54.473Z
 tags: ["AI","subsea cables","tech industry"]
 hero_image: "/hero/2026-06-05-ai-fuels-subsea-cable-boom-2e083f.jpg"
 hero_image_credit_name: "Nic Wood"
 hero_image_credit_url: "https://www.pexels.com/@nic-scrollstoppingphotos"
 visual_keyword: "subsea cables"
 description: "Tech giants invest in subsea cables to support AI models, with $13 billion expected between 2025-2027"
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-06-05-ai-fuels-subsea-cable-boom-2e083f.mp3"
 audio_bytes: 679228
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Introduction to Subsea Cables
@@ -66,4 +67,5 @@ In conclusion, the growth of subsea cables is driven by the increasing demand fo
 
 ## Updates
 
+- **2026-12-05** — Dyson’s Leaking CameraJet Toothbrush Is Back, and We Now Know Why It Failed ([source](https://www.wired.com/story/dyson-leaking-camerajet-toothbrush-is-back-and-we-now-know-why-it-failed/))
 - **2026-09-05** — Hikers rescued after using Google Gemini for planning ([source](https://techcrunch.com/2026/09/05/hikers-rescued-after-using-google-gemini-for-planning/))

@@ -1,19 +1,20 @@
 ---
 title: "Tech Giants Face Scrutiny"
 date: 2026-05-30T03:51:40.295Z
-modified_date: 2026-09-15T20:46:17.290Z
+modified_date: 2026-12-05T19:47:07.537Z
 tags: ["tech giants","competition","digital sector"]
 hero_image: "/hero/2026-05-30-tech-giants-face-scrutiny-1b99c8.jpg"
 hero_image_credit_name: "Erik Mclean"
 hero_image_credit_url: "https://www.pexels.com/@introspectivedsgn"
 visual_keyword: "regulation"
 description: "UK competition rules must be updated for the digital age, experts say."
-sources_count: 13
+sources_count: 14
 audio_path: "/audio/2026-05-30-tech-giants-face-scrutiny-1b99c8.mp3"
 audio_bytes: 593129
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -81,6 +82,7 @@ By investing in education and training, the UK government can help to promote co
 
 ## Updates
 
+- **2026-12-05** — Security Bite Podcast: Mac’s biggest privacy change in years, explained ([source](https://9to5mac.com/2026/12/05/security-bite-podcast-macs-biggest-privacy-change-in-years-explained/))
 - **2026-09-15** — The safety and privacy concerns of storing your driver's license in a digital wallet ([source](https://www.engadget.com/2256059/safety-privacy-concerns-digital-wallet-storing-drivers-license/))
 - **2026-09-11** — 9to5Mac Overtime 081: iPhone Duo thoughts and impressions ([source](https://9to5mac.com/2026/09/11/9to5mac-overtime-081-iphone-duo-thoughts-and-impressions/))
 - **2026-08-20** — US says hackers are targeting vulnerable water systems with the help of AI ([source](https://techcrunch.com/2026/08/20/us-says-hackers-are-targeting-vulnerable-water-systems-with-the-help-of-ai/))

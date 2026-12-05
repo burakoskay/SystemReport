@@ -1,16 +1,17 @@
 ---
 title: "Apple Outages Push Plex Live TV to Apple TV"
 date: 2026-04-28T06:48:52.940Z
-modified_date: 2026-11-04T04:25:26.413Z
+modified_date: 2026-12-05T19:45:42.275Z
 tags: ["apple","tv","streaming","plex"]
 hero_image: "/hero/2026-04-28-apple-outages-push-plex-live-tv-to-apple-tv-dafdbe.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "Apple TV interface with glitch overlay and Plex live TV remote"
 description: "Apple's recent service outage and a new subscriber survey come as Plex launches its Live TV service on Apple TV, reshaping the streaming battleground."
-sources_count: 24
+sources_count: 25
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ Apple will unveil two new subscription services at its March event, one of which
 
 ## Updates
 
+- **2026-12-05** — Vagueposting Is Fueling AI-Related Encryption Panic ([source](https://www.wired.com/story/ai-vagueposting-is-fueling-encryption-panic/))
 - **2026-11-04** — Eney from MacPaw is an AI assistant with deep Apple integrations ([source](https://9to5mac.com/2026/11/03/eney-from-macpaw-ai-assistant-deep-apple-integrations/))
 - **2026-10-28** — The Inside Story of Why Apple Finally Brought a Touch Display to the Mac ([source](https://www.wired.com/story/the-inside-story-of-why-apple-finally-brought-a-touch-display-to-the-mac/))
 - **2026-10-03** — How to adjust the audio quality in Apple Music ([source](https://www.engadget.com/2273330/how-to-adjust-audio-quality-apple-music/))

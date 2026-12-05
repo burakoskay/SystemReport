@@ -1,16 +1,17 @@
 ---
 title: "OpenAI Nears IPO as Altman Makes Bold YC Offer"
 date: 2026-05-20T22:04:45.707Z
-modified_date: 2026-10-31T07:53:04.239Z
+modified_date: 2026-12-05T19:46:31.139Z
 tags: ["OpenAI","IPO","AI","Sam Altman"]
 hero_image: "/hero/2026-05-20-openai-nears-ipo-as-altman-makes-bold-yc-offer-457a68.jpg"
 hero_image_credit_name: "Andrew Neel"
 hero_image_credit_url: "https://www.pexels.com/@andrew"
 visual_keyword: "OpenAI"
 description: "OpenAI prepares for September IPO as Sam Altman offers investment to Y Combinator startups."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ As OpenAI prepares for its IPO, the company is likely to face increased scrutiny
 
 ## Updates
 
+- **2026-12-05** — 6 products and services Microsoft discontinued in 2026 ([source](https://www.engadget.com/2331681/microsoft-products-services-discontinued-2026/))
 - **2026-10-31** — Tell HN: Scribd Breached ([source](https://news.ycombinator.com/item?id=50312756))
 - **2026-08-27** — Apple has announced 11 new products in 2026 so far, with more coming soon ([source](https://9to5mac.com/2026/08/27/apple-has-announced-11-new-products-in-2026-so-far-with-more-coming-soon/))
 - **2026-08-20** — It’s Greg Brockman’s OpenAI now ([source](https://www.theverge.com/ai-artificial-intelligence/982774/greg-brockman-openai-role-expansion))
