@@ -1,18 +1,20 @@
 ---
 title: "Binance restores withdrawals as OpenAI trims funding round"
 date: 2026-11-01T17:36:05.695Z
+modified_date: 2026-12-06T18:28:29.986Z
 tags: ["crypto","ai","funding","security"]
 hero_image: "/hero/2026-11-01-binance-restores-withdrawals-as-openai-trims-funding-round-a4d351.jpg"
 hero_image_credit_name: "panumas nikhomkhai"
 hero_image_credit_url: "https://www.pexels.com/@cookiecutter"
 visual_keyword: "busy trading floor with digital ledger screens and AI server racks"
 description: "Binance says it has recovered 95% of a $6.3 billion hack, while OpenAI reportedly lowers its fundraising target, highlighting security and capital pressures in crypto and AI."
-sources_count: 3
-author: "maya-chen"
+sources_count: 4
 audio_path: "/audio/2026-11-01-binance-restores-withdrawals-as-openai-trims-funding-round-a4d351.mp3"
 audio_bytes: 595635
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Binance restores withdrawals after $6.3 billion hack
 
@@ -51,3 +53,7 @@ Investors are responding with a mix of caution and opportunism. Some venture fun
 The next week will reveal how Binance finalizes the remaining 5% of its loss—whether through insurance payouts or further asset liquidations. In parallel, OpenAI is expected to announce the final size of its round and any strategic pivots that accompany the lower target. Keep an eye on regulatory filings from both sectors, as they often contain early signals of policy shifts that could reshape capital flows and security requirements.
 
 Stakeholders should also monitor emerging standards bodies, such as the International Organization for Standardization (ISO), which are drafting guidelines for crypto custody and AI model governance. The convergence of security, funding, and agile management will likely dictate which firms maintain a competitive edge in the months ahead.
+
+## Updates
+
+- **2026-12-06** — There are too many yearly app recaps ([source](https://www.theverge.com/column/1050556/year-recaps-spotify-apple-dunkin-too-many))

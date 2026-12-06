@@ -1,19 +1,20 @@
 ---
 title: "Funding, rentals, rockets, earbuds: tech moves in October"
 date: 2026-10-02T10:16:55.752Z
-modified_date: 2026-10-12T08:25:59.255Z
+modified_date: 2026-12-06T18:28:10.433Z
 tags: ["funding","startups","aerospace","consumer‑tech","security"]
 hero_image: "/hero/2026-10-02-funding-rentals-rockets-earbuds-tech-moves-in-october-95e4c5.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "tech conference stage with logos of security, automotive, aerospace, and earbuds"
 description: "Armadin lands $255.5M, MyMonthlyCar repurposes dealership inventory, Canada Rocket eyes medium‑lift rockets, Samsung rolls out clip‑on earbuds in Korea."
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-10-02-funding-rentals-rockets-earbuds-tech-moves-in-october-95e4c5.mp3"
 audio_bytes: 595427
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 Armadin secured $255.5 million, pushing its valuation to $2.5 billion. At the same time MyMonthlyCar, Canada Rocket, and Samsung each announced moves that could reshape their markets.
@@ -66,6 +67,7 @@ Track Armadin’s first enterprise contracts to gauge whether agent swarms repla
 
 ## Updates
 
+- **2026-12-06** — Gemini 4 Neon is a hit as the AI era spawns harrowing potential security threats ([source](https://9to5google.com/2026/12/06/gemini-4-neon-is-a-hit-as-the-ai-era-spawns-harrowing-new-security-threats/))
 - **2026-10-12** — Fingerprints are the new cookies ([source](https://royfish.dev/fingerprints-are-the-new-cookies))
 
 [^1]: [superpowerdaily.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHBY0mfqyeqO-1cJkd4DFc1sohmGhNkQCGJV9U49pglHaXfeKWZNvPDDdQ9Fzkl8FTCA6FABQOQ08-9D7vxe70iiX9Q-3iXPRR7jGVG9s5q8Q-K5UyJsjue3BTWnDr6axgOXz4WGq1IjYBseJTJ2qP34GgN9MHhhQfgxV5eElB9N5D-8mhaWQI0dNMT-bMeiF2AiE6GZrLp7c0zLVPLt3XkHC0kEH6eFSo=)

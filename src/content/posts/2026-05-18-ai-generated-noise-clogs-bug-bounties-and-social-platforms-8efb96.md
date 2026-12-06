@@ -1,19 +1,20 @@
 ---
 title: "AI-generated noise clogs bug bounties and social platforms"
 date: 2026-05-18T15:44:33.375Z
-modified_date: 2026-11-27T13:25:59.272Z
+modified_date: 2026-12-06T18:27:12.440Z
 tags: ["AI-generated content","bug bounty programs","social media platforms"]
 hero_image: "/hero/2026-05-18-ai-generated-noise-clogs-bug-bounties-and-social-platforms-8efb96.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI-generated noise"
 description: "AI-spam overloads bug bounty programs, prompts LinkedIn bans, and triggers boos at graduation speeches."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-05-18-ai-generated-noise-clogs-bug-bounties-and-social-platforms-8efb96.mp3"
 audio_bytes: 604831
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -81,6 +82,7 @@ Ultimately, the goal should be to create a more sustainable and effective ecosys
 
 ## Updates
 
+- **2026-12-06** — The reasons why you shouldn't set your video doorbell to record longer ([source](https://www.engadget.com/2334109/the-reasons-why-you-shouldnt-set-your-video-doorbell-to-record-longer/))
 - **2026-11-27** — The group chat where your AI talks behind your back ([source](https://construct22.com/))
 - **2026-09-25** — Cricut&#8217;s new compact crafter prints, cuts, and laminates stickers ([source](https://www.theverge.com/tech/1000655/cricut-sticker-pix-print-cut-crafting-printer-machines-stickers))
 - **2026-08-18** — ChatGPT is getting a dedicated mode for teens ([source](https://www.theverge.com/ai-artificial-intelligence/981333/openai-chatgpt-teen-mode))

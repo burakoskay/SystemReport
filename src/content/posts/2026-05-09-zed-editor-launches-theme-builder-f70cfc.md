@@ -1,16 +1,17 @@
 ---
 title: "Zed Editor Launches Theme Builder"
 date: 2026-05-09T22:55:29.674Z
-modified_date: 2026-10-01T16:52:42.078Z
+modified_date: 2026-12-06T18:27:02.687Z
 tags: ["Zed Editor","Theme Builder","Code Editor"]
 hero_image: "/hero/2026-05-09-zed-editor-launches-theme-builder-f70cfc.jpg"
 hero_image_credit_name: "Polesie Toys"
 hero_image_credit_url: "https://www.pexels.com/@polesietoys"
 visual_keyword: "theme builder"
 description: "Zed.dev introduces a theme builder for its code editor, sparking interest in the developer community."
-sources_count: 5
+sources_count: 6
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -43,6 +44,7 @@ The team at Zed.dev seems well-positioned to continue iterating on the theme bui
 
 ## Updates
 
+- **2026-12-06** — Prime Video drops Vought Rising trailer at CCXP Brazil ([source](https://arstechnica.com/culture/2026/12/prime-video-drops-vought-rising-trailer-at-ccxp-brazil/))
 - **2026-10-01** — Samsung raised prices on the Galaxy S26 by $100 ([source](https://www.theverge.com/tech/1003328/samsung-s26-price-hikes-us))
 - **2026-08-19** — ‘Moto Snap’ magnetic wireless charger leaks, hopefully as a sign of more Qi2 to come [Gallery] ([source](https://9to5google.com/2026/08/19/moto-snap-magnetic-wireless-charger-leaks-hopefully-as-a-sign-of-more-qi2-to-come-gallery/))
 - **2026-07-27** — What's the difference between USB 3.0 & 2.0 and which should you use? ([source](https://www.engadget.com/2219836/difference-between-usb-3-0-and-2-0-which-to-use/))

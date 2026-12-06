@@ -1,19 +1,20 @@
 ---
 title: "University Sites Hijacked, New Music App Gains HN Buzz"
 date: 2026-04-25T20:58:49.696Z
-modified_date: 2026-11-26T20:49:35.846Z
+modified_date: 2026-12-06T18:26:52.999Z
 tags: ["security","education","web","music","universities"]
 hero_image: "/hero/2026-04-25-university-sites-hijacked-new-music-app-gains-hn-buzz-c3251a.jpg"
 hero_image_credit_name: "Julien Bachelet"
 hero_image_credit_url: "https://www.pexels.com/@julienblt"
 visual_keyword: "computer screen showing hijacked university website with porn overlay and music app interface"
 description: "Hundreds of university subdomains now serve porn after hijacks, while a fresh web music tool draws attention on Hacker News, highlighting web hygiene gaps."
-sources_count: 16
+sources_count: 17
 audio_path: "/audio/2026-04-25-university-sites-hijacked-new-music-app-gains-hn-buzz-c3251a.mp3"
 audio_bytes: 618415
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ University IT departments should prioritize a DNS audit within the next quarter.
 
 ## Updates
 
+- **2026-12-06** — A Few Questions for the Guy Who Went Snorkeling in a Home Depot Retention Pond ([source](https://www.wired.com/story/a-few-questions-for-the-guy-who-went-snorkeling-in-a-home-depot-retention-pond/))
 - **2026-11-26** — The Best Black Friday Deals Are Now Live: Our Expert Picks for 2026 ([source](https://www.wired.com/story/best-black-friday-deals-11-26-2026/))
 - **2026-10-25** — The hottest AI wearables and gadgets you should know about ([source](https://techcrunch.com/2026/10/25/the-hottest-ai-wearables-and-gadgets-you-should-know-about/))
 - **2026-10-07** — Doom on the Vectrex turns the classic shooter into Tron-like vector art ([source](https://www.engadget.com/2279239/doom-on-the-vectrex-turns-the-classic-shooter-into-tron-like-vector-art/))

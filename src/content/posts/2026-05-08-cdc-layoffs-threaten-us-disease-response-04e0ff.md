@@ -1,16 +1,17 @@
 ---
 title: "CDC Layoffs Threaten US Disease Response"
 date: 2026-05-08T03:37:43.942Z
-modified_date: 2026-10-24T17:09:58.412Z
+modified_date: 2026-12-06T18:27:41.418Z
 tags: ["CDC","public health","layoffs"]
 hero_image: "/hero/2026-05-08-cdc-layoffs-threaten-us-disease-response-04e0ff.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "CDC"
 description: "CDC layoffs raise concerns about US ability to respond to infectious disease outbreaks"
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ The long-term implications of the CDC layoffs are uncertain, but it is clear tha
 
 ## Updates
 
+- **2026-12-06** — The pros and cons of buying a larger TV ([source](https://www.engadget.com/2333880/pros-cons-buying-larger-tv/))
 - **2026-10-24** — PHP-ocalypse: How two critical web bugs almost broke the internet ([source](https://techcrunch.com/2026/10/24/php-ocalypse-how-two-critical-web-bugs-almost-broke-the-internet/))
 - **2026-09-28** — Self-Hosting on the Dark Web ([source](https://david.alvarezrosa.com/posts/self-hosting-on-the-dark-web/))
 - **2026-09-14** — OpenAI bots knew about the RubyGems caching vulnerability ([source](https://tenderlovemaking.com/2026/09/11/what-a-time-to-be-alive/))

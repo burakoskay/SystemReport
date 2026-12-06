@@ -1,18 +1,20 @@
 ---
 title: "Binance $6.3B Heist Shows North Korean Social‑Engineering Prowess"
 date: 2026-11-03T22:53:26.275Z
+modified_date: 2026-12-06T18:27:22.054Z
 tags: ["binance","north korea","cybersecurity","crypto"]
 hero_image: "/hero/2026-11-03-binance-6-3b-heist-shows-north-korean-social-engineering-prowess-5675d5.jpg"
 hero_image_credit_name: "Sora Shimazaki"
 hero_image_credit_url: "https://www.pexels.com/@sora-shimazaki"
 visual_keyword: "silhouette of a hacker at a laptop with code overlay, dim lighting"
 description: "Binance confirmed a $6.3 billion loss after North Korean hackers used a fake job interview to infiltrate its systems, exposing the long‑known threat of state‑backed social‑engineering."
-sources_count: 4
-author: "ryan-tanaka"
+sources_count: 5
 audio_path: "/audio/2026-11-03-binance-6-3b-heist-shows-north-korean-social-engineering-prowess-5675d5.mp3"
 audio_bytes: 566378
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## The breach that shocked the crypto world
 Binance disclosed a $6.3 billion theft that ripped through its hot wallet balances in a single, coordinated operation. The loss dwarfs most previous crypto breaches and puts the exchange on the front page of every security briefing.
@@ -36,3 +38,7 @@ Regulators in the U.S. and Asia have opened inquiries into Binance’s internal 
 
 ## What to watch next
 The next few months will reveal whether Binance can fully restore confidence among institutional traders. Track the upcoming OFAC decision on sanctions enforcement, as it will set a precedent for how state‑backed cyber thefts are treated under U.S. law. Also watch for any policy shifts in the EU’s upcoming crypto regulation, which may impose stricter vetting of employee‑onboarding processes for financial tech firms. The industry’s ability to adapt to social‑engineering threats will determine whether the $6.3 billion loss remains an isolated catastrophe or a warning bell for a broader wave of state‑sponsored attacks.
+
+## Updates
+
+- **2026-12-06** — How to schedule a text on your iPhone using the send later feature ([source](https://www.engadget.com/2334029/how-to-schedule-text-on-iphone-send-later-feature/))
