@@ -1,18 +1,20 @@
 ---
 title: "Russia plague probe, Atlantic calm, Oil firms seek court shield"
 date: 2026-10-07T10:53:02.166Z
+modified_date: 2026-12-06T01:25:00.174Z
 tags: ["plague","hurricane-season","climate-litigation"]
 hero_image: "/hero/2026-10-07-russia-plague-probe-atlantic-calm-oil-firms-seek-court-shield-2d75ad.jpg"
 hero_image_credit_name: "Matt Stone"
 hero_image_credit_url: "https://www.pexels.com/@matt-stone-277045395"
 visual_keyword: "laboratory safety gear, storm clouds over ocean, Supreme Court building"
 description: "Russia probes a lab worker death for plague, Atlantic hurricane season stays quiet, and oil majors ask the Supreme Court to block climate suits."
-sources_count: 6
-author: "lena-volkov"
+sources_count: 7
 audio_path: "/audio/2026-10-07-russia-plague-probe-atlantic-calm-oil-firms-seek-court-shield-2d75ad.mp3"
 audio_bytes: 613400
+author: "lena-volkov"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Russian lab death sparks plague inquiry
 
@@ -50,6 +52,9 @@ Stakeholders across sectors must weigh the immediate data against longer-term ri
 
 The next weeks will reveal whether Russian labs confirm plague involvement and what containment steps follow. The National Hurricane Center will issue its first advisory if a tropical disturbance reaches naming criteria. Finally, the Supreme Court's briefing schedule will indicate when it may hear arguments on the oil firms' preemption claim, a decision that could reshape climate litigation strategy.
 
+## Updates
+
+- **2026-12-06** — Clear cache vs. clear storage on Android: What's the difference? ([source](https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/))
 
 [^1]: [aljazeera.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQF8UOfbMC75XE2yuCczp0IpS1Zw9yJDD1vP9m_Zom4r6b9dLRljK9J7yAE9ll741MTJrss3Fma8nDJ1jLyjFhpwV4OwL6Zs0FAS3Kg8IQd536Ch-eFgqT0GbAy8NKGJNXALzers1ERB8hmsZ6XxK9gBcWDi2Hqg_94DIr7NcvoWx4wWs8Yu4PI6zsrjefYGj9CT9WA5d2YlqrfTCejWc0NUPkVybSA=)
 [^2]: [pbs.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEJQ2DH3LnDymFAblhUxWdLW_t0CM7kD6hyRLIHkYyixEY8Xz-MqAfftnfgdMTYSJlm5lyiDEHn1NDIqUxa_1kMWxiaTAbIibG5wAu6sonIpf3R-gu_w_3upDqQzdq7vldOBQHqqx-4GDhvweVr_IN8phaehccmfRCRxBuUgiBviFrM359smSbPdcshwnh4qepoQvkBSfoYh0CDqd6esRAV9k94JhktsCkGualXDbdL4IMKjCyaFvORhO1O9zj1AUZ_hGubqA==)

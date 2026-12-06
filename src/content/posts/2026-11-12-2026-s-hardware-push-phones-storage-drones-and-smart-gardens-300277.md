@@ -1,18 +1,20 @@
 ---
 title: "2026’s Hardware Push: Phones, Storage, Drones and Smart Gardens"
 date: 2026-11-12T00:05:16.524Z
+modified_date: 2026-12-06T01:24:28.376Z
 tags: ["hardware","ai","consumer-tech","smartphones","storage"]
 hero_image: "/hero/2026-11-12-2026-s-hardware-push-phones-storage-drones-and-smart-gardens-300277.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "modern smart home devices with AI drones and hydroponic garden"
 description: "A look at how new camera tech, hybrid drives, AI security drones and indoor hydroponics are reshaping consumer devices this year."
-sources_count: 5
-author: "ryan-tanaka"
+sources_count: 6
 audio_path: "/audio/2026-11-12-2026-s-hardware-push-phones-storage-drones-and-smart-gardens-300277.mp3"
 audio_bytes: 614652
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 2026 is seeing a cascade of hardware upgrades that push legacy components out of the way.
 
@@ -49,3 +51,7 @@ These gardens illustrate how consumer hardware is becoming more autonomous and d
 ## What to watch next
 
 The next quarter will reveal whether Metalenz can mass‑produce filter‑free sensors and whether smartphone OEMs adopt the design. Seagate’s FireCuda Forge will be benchmarked by major tech reviewers, clarifying if hybrid drives can compete with falling SSD prices. Amazon’s Ring Robotics pilot will generate usage data that regulators may scrutinize for privacy compliance. Finally, the adoption rate of Gemini on CarPlay and the sales performance of WIRED‑recommended indoor gardens will indicate how quickly consumers embrace AI‑enhanced, hardware‑centric experiences.
+
+## Updates
+
+- **2026-12-06** — OpenAI and Anthropic found ‘weaknesses’ in internet cryptography ([source](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography))

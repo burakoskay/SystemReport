@@ -1,16 +1,17 @@
 ---
 title: "AI content farms, curl flaws, and Europe's new Quasar 438B model"
 date: 2026-09-02T17:53:38.150Z
-modified_date: 2026-10-05T08:06:30.399Z
+modified_date: 2026-12-06T01:24:47.149Z
 tags: ["ai","security","europe","models","curl"]
 hero_image: "/hero/2026-09-02-ai-content-farms-curl-flaws-and-europe-s-new-quasar-438b-model-1cc422.jpg"
 hero_image_credit_name: "Adam spinos"
 hero_image_credit_url: "https://www.pexels.com/@adam-spinos-205786"
 visual_keyword: "abstract digital network with European flag motif"
 description: "Three sites generated over 215k AI recommendation pages, curl disclosed six CVEs, and Europe unveiled the Quasar 438B model, reshaping the AI ecosystem."
-sources_count: 11
+sources_count: 12
 author: "maya-chen"
 ---
+
 
 
 
@@ -52,5 +53,6 @@ Track the adoption rate of Quasar 438B across European enterprises. Monitor whet
 
 ## Updates
 
+- **2026-12-06** — Common problems with Fitbit devices and how to fix them ([source](https://www.engadget.com/2333051/fitbit-common-problems-how-to-fix-them/))
 - **2026-10-05** — What are the benefits of having a second monitor? ([source](https://www.engadget.com/2274822/benefits-of-second-monitor-explained/))
 - **2026-09-09** — iPhone Duo vs Samsung Galaxy Z Fold 8: here's how they stack up ([source](https://www.engadget.com/2254316/iphone-duo-vs-samsung-galaxy-z-fold-8-comparison/))

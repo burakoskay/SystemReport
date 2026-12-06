@@ -1,19 +1,20 @@
 ---
 title: "Apple’s pre‑order hack, hardware tweaks"
 date: 2026-10-14T14:52:34.328Z
-modified_date: 2026-11-13T11:48:51.247Z
+modified_date: 2026-12-06T01:25:25.223Z
 tags: ["apple","hardware","legal","market","software"]
 hero_image: "/hero/2026-10-14-apple-s-pre-order-hack-hardware-tweaks-fc63c6.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "Apple engineer working on a sleek smart speaker and earbuds in a modern office"
 description: "Apple rolls out a Get Ready tool, unveils HomePod mini 2, battles a $5.7 B verdict and sees China shipments shift – here’s what it means."
-sources_count: 15
+sources_count: 16
 audio_path: "/audio/2026-10-14-apple-s-pre-order-hack-hardware-tweaks-fc63c6.mp3"
 audio_bytes: 612355
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -55,5 +56,6 @@ Meanwhile, the outcome of the Taction verdict appeal and the OpenAI discovery wi
 
 ## Updates
 
+- **2026-12-06** — The need for at least a third mobile OS option ([source](https://blog.ovalerio.net/archives/3359))
 - **2026-11-13** — BYD admits wheel assembly error on its flagship electric SUV ([source](https://www.engadget.com/2315638/byd-wheel-assembly-error-great-tang-electric-suv/))
 - **2026-10-15** — Neural networks are clean ([source](https://already-clean.goodfire.com/))

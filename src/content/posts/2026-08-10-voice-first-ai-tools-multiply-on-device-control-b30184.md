@@ -1,16 +1,17 @@
 ---
 title: "Voice‑first AI tools multiply on‑device control"
 date: 2026-08-10T05:23:38.404Z
-modified_date: 2026-11-05T17:50:23.465Z
+modified_date: 2026-12-06T01:24:34.406Z
 tags: ["voice-ai","developer-tools","anthropic","opensource"]
 hero_image: "/hero/2026-08-10-voice-first-ai-tools-multiply-on-device-control-b30184.jpg"
 hero_image_credit_name: "Theo  Decker"
 hero_image_credit_url: "https://www.pexels.com/@theo-decker"
 visual_keyword: "developer using voice assistant on laptop and phone"
 description: "Claude now speaks, while PUNK, SuperVoiceMode, Whispering and Paseo let developers steer AI agents from phones and Macs without cloud lock‑in."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 
 ## Claude adds voice mode
@@ -44,6 +45,7 @@ Claude’s voice mode will be the first test of on‑device speech synthesis for
 
 ## Updates
 
+- **2026-12-06** — Telepathic Instruments co-founder Charl Laubscher feels ‘gross’ about how much he relies on Google ([source](https://www.theverge.com/tech/1050315/telepathic-instruments-charl-laubscher-interview))
 - **2026-11-05** — The ‘Ocarina of Time’ Remake Is Finally Here, but Why Does Link Look so Yassified? ([source](https://www.wired.com/story/the-legend-of-zelda-ocarina-of-time-remake-yassified-link/))
 
 [^1]: [engadget.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFIQK0b4bdUUEfCddqIiNfusfu41TQpbIKKUUzI4j0jWjTyo4-K8eEsWyU61XmpHYoJFaStewde9ba3ZVyeH1ENBlExRgXtSTHaZlpx98aq9KfQJc1nb1iZgc1jUssaTJLa3WqyGFfEH9RTHRn4YAQRXpE3NWDgbih5)

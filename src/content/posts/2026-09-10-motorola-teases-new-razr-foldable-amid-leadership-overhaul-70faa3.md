@@ -1,19 +1,20 @@
 ---
 title: "Motorola teases new Razr foldable amid leadership overhaul"
 date: 2026-09-10T02:42:47.531Z
-modified_date: 2026-09-22T17:53:03.759Z
+modified_date: 2026-12-06T01:24:22.216Z
 tags: ["motorola","foldable","product-strategy"]
 hero_image: "/hero/2026-09-10-motorola-teases-new-razr-foldable-amid-leadership-overhaul-70faa3.jpg"
 hero_image_credit_name: "Andrey Matveev"
 hero_image_credit_url: "https://www.pexels.com/@zeleboba"
 visual_keyword: "sleek metallic foldable smartphone with hinge"
 description: "Motorola's latest Razr foldable aims at Galaxy Fold 8 and iPhone Duo as new product VP Punit Soni promises tighter execution after past update woes."
-sources_count: 4
+sources_count: 5
 audio_path: "/audio/2026-09-10-motorola-teases-new-razr-foldable-amid-leadership-overhaul-70faa3.mp3"
 audio_bytes: 609638
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Motorola rolls out a new Razr foldable
@@ -41,4 +42,5 @@ The next quarter will reveal whether Motorola can translate the Razr tease into 
 
 ## Updates
 
+- **2026-12-06** — Fortnite launches its ‘next era’ with a new way to play ([source](https://www.theverge.com/games/1050746/fortnite-infinite-battle-royale-first-person))
 - **2026-09-22** — Andreessen Horowitz is launching an ‘academy’ with no homework and partnerships with Palantir, Google, and Meta ([source](https://www.theverge.com/ai-artificial-intelligence/998813/andreessen-horowitz-ai-academy))

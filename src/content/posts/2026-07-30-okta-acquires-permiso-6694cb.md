@@ -1,19 +1,20 @@
 ---
 title: "Okta Acquires Permiso"
 date: 2026-07-30T17:22:01.012Z
-modified_date: 2026-11-12T22:02:01.060Z
+modified_date: 2026-12-06T01:24:40.603Z
 tags: ["Okta","Permiso","AI Security"]
 hero_image: "/hero/2026-07-30-okta-acquires-permiso-6694cb.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "AI Security"
 description: "Okta buys AI security startup Permiso for $200M"
-sources_count: 3
+sources_count: 4
 audio_path: "/audio/2026-07-30-okta-acquires-permiso-6694cb.mp3"
 audio_bytes: 591875
 author: "priya-raman"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -38,5 +39,6 @@ Okta has a history of making strategic acquisitions to enhance its portfolio of 
 
 ## Updates
 
+- **2026-12-06** — US official: China tested a new kind of space weapon nobody else has ([source](https://arstechnica.com/space/2026/12/chinas-military-conducted-the-first-ever-test-of-a-new-kind-of-space-weapon/))
 - **2026-11-12** — Jensen Huang’s $470 Billion Affair ([source](https://www.wired.com/story/uncanny-valley-podcast-jensen-huangs-dollar470-billion-affair/))
 - **2026-09-15** — Jensen Huang took a call from Trump, and showed off something else, too ([source](https://techcrunch.com/2026/09/14/jensen-huang-took-a-call-from-trump-and-showed-off-something-else-too/))

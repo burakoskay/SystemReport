@@ -1,19 +1,20 @@
 ---
 title: "Apple WWDC 2026: Siri Revamp and AI Updates"
 date: 2026-06-04T18:26:50.950Z
-modified_date: 2026-11-21T17:05:01.388Z
+modified_date: 2026-12-06T01:25:19.059Z
 tags: ["Apple","WWDC 2026","Siri","AI"]
 hero_image: "/hero/2026-06-04-apple-wwdc-2026-siri-revamp-and-ai-updates-1f10b6.jpg"
 hero_image_credit_name: "Ivan Babydov"
 hero_image_credit_url: "https://www.pexels.com/@babydov"
 visual_keyword: "Apple WWDC 2026"
 description: "Apple's WWDC 2026 is expected to bring significant updates to Siri and Apple Intelligence."
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-06-04-apple-wwdc-2026-siri-revamp-and-ai-updates-1f10b6.mp3"
 audio_bytes: 566588
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -67,4 +68,5 @@ Overall, WWDC 2026 is expected to be a significant event for Apple and the tech 
 
 ## Updates
 
+- **2026-12-06** — Brazil Sends Google the Bill for YouTube's Fake AI Doctors ([source](https://latinamericanpost.com/business-and-finance/brazil-sends-google-the-bill-for-youtubes-fake-ai-doctors/))
 - **2026-11-21** — Why deep discounts on used Apple AirPods just aren't worth it ([source](https://www.engadget.com/2317961/used-apple-airpods-deep-discounts-not-worth-it/))
