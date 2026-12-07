@@ -1,19 +1,20 @@
 ---
 title: "Young Women Use Subliminals for Beauty Transformations"
 date: 2026-05-04T10:21:30.819Z
-modified_date: 2026-12-04T16:38:59.918Z
+modified_date: 2026-12-07T01:41:37.329Z
 tags: ["self-improvement","beauty standards","subliminals"]
 hero_image: "/hero/2026-05-04-young-women-use-subliminals-for-beauty-transformations-b57f6e.jpg"
 hero_image_credit_name: "Magda Ehlers"
 hero_image_credit_url: "https://www.pexels.com/@magda-ehlers-pexels"
 visual_keyword: "subliminal"
 description: "Young women are turning to YouTube and TikTok videos promising beauty transformations through ASMR affirmations, but is it just a fad or something more?"
-sources_count: 12
+sources_count: 13
 audio_path: "/audio/2026-05-04-young-women-use-subliminals-for-beauty-transformations-b57f6e.mp3"
 audio_bytes: 592502
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -86,6 +87,7 @@ In recent years, social media has become a driving force behind the self-improve
 
 ## Updates
 
+- **2026-12-07** — Broadband speeds in 2001 vs 2026: How much faster are they 25 years later? ([source](https://www.engadget.com/2331672/broadband-speeds-how-much-faster-2021-vs-2026/))
 - **2026-12-04** — How I almost found the eMudhra d=4 Private Key ([source](https://blog.hboeck.de/archives/910-How-I-almost-found-the-eMudhra-d4-Private-Key.html))
 - **2026-11-27** — Like clockwork, the Pixel 11 is a way better buy after a few months [Video] ([source](https://9to5google.com/2026/11/27/like-clockwork-the-pixel-11-is-a-way-better-buy-after-a-few-months-video/))
 - **2026-11-12** — Rocco Classic Smart Fridge Review: A Cool Conversation Piece ([source](https://www.wired.com/review/rocco-super-smart-fridge/))

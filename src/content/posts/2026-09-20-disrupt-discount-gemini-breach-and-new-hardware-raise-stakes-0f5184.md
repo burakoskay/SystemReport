@@ -1,15 +1,17 @@
 ---
 title: "Disrupt discount, Gemini breach, and new hardware raise stakes"
 date: 2026-09-20T23:48:45.289Z
+modified_date: 2026-12-07T01:40:28.500Z
 tags: ["tech","ai","hardware","startup","security"]
 hero_image: "/hero/2026-09-20-disrupt-discount-gemini-breach-and-new-hardware-raise-stakes-0f5184.jpg"
 hero_image_credit_name: "Euronewsweek Media"
 hero_image_credit_url: "https://www.pexels.com/@euronewsweek-media-2160861246"
 visual_keyword: "conference hall with tech banners and laptops"
 description: "Ticket discounts for TechCrunch Disrupt end soon, Google’s Gemini AI breach surfaces, and new hardware from Asus and Motorola arrive, highlighting industry tension."
-sources_count: 7
+sources_count: 8
 author: "maya-chen"
 ---
+
 
 ## Disrupt ticket deadline fuels attendance surge
 Ticket prices for TechCrunch Disrupt drop by $200 for the next six days, and the deadline is set for 11:59 p.m. PT on Sept. 25. The discount applies to tickets that would otherwise cost up to $1,200, and the event expects more than 10,000 founders, investors and tech leaders.
@@ -33,3 +35,7 @@ Motorola confirmed that it will detail its "Signature 27" device at the Snapdr
 
 ## What to watch
 The Disrupt discount expires on Sept. 25, so registration numbers will likely spike before the deadline. In parallel, Google’s Gemini breach will prompt internal reviews and possibly new compliance mandates from regulators. Flock’s buyout rollout will be a barometer for how mid‑size SaaS firms manage headcount amid market headwinds. Finally, the Asus Googlebook and Motorola Signature 27 will land in hands of reviewers within weeks, offering a first look at whether port‑rich designs can regain mainstream appeal. Tracking these developments will reveal how pricing, safety, staffing and hardware choices intersect in the coming quarter.
+
+## Updates
+
+- **2026-12-07** — Trump reportedly used TikTok settlement to fund DC arch and ballroom projects ([source](https://www.theverge.com/policy/1051105/trump-tiktok-settlement-fund-dc-makeover))
