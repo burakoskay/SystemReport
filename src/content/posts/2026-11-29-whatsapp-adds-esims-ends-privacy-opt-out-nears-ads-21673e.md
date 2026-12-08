@@ -1,15 +1,17 @@
 ---
 title: "WhatsApp adds eSIMs, ends privacy opt‑out, nears ads"
 date: 2026-11-29T05:03:19.955Z
+modified_date: 2026-12-08T12:44:05.706Z
 tags: ["whatsapp","privacy","esim","ads"]
 hero_image: "/hero/2026-11-29-whatsapp-adds-esims-ends-privacy-opt-out-nears-ads-21673e.jpg"
 hero_image_credit_name: "Anton"
 hero_image_credit_url: "https://www.pexels.com/@anton-8100"
 visual_keyword: "smartphone screen showing WhatsApp chat with online status indicator"
 description: "WhatsApp now sells travel eSIMs, removes the Facebook‑data opt‑out, tests view‑once messages and a UI tweak, while its long‑promised ad rollout looms."
-sources_count: 5
+sources_count: 6
 author: "ryan-tanaka"
 ---
+
 
 ## eSIMs and a cleaner UI land on iOS
 WhatsApp rolled out in‑app travel eSIM purchases on iOS and simultaneously began testing view‑once messages and a cleaner interface. The changes arrived without fanfare, but the moment a user taps the new “Buy eSIM” button, the app jumps straight into a carrier‑provided QR code that can be activated without leaving the conversation.
@@ -33,3 +35,7 @@ Signal and Telegram have already capitalised on the discontent, each reporting s
 
 ## What to watch
 The next few months will reveal whether WhatsApp follows through on the ad‑in‑Status plan. Watch for an official rollout announcement from Facebook’s ad‑sales team and any accompanying changes to the app’s UI that might hint at ad placeholders. Equally important is the enforcement date of the February 8 privacy deadline; any pushback from regulators or a sudden EU‑specific amendment could reshape the data‑sharing landscape. Finally, monitor user sentiment on X/Twitter for spikes in migration to competing messengers, which would signal whether WhatsApp’s recent gambits are eroding its massive user base.
+
+## Updates
+
+- **2026-12-08** — Beyond the Theorem Economy ([source](https://davidbessis.substack.com/p/beyond-the-theorem-economy))
