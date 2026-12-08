@@ -1,19 +1,20 @@
 ---
 title: "Apple yanks Blued and Finka from China after regulator order"
 date: 2026-05-25T19:49:56.519Z
-modified_date: 2026-05-30T13:48:54.153Z
+modified_date: 2026-12-08T01:07:21.490Z
 tags: ["apple","blued","china"]
 hero_image: "/hero/2026-05-25-apple-yanks-blued-and-finka-from-china-after-regulator-order-765f23.jpg"
 hero_image_credit_name: "Airam Dato-on"
 hero_image_credit_url: "https://www.pexels.com/@airamdphoto"
 visual_keyword: "Apple storefront with Chinese regulatory symbols, muted colors"
 description: "Apple removed China’s two biggest gay dating apps following a Cyberspace Administration directive, spotlighting tightening LGBTQ controls and the apps’ health‑care pivot."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-05-25-apple-yanks-blued-and-finka-from-china-after-regulator-order-765f23.mp3"
 audio_bytes: 577664
 author: "lena-volkov"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Apple complies with Chinese regulator, removes Blued and Finka
@@ -45,4 +46,5 @@ The CAC has not indicated whether the removal of Blued and Finka is permanent. P
 
 ## Updates
 
+- **2026-12-08** — The Pixel 11 Pro XL deal puts it at just $849 right now ([source](https://9to5google.com/2026/12/07/the-pixel-11-pro-xl-deal-puts-it-at-just-849-right-now/))
 - **2026-05-30** — As the browser wars heat up, here are the hottest alternatives to Chrome and Safari in 2026 ([source](https://techcrunch.com/2026/05/30/as-the-browser-wars-heat-up-here-are-the-hottest-alternatives-to-chrome-and-safari-in-2026/))

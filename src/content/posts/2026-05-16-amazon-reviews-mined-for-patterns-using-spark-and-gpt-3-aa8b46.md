@@ -1,15 +1,17 @@
 ---
 title: "Amazon Reviews Mined for Patterns Using Spark and GPT-3"
 date: 2026-05-16T11:09:49.893Z
+modified_date: 2026-12-08T01:07:27.219Z
 tags: ["Amazon reviews","Spark analysis","GPT-3","product failure modes","network effects"]
 hero_image: "/hero/2026-05-16-amazon-reviews-mined-for-patterns-using-spark-and-gpt-3-aa8b46.jpg"
 hero_image_credit_name: "Towfiqu barbhuiya"
 hero_image_credit_url: "https://www.pexels.com/@towfiqu-barbhuiya-3440682"
 visual_keyword: "Amazon reviews"
 description: "Processing 80 million Amazon reviews with Spark reveals user behavior trends and product failure modes."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 80 million Amazon product reviews now exist as a dataset ripe for analysis. Researchers are using Apache Spark to process this deluge of data, uncovering patterns in review behavior that single-user tools like Excel can’t handle.
 
@@ -47,3 +49,6 @@ The data also shows a "long tail" effect. 80% of Amazon products receive less th
 
 The next frontier is real-time analysis. Current Spark-based tools process static datasets, but live review streams could trigger immediate quality alerts. Competitors like Walmart or TikTok Shop may soon offer similar analysis at scale. Watch for tools combining GPT-4 with distributed processing to handle 100 million+ review datasets by mid-2025.
 
+## Updates
+
+- **2026-12-08** — Vibe coding platform Anything is shutting down, hosted apps to go offline soon ([source](https://9to5mac.com/2026/12/07/vibe-coding-platform-anything-is-shutting-down-hosted-apps-to-go-offline-soon/))

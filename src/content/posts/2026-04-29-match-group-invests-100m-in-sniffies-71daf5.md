@@ -1,16 +1,17 @@
 ---
 title: "Match Group Invests $100M in Sniffies"
 date: 2026-04-29T06:28:58.657Z
-modified_date: 2026-12-04T07:05:21.479Z
+modified_date: 2026-12-08T01:07:50.281Z
 tags: ["Match Group","Sniffies","Online Dating"]
 hero_image: "/hero/2026-04-29-match-group-invests-100m-in-sniffies-71daf5.jpg"
 hero_image_credit_name: "Italo Crespi"
 hero_image_credit_url: "https://www.pexels.com/@italo-crespi-2169075"
 visual_keyword: "Sniffies"
 description: "Match invests in gay cruising app Sniffies"
-sources_count: 13
+sources_count: 14
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -71,6 +72,7 @@ The investment in Sniffies is a significant development in this trend, as it hig
 
 ## Updates
 
+- **2026-12-08** — iOS 27.3 adds brand new app icon in RC for unreleased Apple app ([source](https://9to5mac.com/2026/12/07/ios-27-3-adds-brand-new-app-icon-in-rc-for-unreleased-apple-app/))
 - **2026-12-04** — LM Studio brings Gmail, Google Calendar, and Drive integration to its agentic AI app ([source](https://9to5mac.com/2026/12/03/lm-studio-brings-gmail-google-calendar-and-drive-integration-to-its-agentic-ai-app/))
 - **2026-11-19** — Mid-week Android app deals and freebies: Dungeon Merge!, ISLANDERS, LEGO Bricktales, more ([source](https://9to5toys.com/2026/11/18/todays-highlight-google-play-deals-51/))
 - **2026-10-22** — Arc browser gets a sunset date, and users have two months to move on ([source](https://9to5mac.com/2026/10/22/arc-browser-gets-a-sunset-date-and-users-have-two-months-to-move-on/))

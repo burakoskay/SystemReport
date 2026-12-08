@@ -1,15 +1,17 @@
 ---
 title: "California’s quake paradox—small shocks, looming giants"
 date: 2026-11-29T05:10:39.646Z
+modified_date: 2026-12-08T01:05:32.268Z
 tags: ["earthquake","california","seismology","risk"]
 hero_image: "/hero/2026-11-29-california-s-quake-paradox-small-shocks-looming-giants-7eccda.jpg"
 hero_image_credit_name: "William Croucher"
 hero_image_credit_url: "https://www.pexels.com/@croucher"
 visual_keyword: "seismic fault line cutting through California mountains at sunset"
 description: "A recent M5.0 tremor and new research expose a silent decade in the Eastern Sierra, while tiny quakes reshape our understanding of seismic risk."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 ## A M5.0 tremor rattles Manhattan Beach
 
@@ -39,6 +41,9 @@ Emily Brodsky of UC Santa Cruz emphasized the statistical power of the enlar
 
 The convergence of a recent moderate tremor, an overdue seismic gap in the Eastern Sierra, and a flood of micro‑earthquake data suggests that California’s risk profile is shifting beneath the surface. Stakeholders should monitor the upcoming Earthquake Economic Resiliency Forum in Reno for policy proposals, track the Southern California Seismic Network’s updated catalog for emerging patterns, and watch FEMA’s evolving damage estimates for a potential magnitude 6 event in the Sierra. The next few months will reveal whether the “quiet” period is a false sense of security or a brief lull before a larger rupture reshapes the state’s seismic landscape.
 
+## Updates
+
+- **2026-12-08** — How a Secret Longevity Project in Bhutan Fell Apart ([source](https://www.wired.com/story/bhutan-secret-longevity-project-fell-apart/))
 
 [^1]: [newsday.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG9gNIiigbMlpa45dDbbHzRDbEtG94vvAgj65vYQYTYK0jMAmDkP9B6xh08E1s6D3tJKmbsQyf6fNgd5JttePdeTLpFnPg_jC_4kahBZRaaPvwKd93tzzQN-Y3GVoxDz2FRwlQbCwvZT7cidqkfvMvIbwrZTeT5QyoNSgSwbgecNXRRambBC4nasuzz)
 [^2]: [ksdk.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGIzpMRBqhpCjlWKtNpfWFf2iJMMLvU78slXRyg1VAS2JZLfofZeA85MZJtoflNvaQNK4ts_TljXelqY0OpReUXLCk3h6jJdbd2BMPobo4_uTiRluqqZiXfsNz1_MveAAjibKdrT1yvkSzpxY9_SaVQ9ZUDGam1BAzbDFsYPbMa4xZCNqSv1cEM9Td2mA3X6elR2BdaKVevK9vhjrJvvS7w2A8SVCe3dX8tSHn68nSW34oavag=)

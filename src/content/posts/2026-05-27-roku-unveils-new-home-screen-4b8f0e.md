@@ -1,19 +1,20 @@
 ---
 title: "Roku Unveils New Home Screen"
 date: 2026-05-27T15:57:48.942Z
-modified_date: 2026-11-06T20:14:17.732Z
+modified_date: 2026-12-08T01:05:15.012Z
 tags: ["Roku","Smart TV","AI-Powered Features"]
 hero_image: "/hero/2026-05-27-roku-unveils-new-home-screen-4b8f0e.jpg"
 hero_image_credit_name: "Andrey Matveev"
 hero_image_credit_url: "https://www.pexels.com/@zeleboba"
 visual_keyword: "Home Screen"
 description: "Roku launches new Home Screen with AI and 'Top Picks'"
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-05-27-roku-unveils-new-home-screen-4b8f0e.mp3"
 audio_bytes: 574111
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ The smart TV market is highly competitive, with several major players vying for 
 
 ## Updates
 
+- **2026-12-08** — Jensen Huang and Nvidia’s Top Lawyer Can’t Get Their Stories Straight ([source](https://www.wired.com/story/jensen-huang-and-nvidias-top-lawyer-cant-get-their-stories-straight/))
 - **2026-11-06** — RIP Cybertruck. You Were Unloved, Unwanted, and Utterly Absurd ([source](https://www.wired.com/story/rip-cybertruck-you-were-unloved-unwanted-and-utterly-absurd/))
 - **2026-11-05** — Google is ditching Firebase Studio soon, and it wants you to use its newer AI tools instead ([source](https://www.engadget.com/2308541/google-is-ditching-firebase-studio-soon-and-it-wants-you-to-use-its-newer-ai-tools-instead/))
 - **2026-10-16** — Apple’s new App Store rules crack down on AI nudification and ‘bait-and-switch’ apps ([source](https://9to5mac.com/2026/10/16/apples-new-app-store-rules-crack-down-on-ai-nudification-and-bait-and-switch-apps/))

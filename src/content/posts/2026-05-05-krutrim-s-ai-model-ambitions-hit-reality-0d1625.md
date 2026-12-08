@@ -1,16 +1,17 @@
 ---
 title: "Krutrim's AI Model Ambitions Hit Reality"
 date: 2026-05-05T17:44:33.288Z
-modified_date: 2026-11-02T19:57:16.491Z
+modified_date: 2026-12-08T01:06:58.505Z
 tags: ["AI","Krutrim","Cloud Services","India"]
 hero_image: "/hero/2026-05-05-krutrim-s-ai-model-ambitions-hit-reality-0d1625.jpg"
 hero_image_credit_name: "Brett Sayles"
 hero_image_credit_url: "https://www.pexels.com/@brett-sayles"
 visual_keyword: "cloud-services"
 description: "India's first GenAI unicorn shifts to cloud services amid economic challenges."
-sources_count: 8
+sources_count: 9
 author: "maya-chen"
 ---
+
 
 
 
@@ -61,6 +62,7 @@ What to watch: Krutrim's cloud services offerings and their adoption by business
 
 ## Updates
 
+- **2026-12-08** — Galaxy S27 leak suggests a softer price bump for Ultra, leaving base models untouched ([source](https://9to5google.com/2026/12/07/galaxy-s27-prices-might-increase-less-than-expected/))
 - **2026-11-02** — A fresh wave of cyberattacks has hit Europe’s supermarket refrigerators, destroying food across countries ([source](https://techcrunch.com/2026/11/02/a-fresh-wave-of-cyberattacks-has-hit-europes-supermarket-refrigerators-destroying-food-across-countries/))
 - **2026-10-13** — A Dynamic and Distributed Virtual GPU Cloud Built on Idle Apple Silicon Devices ([source](https://machinelearning.apple.com/research/distributed-gpu-cloud))
 - **2026-09-30** — Google launches Fitbit Air in India, though its high price might deter the masses ([source](https://techcrunch.com/2026/09/30/google-launches-fitbit-air-in-india-though-its-high-price-might-deter-the-masses/))
