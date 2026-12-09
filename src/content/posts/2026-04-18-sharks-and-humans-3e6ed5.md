@@ -1,18 +1,19 @@
 ---
 title: "Sharks and Humans"
 date: 2026-04-18T16:31:34.633Z
-modified_date: 2026-11-09T20:22:18.496Z
+modified_date: 2026-12-09T14:09:42.905Z
 tags: ["Climate Change","Evolution","Sharks"]
 hero_image: "/hero/2026-04-18-sharks-and-humans-3e6ed5.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "Sharks"
 description: "Sharks overheating, human evolution accelerates"
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-04-18-sharks-and-humans-3e6ed5.wav"
 audio_bytes: 3152694
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -33,6 +34,7 @@ Great white sharks face extinction due to warming waters. Humans must take actio
 
 ## Updates
 
+- **2026-12-09** — Turn NASA’s stunning Roman images into your own Vision Pro Environments ([source](https://9to5mac.com/2026/12/09/nasa-roman-vision-pro-environments-visionos-27/))
 - **2026-11-09** — Scientists May Have Discovered a Massive Starless Galaxy ([source](https://www.wired.com/story/scientists-discover-massive-starless-galaxy/))
 - **2026-09-10** — The AI Researcher Who Just Quit Anthropic Says It’s ‘Crunch Time for Humanity’ ([source](https://www.wired.com/story/anthropic-researcher-quits-jacob-coxon-ai-fears-humanity/))
 - **2026-08-18** — Apple appears to have leaked its camera-equipped AirPods ([source](https://www.engadget.com/2238891/apple-appears-to-have-leaked-its-camera-equipped-airpods/))

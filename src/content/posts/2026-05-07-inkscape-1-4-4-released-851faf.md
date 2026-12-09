@@ -1,16 +1,17 @@
 ---
 title: "Inkscape 1.4.4 Released"
 date: 2026-05-07T03:46:09.517Z
-modified_date: 2026-09-28T19:06:55.081Z
+modified_date: 2026-12-09T14:09:13.827Z
 tags: ["Inkscape","open-source","vector graphics editor"]
 hero_image: "/hero/2026-05-07-inkscape-1-4-4-released-851faf.jpg"
 hero_image_credit_name: "Steve A Johnson"
 hero_image_credit_url: "https://www.pexels.com/@steve"
 visual_keyword: "Inkscape 1.4.4"
 description: "Inkscape 1.4.4 has been released, offering bug fixes and performance improvements to the popular open-source vector graphics editor."
-sources_count: 18
+sources_count: 19
 author: "maya-chen"
 ---
+
 
 
 
@@ -57,6 +58,7 @@ The release of Inkscape 1.4.4 also highlights the importance of open-source soft
 
 ## Updates
 
+- **2026-12-09** — Magic: The Gathering is getting a Star Wars collab in 2027 ([source](https://www.engadget.com/2340165/magic-the-gathering-is-getting-a-star-wars-collab-in-2027/))
 - **2026-09-28** — MAVI bets on the AI boom creating demand for a new kind of accountant ([source](https://techcrunch.com/2026/09/28/mavi-bets-on-the-ai-boom-creating-demand-for-a-new-kind-of-accountant/))
 - **2026-08-20** — WhatsApp is working on even more Liquid Glass interface changes on iOS ([source](https://9to5mac.com/2026/08/20/whatsapp-is-working-on-even-more-liquid-glass-interface-changes-on-ios/))
 - **2026-05-30** — I went to the so-called ‘steroid Olympics,’ to understand why Silicon Valley is obsessed with peptides ([source](https://techcrunch.com/2026/05/29/i-went-to-the-so-called-steroid-olympics-to-understand-why-silicon-valley-is-obsessed-with-peptides/))

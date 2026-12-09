@@ -1,15 +1,17 @@
 ---
 title: "Google Cracks Down on Employee Reviews"
 date: 2026-05-02T14:54:14.859Z
+modified_date: 2026-12-09T14:06:48.571Z
 tags: ["Google","Reviews","Fake Reviews"]
 hero_image: "/hero/2026-05-02-google-cracks-down-on-employee-reviews-7dd7d6.jpg"
 hero_image_credit_name: "Shantanu Kumar"
 hero_image_credit_url: "https://www.pexels.com/@theshantanukr"
 visual_keyword: "Google My Business"
 description: "Google bans negative reviews of former employers on its business tool, aiming to make reviews more accurate."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 ## Google Takes Aim at Fake Reviews
@@ -52,3 +54,6 @@ The importance of online reviews cannot be overstated. A recent study found that
 
 In conclusion, Google's new policy is a step towards making online reviews more accurate. However, it's unclear how effective the policy will be in preventing businesses from manipulating the system. As the importance of online reviews continues to grow, it's likely that we'll see more companies trying to game the system. Ultimately, the success of Google's policy will depend on its ability to balance the needs of businesses and consumers.
 
+## Updates
+
+- **2026-12-09** — New York Is Using AI to Clean Up ‘Policy Sludge’ ([source](https://www.wired.com/story/new-york-is-using-ai-to-clean-up-policy-sludge/))

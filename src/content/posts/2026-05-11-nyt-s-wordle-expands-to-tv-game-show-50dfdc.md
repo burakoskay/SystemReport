@@ -1,16 +1,17 @@
 ---
 title: "NYT's Wordle Expands to TV Game Show"
 date: 2026-05-11T15:22:07.850Z
-modified_date: 2026-09-30T20:29:09.915Z
+modified_date: 2026-12-09T14:08:35.005Z
 tags: ["Wordle","TV Game Show","Mobile Gaming"]
 hero_image: "/hero/2026-05-11-nyt-s-wordle-expands-to-tv-game-show-50dfdc.jpg"
 hero_image_credit_name: "İdil  Çelikler"
 hero_image_credit_url: "https://www.pexels.com/@idilcelikler"
 visual_keyword: "Wordle"
 description: "Wordle becomes a TV game show"
-sources_count: 4
+sources_count: 5
 author: "sam-whitfield"
 ---
+
 
 
 ## Wordle Takes the Leap to Television
@@ -36,4 +37,5 @@ The TV adaptation of Wordle will require significant technical expertise to brin
 
 ## Updates
 
+- **2026-12-09** — Brand-new PS5 games can ship on disc in 2028 ([source](https://www.theverge.com/games/1052315/sony-playstation-disc-games-order-deadline))
 - **2026-09-30** — All the latest news on Meta’s cute, creepy Muse AI agent ([source](https://www.theverge.com/ai-artificial-intelligence/1002671/meta-muse-ai))

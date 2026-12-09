@@ -1,19 +1,20 @@
 ---
 title: "Burning Man’s Soul Cracks Under Wealth, Weather, and Money Woes"
 date: 2026-08-30T09:41:14.017Z
-modified_date: 2026-11-08T21:35:09.426Z
+modified_date: 2026-12-09T14:07:07.999Z
 tags: ["burning-man","festival","culture","weather","finance"]
 hero_image: "/hero/2026-08-30-burning-man-s-soul-cracks-under-wealth-weather-and-money-woes-aefb84.jpg"
 hero_image_credit_name: "Stephen Leonardi"
 hero_image_credit_url: "https://www.pexels.com/@stephen-leonardi-587681991"
 visual_keyword: "dusty desert festival with towering wooden effigy and crowds"
 description: "Ticket shortfalls, mud‑filled playa, and elite camps expose a festival drifting from its radical roots."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-08-30-burning-man-s-soul-cracks-under-wealth-weather-and-money-woes-aefb84.mp3"
 audio_bytes: 604622
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Ticket Shortfall and Financial Strain
@@ -64,4 +65,5 @@ The next board meeting of the Burning Man Project, scheduled for early September
 
 ## Updates
 
+- **2026-12-09** — Meet the Alleged Left-Wing ‘Terror Group’ No One Has Heard Of ([source](https://www.wired.com/story/turtle-island-liberation-front-antifa-terrorism-bomb-plot/))
 - **2026-11-08** — What does the Xbox Series X have that the Playstation 5 Pro doesn't? ([source](https://www.engadget.com/2309608/what-xbox-series-x-has-playstation-5-pro-doesnt/))

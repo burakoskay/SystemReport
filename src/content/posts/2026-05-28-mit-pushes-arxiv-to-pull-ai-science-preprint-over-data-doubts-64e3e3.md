@@ -1,19 +1,20 @@
 ---
 title: "MIT pushes arXiv to pull AI‑science preprint over data doubts"
 date: 2026-05-28T20:38:38.473Z
-modified_date: 2026-11-10T03:59:41.469Z
+modified_date: 2026-12-09T14:07:17.763Z
 tags: ["ai","research-integrity","preprints","arxiv","mit"]
 hero_image: "/hero/2026-05-28-mit-pushes-arxiv-to-pull-ai-science-preprint-over-data-doubts-64e3e3.jpg"
 hero_image_credit_name: "Berke  Can"
 hero_image_credit_url: "https://www.pexels.com/@berkecanavci"
 visual_keyword: "academic office with red withdrawal notice on a digital preprint repository"
 description: "MIT’s confidential review found no confidence in the data behind a high‑profile AI‑science preprint, prompting a formal request for its removal from arXiv."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-05-28-mit-pushes-arxiv-to-pull-ai-science-preprint-over-data-doubts-64e3e3.mp3"
 audio_bytes: 617788
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ Watch for arXiv’s response to MIT’s request and any subsequent policy revisi
 
 ## Updates
 
+- **2026-12-09** — Rivian’s new point-to-point driving assistant surprised me with its confidence ([source](https://www.theverge.com/transportation/1052410/rivian-point-to-point-hands-free-driving-test-drive))
 - **2026-11-10** — Show HN: Every satellite that passed over any place this week, and its photos ([source](https://www.watched.earth))
 - **2026-09-10** — The iPhone Duo’s hardware doesn’t look special, but its software might be ([source](https://www.theverge.com/tech/993300/iphone-duo-hardware-software-android-samsung-oppo))
 - **2026-09-04** — ICE Wants to Know Everyone Who Bought a Certain Green Beanie From REI in the Last 2 Years ([source](https://www.wired.com/story/ice-wants-to-know-who-bought-a-certain-green-beanie-from-rei-in-the-last-2-years/))
