@@ -1,16 +1,17 @@
 ---
 title: "Infrasound Waves Offer New Fire Suppression Method"
 date: 2026-05-02T13:26:22.717Z
-modified_date: 2026-12-09T14:10:02.164Z
+modified_date: 2026-12-10T06:06:21.543Z
 tags: ["fire safety","acoustic fire suppression","infrasound waves"]
 hero_image: "/hero/2026-05-02-infrasound-waves-offer-new-fire-suppression-method-b3893c.jpg"
 hero_image_credit_name: "𝑒𝑏𝑟𝑎𝑟"
 hero_image_credit_url: "https://www.pexels.com/@2149896912"
 visual_keyword: "fire"
 description: "Acoustic system uses low-frequency sound to extinguish kitchen fires, but questions remain on effectiveness and scalability."
-sources_count: 32
+sources_count: 33
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -109,6 +110,7 @@ Regulatory bodies will also play a critical role in the adoption of acoustic fir
 
 ## Updates
 
+- **2026-12-10** — 9to5Mac Daily: December 9, 2026 – Robot HomeView rumors, macOS 27.3 ([source](https://9to5mac.com/2026/12/09/daily-december-9-2026/))
 - **2026-12-09** — 9to5Mac Daily: December 8, 2026 – iOS 27.3 RC, HomeView update ([source](https://9to5mac.com/2026/12/08/daily-december-8-2026/))
 - **2026-12-08** — 9to5Mac Daily: December 7, 2026 – iPhone accessory and new product rumors ([source](https://9to5mac.com/2026/12/07/daily-december-7-2026/))
 - **2026-11-26** — Readdle’s Documents app adds voice recording with transcripts, summaries, more ([source](https://9to5mac.com/2026/11/26/readdles-documents-app-adds-voice-recording-with-transcripts-summaries-more/))

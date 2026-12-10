@@ -1,16 +1,17 @@
 ---
 title: "Dell’s missed Mac OS X deal reveals Jobs’ cross‑platform gamble"
 date: 2026-09-02T02:34:20.656Z
-modified_date: 2026-12-04T07:05:15.744Z
+modified_date: 2026-12-10T06:06:31.949Z
 tags: ["apple","dell","history","software","tech"]
 hero_image: "/hero/2026-09-02-dell-s-missed-mac-os-x-deal-reveals-jobs-cross-platform-gamble-012f99.jpg"
 hero_image_credit_name: "Derek Xing"
 hero_image_credit_url: "https://www.pexels.com/@derek-xing-345263431"
 visual_keyword: "Steve Jobs and Michael Dell shaking hands over a vintage computer"
 description: "Michael Dell recounts a failed 1990s pitch by Steve Jobs to ship Mac OS X on Dell PCs, exposing the strategic stakes behind the missed partnership."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -42,6 +43,7 @@ Dell’s memoir will likely spark renewed interest in Apple’s missed cross‑p
 
 ## Updates
 
+- **2026-12-10** — Apple showcases French R&D lab as Ternus meets astronaut who used iPhone aboard the ISS ([source](https://9to5mac.com/2026/12/09/apple-showcases-french-rd-lab-as-ternus-meets-astronaut-who-used-iphone-aboard-the-iss/))
 - **2026-12-04** — Report: Apple’s global shipment share grew across three major product categories in Q3 ([source](https://9to5mac.com/2026/12/03/report-apples-global-shipment-share-grew-across-three-major-product-categories-in-q3/))
 - **2026-09-29** — The warning signs that your iPhone battery needs to be replaced ([source](https://www.engadget.com/2269219/warning-signs-replace-iphone-battery/))
 - **2026-09-07** — The Huawei Mate XT2 is the world's first tri-panel foldable with a built-in privacy display ([source](https://www.engadget.com/2252175/huawei-mate-xt2-worlds-first-foldable-with-built-in-privacy-display/))

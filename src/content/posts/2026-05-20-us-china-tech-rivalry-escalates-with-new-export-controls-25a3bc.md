@@ -1,16 +1,17 @@
 ---
 title: "US-China tech rivalry escalates with new export controls"
 date: 2026-05-20T18:37:48.701Z
-modified_date: 2026-11-18T00:22:43.478Z
+modified_date: 2026-12-10T06:06:52.770Z
 tags: ["semiconductor exports","AI GPU restrictions","US-China trade war","national security controls","tech supply chain"]
 hero_image: "/hero/2026-05-20-us-china-tech-rivalry-escalates-with-new-export-controls-25a3bc.jpg"
 hero_image_credit_name: "Nothing Ahead"
 hero_image_credit_url: "https://www.pexels.com/@ian-panelo"
 visual_keyword: "geopolitical conflict in tech industry"
 description: "New US export curbs on AI GPUs and China's material bans redefine semiconductor tensions."
-sources_count: 18
+sources_count: 19
 author: "maya-chen"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ Monitor these three developments: (1) How Chinese firms respond to GPU shortages
 
 ## Updates
 
+- **2026-12-10** — Flighty Passport recaps your year of travel and compares it with others ([source](https://9to5mac.com/2026/12/09/flighty-passport-recaps-your-year-of-travel-and-compares-it-with-others/))
 - **2026-11-18** — Jeff Bezos says he was ‘heavily involved’ in picking the new James Bond ([source](https://www.theverge.com/entertainment/1036110/jeff-bezos-james-bond-casting-amazon))
 - **2026-11-12** — Netflix releases new trailer for Ray Gunn ([source](https://arstechnica.com/culture/2026/11/netflix-releases-new-trailer-for-ray-gunn/))
 - **2026-11-06** — Rocco’s Black Friday Sale: Smart Fridges Hit Their Lowest Prices of 2026 ([source](https://www.wired.com/story/rocco-black-friday-sale-2026/))

@@ -1,16 +1,17 @@
 ---
 title: "Google Unveils Gemini 3.5 Flash and Spark"
 date: 2026-05-19T18:10:45.206Z
-modified_date: 2026-11-20T18:18:06.437Z
+modified_date: 2026-12-10T06:05:08.625Z
 tags: ["Google","Gemini 3.5 Flash","Agentic AI"]
 hero_image: "/hero/2026-05-19-google-unveils-gemini-3-5-flash-and-spark-bfdee9.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "AI"
 description: "Google bets on agentic AI"
-sources_count: 15
+sources_count: 16
 author: "maya-chen"
 ---
+
 
 
 
@@ -40,6 +41,7 @@ The launch of Gemini 3.5 Flash and Spark has significant implications for variou
 
 ## Updates
 
+- **2026-12-10** — Pixel Camera 11.3 rolling out ‘Quick access’ slider redesign, Launch mode [U] ([source](https://9to5google.com/2026/12/09/pixel-camera-11-3/))
 - **2026-11-20** — Alleged Pixel 11 Pro prototype had HiLight and a temperature sensor ([source](https://9to5google.com/2026/11/20/alleged-pixel-11-pro-prototype-had-hilight-and-a-temperature-sensor/))
 - **2026-11-03** — Launch HN: Momentic (YC W24) – Agents that catch bugs by using your app ([source](https://momentic.ai/))
 - **2026-10-28** — Google announces Gemini 4 Carbon with ‘significant gains across coding and agentic tasks’ ([source](https://9to5google.com/2026/10/28/gemini-4-carbon-announcement/))

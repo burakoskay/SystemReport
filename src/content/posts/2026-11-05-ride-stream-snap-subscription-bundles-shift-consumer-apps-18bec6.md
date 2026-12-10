@@ -1,18 +1,20 @@
 ---
 title: "Ride, Stream, Snap: Subscription Bundles Shift Consumer Apps"
 date: 2026-11-05T17:57:48.683Z
+modified_date: 2026-12-10T06:07:03.185Z
 tags: ["subscriptions","bundling","tech","streaming","rideshare"]
 hero_image: "/hero/2026-11-05-ride-stream-snap-subscription-bundles-shift-consumer-apps-18bec6.jpg"
 hero_image_credit_name: "Asad Photo Maldives"
 hero_image_credit_url: "https://www.pexels.com/@asadphoto"
 visual_keyword: "urban collage of ride‑share app, airplane seat screen, and Snapchat lenses"
 description: "Lyft joins DoorDash's DashPass, Spotify lands on United flights, and Snap tops 30 million paid users, highlighting a new wave of subscription bundling."
-sources_count: 6
-author: "ryan-tanaka"
+sources_count: 7
 audio_path: "/audio/2026-11-05-ride-stream-snap-subscription-bundles-shift-consumer-apps-18bec6.mp3"
 audio_bytes: 632416
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 Lyft is now part of DoorDash's DashPass for $10 a month. The move lets DashPass members use Lyft Go without an extra charge.
 
@@ -47,3 +49,7 @@ Critics warn that bundling can obscure true costs. When a user pays $10 for Dash
 ## What to watch
 
 Watch how Lyft's DashPass uptake compares to its standalone ride‑share app usage over the next six months. Track United's passenger satisfaction scores as the Spotify integration matures. Monitor Snap's quarterly reports for any changes in paid‑subscriber growth, especially as competitors launch their own AI lens suites. These data points will reveal whether bundled subscriptions are a fleeting experiment or a lasting restructuring of consumer spending.
+
+## Updates
+
+- **2026-12-10** — Anthropic launches Explore for sharing Claude creations, claim your username ([source](https://9to5mac.com/2026/12/09/anthropic-launches-explore-for-sharing-claude-tools-at-work/))

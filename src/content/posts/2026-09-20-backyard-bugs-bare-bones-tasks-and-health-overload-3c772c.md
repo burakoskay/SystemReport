@@ -1,16 +1,17 @@
 ---
 title: "Backyard Bugs, Bare‑Bones Tasks, and Health Overload"
 date: 2026-09-20T17:19:56.820Z
-modified_date: 2026-11-23T02:08:20.201Z
+modified_date: 2026-12-10T06:02:52.902Z
 tags: ["tech review","product roundup","consumer gadgets"]
 hero_image: "/hero/2026-09-20-backyard-bugs-bare-bones-tasks-and-health-overload-3c772c.jpg"
 hero_image_credit_name: "Anastasiya Badun"
 hero_image_credit_url: "https://www.pexels.com/@badun"
 visual_keyword: "a backyard patio with a sleek mosquito repellent device, a minimalist Mac laptop displaying a plain text task list, a smartwatch on a wrist showing health metrics, a bird feeder with a small camera"
 description: "A deep dive into Thermacell's LIV 2.0, the Tasks.txt Mac app, Samsung's Galaxy Watch9, and top bird‑lover gifts, with take‑aways for tech‑savvy consumers."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 Thermocell's LIV 2.0 finally gave my patio a fighting chance against mosquitoes, but the device costs enough to make you question whether the bite‑free evenings are worth the price tag.
@@ -59,6 +60,7 @@ Thermacell plans to release a lower‑cost cartridge later this year; early adop
 
 ## Updates
 
+- **2026-12-10** — OpenAI ‘Power Users’ Are Driving Up Water and Energy Use ([source](https://www.wired.com/story/openai-power-users-water-and-energy-use/))
 - **2026-11-23** — We haven’t seen the last of the major tech outages ([source](https://www.theverge.com/tech/1039851/major-tech-outages))
 
 [^1]: [bestbuy.ca](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHtD0bavTMsfzuXHWuBRq-eY0GcmOQA4rEULiY0WBnLdf7L1kKJzruEe2vZdowdu-9f5Uvp5ywyZgBqxhPwxEUmY90rgY3Q_4A_gseEN24r8Yi9fNiN7tzIZ3wfrhwlalmsCxzz3VQQpeIFvUgPcl6vcZfKbNV5SQcflc-oAIBJ8BRA1jDfCmeW-sy6Q2xp4luxy5MgJ9zunuVicy6y)

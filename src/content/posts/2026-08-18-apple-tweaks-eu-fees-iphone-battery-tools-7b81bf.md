@@ -1,16 +1,17 @@
 ---
 title: "Apple tweaks EU fees, iPhone battery tools"
 date: 2026-08-18T22:31:41.924Z
-modified_date: 2026-12-09T14:08:15.708Z
+modified_date: 2026-12-10T06:06:00.624Z
 tags: ["apple","eu","battery","homepod"]
 hero_image: "/hero/2026-08-18-apple-tweaks-eu-fees-iphone-battery-tools-7b81bf.jpg"
 hero_image_credit_name: "Brett Jordan"
 hero_image_credit_url: "https://www.pexels.com/@brettjordan"
 visual_keyword: "iPhone screen showing battery health metrics with percentage and cycle count"
 description: "Apple rolls out new EU commission rates, clarifies iPhone battery health access, and leaks a HomePod display via macOS beta code."
-sources_count: 17
+sources_count: 18
 author: "david-okafor"
 ---
+
 
 
 
@@ -53,6 +54,7 @@ Track the European Commission's next enforcement notice; any deviation from the 
 
 ## Updates
 
+- **2026-12-10** — OpenAI is testing a ChatGPT feature for people who avoid phone calls ([source](https://9to5mac.com/2026/12/09/openai-is-testing-a-chatgpt-feature-for-people-who-avoid-phone-calls/))
 - **2026-12-09** — Anthropic blocks Claude from cybersecurity research that could crack encryption ([source](https://www.theverge.com/ai-artificial-intelligence/1052360/anthropic-claude-cryptography-encryption-research))
 - **2026-11-29** — Setting Up Apple’s New Parental Controls Was an Absolute Bloody Nightmare ([source](https://www.wired.com/story/apple-new-ios-parental-controls-nightmare/))
 - **2026-11-25** — Apple has iPads running macOS already, but don’t get too excited ([source](https://9to5mac.com/2026/11/25/apple-has-ipads-running-macos-already-but-dont-get-too-excited/))

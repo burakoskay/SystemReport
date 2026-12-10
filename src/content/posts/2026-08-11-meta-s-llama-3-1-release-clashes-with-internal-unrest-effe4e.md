@@ -1,15 +1,17 @@
 ---
 title: "Meta's Llama 3.1 release clashes with internal unrest"
 date: 2026-08-11T12:59:17.880Z
+modified_date: 2026-12-10T06:04:06.043Z
 tags: ["meta","llama","ai","advertising","capex"]
 hero_image: "/hero/2026-08-11-meta-s-llama-3-1-release-clashes-with-internal-unrest-effe4e.jpg"
 hero_image_credit_name: "Field Engineer"
 hero_image_credit_url: "https://www.pexels.com/@field-engineer-147254"
 visual_keyword: "conference room with stressed engineers and server racks"
 description: "Meta rolls out Llama 3.1 405B, a competitive open model, while employee morale sours and the company eyes a new 'Avocado' system amid rising capex."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 Meta shipped Llama 3.1, a 405‑billion‑parameter open‑weight model that sits next to Anthropic’s Claude 3 and OpenAI’s GPT‑4o in raw size. The launch pushes Meta’s open‑source AI narrative forward and adds quantized FP8 versions that run on a single 8‑GPU node.
 
@@ -44,3 +46,7 @@ The tension between open‑source ambition and the need for a clear ROI on multi
 ## What to watch
 
 Track the Q1 2026 Avocado launch and any licensing announcements. Monitor Meta’s capex spend against FY 26 guidance; a deviation could signal a shift in AI priorities. Keep an eye on employee sentiment—especially any further petitions or public outbursts—as morale may affect the speed of model development. Finally, watch adoption metrics for Llama 3.1 in the open‑source community; strong external uptake could pressure Meta to keep future models open, while tepid uptake may push the company toward a more closed, revenue‑focused approach.
+
+## Updates
+
+- **2026-12-10** — Meta faces UK antitrust investigation over blocking third-party AI agents from WhatsApp ([source](https://www.engadget.com/2341499/meta-faces-uk-antitrust-investigation-over-blocking-third-party-ai-agents-from-whatsapp/))

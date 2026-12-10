@@ -1,19 +1,22 @@
 ---
 title: "Apple Home Hub"
 date: 2026-08-03T02:12:09.671Z
-modified_date: 2026-12-09T14:10:11.840Z
+modified_date: 2026-12-10T06:07:24.200Z
 tags: ["Apple Home","Smart Home","HomeKit"]
 hero_image: "/hero/2026-08-03-apple-home-hub-ce88bf.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "Smart Home Devices"
 description: "Apple Home requires a dedicated hub"
-sources_count: 10
+sources_count: 13
 audio_path: "/audio/2026-08-03-apple-home-hub-ce88bf.mp3"
 audio_bytes: 587277
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
+
+
 
 
 
@@ -43,6 +46,9 @@ The requirement for a dedicated Apple Home hub has significant implications for 
 
 ## Updates
 
+- **2026-12-10** — Meta's Universal Brain Model: one encoder for five brain devices, 113k hours ([source](https://github.com/facebookresearch/universal-brain))
+- **2026-12-10** — Apple releases beautiful new wallpaper for iPhone and Mac, download here ([source](https://9to5mac.com/2026/12/09/apple-releases-beautiful-new-wallpaper-for-iphone-and-mac-download-here/))
+- **2026-12-10** — Anker’s 140W charger can power four gadgets at once, and it’s down to $60 ([source](https://www.theverge.com/gadgets/1053041/anker-charger-140w-4-port-pd-3-1-with-usb-c-cable-deal-sale))
 - **2026-12-09** — Apple TV lands 32 Emmy nominations for its kids and family programming ([source](https://9to5mac.com/2026/12/08/apple-tv-lands-32-emmy-nominations-for-its-kids-and-family-programming/))
 - **2026-11-12** — Pre-orders for some Apple Home Collection devices will open November 13 ([source](https://www.engadget.com/2314724/pre-orders-for-some-apple-home-collection-devices-will-open-november-13/))
 - **2026-10-29** — Apple and OpenAI trade secrets lawsuit now has an official trial date ([source](https://9to5mac.com/2026/10/28/apple-and-openai-trade-secrets-lawsuit-now-has-an-official-trial-date/))

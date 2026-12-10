@@ -1,16 +1,17 @@
 ---
 title: "FCC Waiver Delay and Hidden Water Costs in AI"
 date: 2026-05-12T03:49:34.346Z
-modified_date: 2026-09-22T20:46:46.892Z
+modified_date: 2026-12-10T06:04:16.556Z
 tags: ["fcc","ai-infrastructure","water-usage","cybersecurity","regulation"]
 hero_image: "/hero/2026-05-12-fcc-waiver-delay-and-hidden-water-costs-in-ai-ded625.jpg"
 hero_image_credit_name: "Elena Blessing"
 hero_image_credit_url: "https://www.pexels.com/@elena-blessing-355784"
 visual_keyword: "data center cooling towers under desert sky with power lines"
 description: "FCC delays foreign router bans until 2029; data centers guzzle water undetected. The infrastructure stakes."
-sources_count: 7
+sources_count: 8
 author: "elena-marchetti"
 ---
+
 
 
 
@@ -42,6 +43,7 @@ The parallels to the 2008 financial crisis are striking: opaque systems, delayed
 
 ## Updates
 
+- **2026-12-10** — ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella ([source](https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/))
 - **2026-09-22** — Apple TV: ‘The Sisters Grimm’ gets season 2 trailer ahead of October premiere ([source](https://9to5mac.com/2026/09/22/apple-tv-the-sisters-grimm-gets-season-2-trailer-ahead-of-october-premiere/))
 - **2026-08-26** — US seizes domains of Chinese botnet used to hack NASA, Justice Department, and the Senate ([source](https://techcrunch.com/2026/08/26/us-seizes-domains-of-chinese-botnet-used-to-hack-nasa-justice-department-and-the-senate/))
 - **2026-08-21** — HoverAir’s transforming modular drone has already been halted in the US ([source](https://www.theverge.com/tech/983500/hoverair-versa-halted-us-fcc-drone-ban-indiegogo))

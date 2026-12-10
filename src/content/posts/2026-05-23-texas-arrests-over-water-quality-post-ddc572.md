@@ -1,16 +1,17 @@
 ---
 title: "Texas arrests over water-quality post"
 date: 2026-05-23T19:24:58.303Z
-modified_date: 2026-10-13T17:19:08.351Z
+modified_date: 2026-12-10T06:03:45.087Z
 tags: ["law","hardware","open-source","immigration","piracy"]
 hero_image: "/hero/2026-05-23-texas-arrests-over-water-quality-post-ddc572.jpg"
 hero_image_credit_name: "Markus Spiske"
 hero_image_credit_url: "https://www.pexels.com/@markusspiske"
 visual_keyword: "digital collage of microcode dump, courtroom gavel, Ruby shell code, streaming app interface"
 description: "A roundup of recent tech‑law clashes, vintage microcode research, open‑source shell launch, and a major anti‑piracy sweep."
-sources_count: 9
+sources_count: 10
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -52,6 +53,7 @@ Watch for the Texas district attorney's decision on whether to file charges, whi
 
 ## Updates
 
+- **2026-12-10** — YouTube now shows different thumbnails to different people ([source](https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails))
 - **2026-10-13** — Buying Apple’s wall-mounted HomeView? The mount costs extra ([source](https://www.theverge.com/tech/1010164/apple-homeview-wall-mounted-sold-separately))
 - **2026-09-13** — Trump and Mike Johnson think the AI industry is overreacting ([source](https://www.theverge.com/ai-artificial-intelligence/994441/trump-mike-johnson-ai-industry-overreacting))
 - **2026-09-13** — This unique retro dock adds a flip-up display, Thunderbolt 5, & 8TB storage to your Mac [Video] ([source](https://9to5mac.com/2026/09/13/this-unique-retro-dock-adds-a-flip-up-display-thunderbolt-5-8tb-storage-to-your-mac-wokyis-g5-g7-video/))
