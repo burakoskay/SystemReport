@@ -1,18 +1,20 @@
 ---
 title: "Google adds agentic AI to Gemini, shifts enterprise focus"
 date: 2026-10-08T19:42:57.420Z
+modified_date: 2026-12-11T01:02:35.667Z
 tags: ["google","gemini","ai","enterprise"]
 hero_image: "/hero/2026-10-08-google-adds-agentic-ai-to-gemini-shifts-enterprise-focus-31bcdd.jpg"
 hero_image_credit_name: "Brett Jordan"
 hero_image_credit_url: "https://www.pexels.com/@brettjordan"
 visual_keyword: "digital assistant interface with email icon and business app icons"
 description: "Google turns Gemini into an AI agent that can plan, execute tasks, and interface with business apps, while its CEO warns AI progress is slowing."
-sources_count: 6
-author: "maya-chen"
+sources_count: 7
 audio_path: "/audio/2026-10-08-google-adds-agentic-ai-to-gemini-shifts-enterprise-focus-31bcdd.mp3"
 audio_bytes: 600443
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 Google turned Gemini into an AI‑driven agent that can plan, execute, and hand off work across business applications. The move marks the company’s first push to embed autonomous AI directly into enterprise workflows.
 
@@ -47,3 +49,7 @@ Finally, the rollout coincides with Google’s decision to end free cellular acc
 ## What to watch
 
 In the coming months, watch for the first wave of enterprise pilots that test Gemini’s agentic workflow at scale. Key metrics will include task completion rates, error recovery times, and the frequency of human overrides. Google’s next public update—expected in early Q1 2025—should reveal pricing tiers and any limits on sub‑agent usage. Competitors’ responses, especially any new plugin ecosystems from OpenAI or Meta, will also shape whether Gemini becomes a de‑facto standard for AI‑driven business automation.
+
+## Updates
+
+- **2026-12-11** — 8 of the best gadget stocking stuffers under $25 that are actually worth giving ([source](https://www.engadget.com/2342257/best-gadget-stocking-stuffers-under-25-dollars-worth-giving/))

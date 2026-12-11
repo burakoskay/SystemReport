@@ -1,16 +1,17 @@
 ---
 title: "Helsing Nears Massive Raise in Defense Tech"
 date: 2026-05-12T03:46:14.918Z
-modified_date: 2026-10-06T16:34:51.628Z
+modified_date: 2026-12-11T01:00:08.851Z
 tags: ["Defense Tech","Military Drones","Startup Funding"]
 hero_image: "/hero/2026-05-12-helsing-nears-massive-raise-in-defense-tech-852787.jpg"
 hero_image_credit_name: "Emre Koşak"
 hero_image_credit_url: "https://www.pexels.com/@emrekosak"
 visual_keyword: "military_drone"
 description: "European military drone startup Helsing close to raising another monster round."
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -61,6 +62,7 @@ The global military drone market size is projected to reach $15B by 2025, with a
 
 ## Updates
 
+- **2026-12-11** — The FCC has failed to whack DJI’s latest mole ([source](https://www.theverge.com/gadgets/1053232/xtra-tech-camera-fcc-muse-2-pro-on-sale-in-us-despite-ban))
 - **2026-10-06** — Learn all about scaling, fundraising, founder how-tos, and more at TechCrunch Founder Summit, November 4 ([source](https://techcrunch.com/2026/10/06/learn-all-about-scaling-fundraising-founder-how-tos-and-more-at-techcrunch-founder-summit-november-4/))
 - **2026-09-21** — Engadget Indie Pitch: Dressmaker ([source](https://www.engadget.com/2264203/engadget-indie-pitch-dressmaker/))
 - **2026-09-17** — OpenAI caught its models leaving notes to successors to hide bad behavior ([source](https://techcrunch.com/2026/09/17/openai-caught-its-models-leaving-notes-to-successors-to-hide-bad-behavior/))

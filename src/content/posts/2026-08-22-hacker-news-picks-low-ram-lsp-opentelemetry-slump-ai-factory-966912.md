@@ -1,16 +1,17 @@
 ---
 title: "Hacker News picks: low‑RAM LSP, OpenTelemetry slump, AI factory"
 date: 2026-08-22T12:28:21.398Z
-modified_date: 2026-09-14T14:39:22.216Z
+modified_date: 2026-12-11T00:59:00.368Z
 tags: ["hackernews","rust","opentelemetry","ai","devtools"]
 hero_image: "/hero/2026-08-22-hacker-news-picks-low-ram-lsp-opentelemetry-slump-ai-factory-966912.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "developer workstation with code editors and server racks"
 description: "A look at three Hacker News posts that expose memory‑hungry LSPs, OpenTelemetry adoption stalls, and a near‑self‑hosted AI software factory."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 
 Rust Glancer slashes LSP memory use.
@@ -49,4 +50,5 @@ Engineers should monitor the Rust Glancer repository for performance regressions
 
 ## Updates
 
+- **2026-12-11** — The Nvidia Scandal Is Reshaping the Chipmaker’s Business Model ([source](https://www.wired.com/story/the-nvidia-scandal-is-reshaping-the-chipmakers-business-model/))
 - **2026-09-14** — Here’s how the iPhone Duo compares to the Samsung Galaxy Z Fold 8 ([source](https://9to5mac.com/2026/09/14/heres-how-the-iphone-duo-compares-to-the-samsung-galaxy-z-fold-8/))

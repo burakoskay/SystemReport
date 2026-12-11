@@ -1,16 +1,17 @@
 ---
 title: "Why New Software Installs Are Riskier Than You Think"
 date: 2026-05-08T03:49:14.704Z
-modified_date: 2026-11-06T13:37:35.507Z
+modified_date: 2026-12-11T00:58:40.911Z
 tags: ["security","software","open-source","ai"]
 hero_image: "/hero/2026-05-08-why-new-software-installs-are-riskier-than-you-think-90ad96.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "software engineer hesitating before clicking install button on laptop"
 description: "Fresh installs expose systems to zero‑day flaws, data theft claims, and a security talent gap that big‑tech funding alone can’t fix."
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -57,6 +58,7 @@ Watch for a patched release of IPsec‑tools from the upstream maintainers and a
 
 ## Updates
 
+- **2026-12-11** — The Real Questions About America’s Chip War With China Are Getting Lost in the Nvidia Spectacle ([source](https://www.wired.com/story/the-nvidia-scandal-is-derailing-the-debate-over-us-chip-controls-on-china/))
 - **2026-11-06** — T-Mobile owner on Elon Musk launching a wireless carrier: &#8216;Welcome to the party&#8217; ([source](https://www.theverge.com/tech/1028346/t-mobile-deutsche-telecom-spacex-starlink-mobile))
 - **2026-09-09** — Google Search kicks off the NFL season with Live Game Feeds and fantasy football advice ([source](https://9to5google.com/2026/09/09/google-search-kicks-off-the-nfl-season-with-live-game-feeds-and-fantasy-football-advice/))
 - **2026-09-01** — The rise of AI &#8216;civilizations&#8217; and the fall of corporate responsibility ([source](https://www.theverge.com/ai-artificial-intelligence/987566/ai-civilizations-opeai-hugging-face-hack))

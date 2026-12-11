@@ -1,16 +1,17 @@
 ---
 title: "Apple AI, satellite fees, and a social goal app expose friction"
 date: 2026-05-19T15:44:34.257Z
-modified_date: 2026-11-21T22:43:59.118Z
+modified_date: 2026-12-11T01:02:45.560Z
 tags: ["apple","ai","satellite","apps","regulation"]
 hero_image: "/hero/2026-05-19-apple-ai-satellite-fees-and-a-social-goal-app-expose-friction-0c9680.jpg"
 hero_image_credit_name: "SpaceX"
 hero_image_credit_url: "https://www.pexels.com/@spacex"
 visual_keyword: "smartphone always-on display beside orbiting satellite"
 description: "Apple rolls out AI‑powered Voice Control, Iran pressures Big Tech over cable fees, and a new social goal‑tracking app launches, highlighting hidden costs in today’s tech upgrades."
-sources_count: 12
+sources_count: 13
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ Track Apple’s Voice Control rollout in iOS 27 and the subsequent behavior of
 
 ## Updates
 
+- **2026-12-11** — House votes to ban Chinese cars that basically aren't sold in the US anyway ([source](https://www.engadget.com/2342216/house-votes-to-ban-chinese-cars-that-basically-arent-sold-in-the-us-anyway/))
 - **2026-11-21** — Indie App Spotlight: ‘Salon’ is an Apple TV app that turns your TV into a picture frame ([source](https://9to5mac.com/2026/11/21/indie-app-spotlight-salon-is-an-apple-tv-app-that-turns-your-tv-into-a-picture-frame/))
 - **2026-11-07** — Indie App Spotlight: ‘CueFlip’ automatically turns the page for your sheet music ([source](https://9to5mac.com/2026/11/07/indie-app-spotlight-cueflip-automatically-turns-the-page-for-your-sheet-music/))
 - **2026-11-05** — The midterms proved once and for all that X is not real life ([source](https://www.theverge.com/policy/1028253/midterm-elections-x-right-wing-memes))

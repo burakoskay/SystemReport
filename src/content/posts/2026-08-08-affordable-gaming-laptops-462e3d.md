@@ -1,16 +1,17 @@
 ---
 title: "Affordable Gaming Laptops"
 date: 2026-08-08T04:51:56.226Z
-modified_date: 2026-11-09T20:23:52.634Z
+modified_date: 2026-12-11T01:02:06.284Z
 tags: ["Gaming Laptops","Budget Gaming","Lenovo","MSI","Alienware"]
 hero_image: "/hero/2026-08-08-affordable-gaming-laptops-462e3d.jpg"
 hero_image_credit_name: "Castorly Stock"
 hero_image_credit_url: "https://www.pexels.com/@castorlystock"
 visual_keyword: "Gaming Laptop"
 description: "Lenovo, MSI, and Alienware offer gaming laptops with decent performance"
-sources_count: 3
+sources_count: 4
 author: "david-okafor"
 ---
+
 
 
 
@@ -35,5 +36,6 @@ The regulatory environment for gaming laptops is complex, with manufacturers nee
 
 ## Updates
 
+- **2026-12-11** — Adobe announces integration with Meta's Muse AI agent ([source](https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/))
 - **2026-11-09** — How to use your iPhone to take the best picture of the Moon ([source](https://www.engadget.com/2307830/how-to-use-iphone-take-best-picture-of-moon-guide/))
 - **2026-10-03** — Here’s why I upgraded from the Apple Watch Series 10 to Series 12 ([source](https://9to5mac.com/2026/10/03/heres-why-i-upgraded-from-the-apple-watch-series-10-to-series-12/))

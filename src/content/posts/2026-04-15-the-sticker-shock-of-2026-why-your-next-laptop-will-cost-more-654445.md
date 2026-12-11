@@ -1,16 +1,17 @@
 ---
 title: "The Sticker Shock of 2026: Why Your Next Laptop Will Cost More"
 date: 2026-04-15T19:44:35.730Z
-modified_date: 2026-10-28T20:47:19.116Z
+modified_date: 2026-12-11T01:01:07.608Z
 tags: ["tech prices","consumer tech","laptops","microsoft surface","samsung galaxy book"]
 hero_image: "/hero/2026-04-15-the-sticker-shock-of-2026-why-your-next-laptop-will-cost-more-654445.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "rising tech prices"
 description: "Tech giants Microsoft and Samsung are significantly raising prices on laptops, with budget-friendly models disappearing. Is 'paying more for less' the new normal?"
-sources_count: 19
+sources_count: 20
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -38,6 +39,7 @@ Industry observers and frustrated consumers alike are left grappling with what h
 
 ## Updates
 
+- **2026-12-11** — Dunk and Egg are back and a bit bored in Knight of the Seven Kingdoms S2 teaser ([source](https://arstechnica.com/culture/2026/12/dunk-and-egg-are-back-and-a-bit-bored-in-knight-of-the-seven-kingdoms-s2-teaser/))
 - **2026-10-28** — The Galaxy Ring got a new update just in time for a $75-off sale ([source](https://9to5google.com/2026/10/28/the-galaxy-ring-got-a-new-update-just-in-time-for-a-75-off-sale/))
 - **2026-10-18** — Video game ownership bill introduced in Congress ([source](https://www.theverge.com/policy/1013521/video-game-ownership-bill-congress-power-to-the-players-act))
 - **2026-10-02** — TechCrunch Disrupt 2026: Clay’s Kareem Amin on the rise of the GTM engineer ([source](https://techcrunch.com/2026/10/02/techcrunch-disrupt-2026-clays-kareem-amin-on-the-rise-of-the-gtm-engineer/))

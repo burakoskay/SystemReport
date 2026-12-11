@@ -1,16 +1,17 @@
 ---
 title: "MIT Pulls AI Research Paper Amid Integrity Concerns"
 date: 2026-05-27T10:09:13.520Z
-modified_date: 2026-10-23T19:44:23.159Z
+modified_date: 2026-12-11T01:03:54.046Z
 tags: ["AI","Research Integrity","MIT"]
 hero_image: "/hero/2026-05-27-mit-pulls-ai-research-paper-amid-integrity-concerns-977749.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "AI"
 description: "MIT withdraws AI research paper from arXiv due to concerns over data validity and research integrity."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -62,4 +63,5 @@ In conclusion, the withdrawal of the AI research paper by MIT highlights the imp
 
 ## Updates
 
+- **2026-12-11** — The vulnerability flood is 40 years of technical debt [pdf] ([source](https://spaf.cerias.purdue.edu/pers/Spafford-DontBlameTheAuditor-preprint.pdf))
 - **2026-10-23** — Elon Musk’s dangerous grip on outer space ([source](https://www.theverge.com/science/1017443/spacex-starlink-ukraine-elon-musk-monopoly))

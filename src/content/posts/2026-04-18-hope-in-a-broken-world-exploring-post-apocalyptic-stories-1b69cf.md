@@ -1,16 +1,17 @@
 ---
 title: "Hope in a Broken World: Exploring Post-Apocalyptic Stories"
 date: 2026-04-18T01:05:11.111Z
-modified_date: 2026-12-08T01:05:20.693Z
+modified_date: 2026-12-11T01:01:36.932Z
 tags: ["postapocalyptic","sciencefiction","resilience"]
 hero_image: "/hero/2026-04-18-hope-in-a-broken-world-exploring-post-apocalyptic-stories-1b69cf.jpg"
 hero_image_credit_name: "Alec Doualetas"
 hero_image_credit_url: "https://www.pexels.com/@alecdoua"
 visual_keyword: "desolate landscape with survivors"
 description: "Discover the power of resilience in a world gone mad"
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -29,6 +30,7 @@ In a world where the rules have changed and the familiar has been lost, stories 
 
 ## Updates
 
+- **2026-12-11** — Meta is banning a Muse rival from WhatsApp in the US and most other countries, founder says ([source](https://www.engadget.com/2342919/meta-is-banning-instinct-from-whatsapp-in-the-us-and-most-other-countries-founder-says/))
 - **2026-12-08** — The Farmer’s Dog First Impressions (2026): An Express Ticket to the Clean Plate Club ([source](https://www.wired.com/story/farmers-dog-food-treats-review-impressions/))
 - **2026-10-19** — Review: Lanterns is a truly unique twist on the superhero genre ([source](https://arstechnica.com/culture/2026/10/review-lanterns-is-a-truly-unique-twist-on-the-superhero-genre/))
 - **2026-09-15** — Building a Linux GPU Driver for the M4 Mac Mini in One Month ([source](https://codyho.dev/blog/gpu-driver/))

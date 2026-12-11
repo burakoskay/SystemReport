@@ -1,16 +1,17 @@
 ---
 title: "Ubuntu Servers Down"
 date: 2026-05-02T03:23:57.978Z
-modified_date: 2026-10-12T19:36:20.991Z
+modified_date: 2026-12-11T00:59:10.150Z
 tags: ["Ubuntu","Security","Open-Source"]
 hero_image: "/hero/2026-05-02-ubuntu-servers-down-2efb61.jpg"
 hero_image_credit_name: "Michaela St"
 hero_image_credit_url: "https://www.pexels.com/@michaela-st-3448542"
 visual_keyword: "Infrastructure"
 description: "Ubuntu infrastructure outage hampers critical vulnerability communication"
-sources_count: 3
+sources_count: 4
 author: "priya-raman"
 ---
+
 
 
 ## Outage Overview
@@ -45,4 +46,5 @@ In the wake of this incident, it is likely that there will be increased focus on
 
 ## Updates
 
+- **2026-12-11** — Is Nvidia Too Big to Fail? ([source](https://www.wired.com/story/uncanny-valley-podcast-is-nvidia-too-big-to-fail/))
 - **2026-10-12** — How to find your Amazon 'About You' page (and how to edit it) ([source](https://www.engadget.com/2281495/how-to-find-your-amazon-about-you-page-and-how-to-edit-it/))

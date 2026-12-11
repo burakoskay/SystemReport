@@ -1,16 +1,17 @@
 ---
 title: "Hackers Breach EU Age App, US Court System, and Windows Defender"
 date: 2026-04-18T12:44:30.216Z
-modified_date: 2026-10-15T19:38:45.973Z
+modified_date: 2026-12-11T01:00:48.041Z
 tags: ["cybersecurity","hacking","data breaches"]
 hero_image: "/hero/2026-04-18-hackers-breach-eu-age-app-us-court-system-and-windows-defender-6f1485.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "cybersecurity"
 description: "A spate of hacks exposes systemic flaws in software and governance."
-sources_count: 5
+sources_count: 6
 author: "priya-raman"
 ---
+
 
 
 ## EU Age-Verification App Compromised
@@ -30,4 +31,5 @@ The incidents share a common thread: a reliance on untested or poorly configured
 
 ## Updates
 
+- **2026-12-11** — NIH director says "Havana syndrome" research was manipulated, unethical ([source](https://arstechnica.com/health/2026/12/nih-director-says-havana-syndrome-research-was-manipulated-unethical/))
 - **2026-10-15** — Volvo will use Nvidia’s tech for hands-free, point-to-point driving ([source](https://www.theverge.com/transportation/1011653/volvo-nvidia-autonomous-driving-level-2-hands-free-urban))

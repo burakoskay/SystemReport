@@ -1,16 +1,17 @@
 ---
 title: "iPhone Duo cameras wow Pencil support lands Apple Music rebrands"
 date: 2026-10-21T20:09:33.155Z
-modified_date: 2026-11-30T18:04:46.787Z
+modified_date: 2026-12-11T01:04:33.038Z
 tags: ["iphone","apple","security","music"]
 hero_image: "/hero/2026-10-21-iphone-duo-cameras-wow-pencil-support-lands-apple-music-rebrands-6e6973.jpg"
 hero_image_credit_name: "thiago japyassu"
 hero_image_credit_url: "https://www.pexels.com/@japy"
 visual_keyword: "close-up of iPhone Duo camera module with Apple Pencil beside it"
 description: "Apple's iPhone Duo delivers strong camera performance, gains Apple Pencil support next week, refreshes Apple Music branding, and faces lingering Mac certificate revocation issues."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 ## iPhone Duo cameras earn a photographer’s nod
@@ -51,4 +52,5 @@ The next week will reveal whether the iPhone Duo’s Pencil integration lives up
 
 ## Updates
 
+- **2026-12-11** — Bitrig gives you another reason to team up with a Mac mini ([source](https://9to5mac.com/2026/12/10/bitrig-gives-you-another-reason-to-team-up-with-a-mac-mini/))
 - **2026-11-30** — UK may ban smart glasses as worldwide backlash continues ahead of Apple’s launch ([source](https://9to5mac.com/2026/11/30/uk-may-ban-smart-glasses-as-worldwide-backlash-continues-ahead-of-apples-launch/))

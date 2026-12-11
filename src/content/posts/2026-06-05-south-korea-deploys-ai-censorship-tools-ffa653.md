@@ -1,18 +1,20 @@
 ---
 title: "South Korea Deploys AI Censorship Tools"
 date: 2026-06-05T12:50:07.327Z
+modified_date: 2026-12-11T01:01:46.677Z
 tags: ["AI","censorship","surveillance","misinformation"]
 hero_image: "/hero/2026-06-05-south-korea-deploys-ai-censorship-tools-ffa653.jpg"
 hero_image_credit_name: "Magda Ehlers"
 hero_image_credit_url: "https://www.pexels.com/@magda-ehlers-pexels"
 visual_keyword: "AI"
 description: "New AI-powered censorship tools are being implemented in South Korea and Europe, raising concerns over surveillance and misinformation."
-sources_count: 5
-author: "maya-chen"
+sources_count: 6
 audio_path: "/audio/2026-06-05-south-korea-deploys-ai-censorship-tools-ffa653.mp3"
 audio_bytes: 615489
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## AI Censorship Tools Raise Concerns Over Surveillance and Misinformation
@@ -69,3 +71,6 @@ The next step will be to see whether other countries follow South Korea's lead i
 
 The reader should track whether regulations are put in place on AI usage in content creation and censorship, and monitor whether other countries implement similar measures.
 
+## Updates
+
+- **2026-12-11** — Jensen Huang tells lawmakers what NVIDIA plans to do about chips being diverted to China ([source](https://www.engadget.com/2342845/jensen-huang-tells-lawmakers-what-nvidia-plans-to-do-about-chips-being-diverted-to-china/))

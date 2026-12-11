@@ -1,16 +1,17 @@
 ---
 title: "OpenAI Abandons Sora as AI Shifts to Practical Deployments"
 date: 2026-04-18T12:46:26.729Z
-modified_date: 2026-09-03T19:03:03.957Z
+modified_date: 2026-12-11T01:01:27.110Z
 tags: ["ai","openai","ai-implementation","tech-verification","consumer-tech"]
 hero_image: "/hero/2026-04-18-openai-abandons-sora-as-ai-shifts-to-practical-deployments-d27411.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "ai chatbot at fast food drive-thru"
 description: "OpenAI's Sora team disbands as AI moves toward drive-thru chatbots and face-scanning verification orbs."
-sources_count: 12
+sources_count: 13
 author: "maya-chen"
 ---
+
 
 
 ## OpenAI's Strategic Pivot and Sora's Demise
@@ -31,4 +32,5 @@ The Sora shutdown reflects a maturing industry prioritizing measurable outcomes 
 
 ## Updates
 
+- **2026-12-11** — Eric Schmidt bought a nearly bankrupt rocket company—now it has a $7 billion backlog ([source](https://arstechnica.com/space/2026/12/two-years-after-a-near-death-experience-relativity-space-is-roaring-back-to-life/))
 - **2026-09-03** — Google’s WeatherNext 3 AI model in Search, Gemini has ’50% more accurate precipitation forecasts’ ([source](https://9to5google.com/2026/09/03/google-weathernext-3/))

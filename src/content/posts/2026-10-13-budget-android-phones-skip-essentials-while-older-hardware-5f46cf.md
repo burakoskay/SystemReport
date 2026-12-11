@@ -1,18 +1,20 @@
 ---
 title: "Budget Android phones skip essentials while older hardware"
 date: 2026-10-13T09:00:35.579Z
+modified_date: 2026-12-11T01:00:57.800Z
 tags: ["android","gpu","storage","ai","photography"]
 hero_image: "/hero/2026-10-13-budget-android-phones-skip-essentials-while-older-hardware-5f46cf.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "budget Android phone on a workbench with a GPU and hard drives"
 description: "Engadget's guides reveal missing specs in cheap Android phones and show how to squeeze performance from aging GPUs, RAID old drives, automate with Gemini Spark, and sharpen iPhone shots."
-sources_count: 5
-author: "david-okafor"
+sources_count: 6
 audio_path: "/audio/2026-10-13-budget-android-phones-skip-essentials-while-older-hardware-5f46cf.mp3"
 audio_bytes: 610474
+author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Budget Android phones miss critical specs
 
@@ -57,3 +59,7 @@ Post‑processing tools further enhance sharpness. Applying a subtle unsharp mas
 ## What to watch
 
 Watch Android OEMs for updates to budget line specifications. Track GPU driver releases that add performance knobs for legacy cards. Monitor RAID controller pricing for consumer‑grade options. Follow Google's roadmap for Gemini Spark feature expansion. Keep an eye on iOS updates that tweak camera processing algorithms. These signals will shape how cost‑conscious users extract value from existing hardware.
+
+## Updates
+
+- **2026-12-11** — Critical Windows vulnerability is under mass exploitation by a hacker free-for-all ([source](https://arstechnica.com/security/2026/12/critical-windows-vulnerability-is-under-mass-exploitation-by-dozens-of-adversaries/))

@@ -1,18 +1,20 @@
 ---
 title: "Starlink kills its GPS cheat code"
 date: 2026-05-12T10:40:17.358Z
+modified_date: 2026-12-11T00:59:29.674Z
 tags: ["Starlink","GPS","satellite internet"]
 hero_image: "/hero/2026-05-12-starlink-kills-its-gps-cheat-code-4619c7.jpg"
 hero_image_credit_name: "Achraf Alan"
 hero_image_credit_url: "https://www.pexels.com/@achraf210"
 visual_keyword: "Starlink"
 description: "Starlink disables location feature, researchers may find workaround"
-sources_count: 4
-author: "ryan-tanaka"
+sources_count: 5
 audio_path: "/audio/2026-05-12-starlink-kills-its-gps-cheat-code-4619c7.mp3"
 audio_bytes: 602324
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Starlink's Location Feature Disabled
 
@@ -67,3 +69,7 @@ Another key area to monitor is the development of alternative GPS technologies. 
 The ongoing debate about regulatory frameworks and industry standards will also be crucial to watch. As governments and regulatory bodies continue to grapple with the implications of satellite internet services, we can expect to see more developments in this space.
 
 In conclusion, the shutdown of Starlink's location feature has significant implications for the tech community. As researchers continue to explore new methods for spoofing location, we can expect to see more innovations in this space. Additionally, the growing demand for satellite internet services is likely to lead to more challenges and opportunities in the industry.
+
+## Updates
+
+- **2026-12-11** — Warby Parker and Gentle Monster Intelligent Eyewear Review: Google Lens on Your Face ([source](https://www.wired.com/review/warby-parker-and-gentle-monster-intelligent-eyewear-samsung-google/))
