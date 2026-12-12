@@ -1,18 +1,20 @@
 ---
 title: "OpenAI Model Topples Long‑Standing Discrete Geometry Conjecture"
 date: 2026-05-20T23:28:11.288Z
+modified_date: 2026-12-12T09:03:10.013Z
 tags: ["ai","geometry","research","openai"]
 hero_image: "/hero/2026-05-20-openai-model-topples-long-standing-discrete-geometry-conjecture-f745a3.jpg"
 hero_image_credit_name: "RF._.studio _"
 hero_image_credit_url: "https://www.pexels.com/@rethaferguson"
 visual_keyword: "scientist examining mathematical diagram on screen with AI code overlay"
 description: "OpenAI’s AI system produced a counterexample that disproves a core conjecture in discrete geometry, raising questions about machine‑driven mathematics."
-sources_count: 7
-author: "maya-chen"
+sources_count: 8
 audio_path: "/audio/2026-05-20-openai-model-topples-long-standing-discrete-geometry-conjecture-f745a3.mp3"
 audio_bytes: 585187
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 OpenAI’s latest model generated a counterexample that topples a decades‑old conjecture in discrete geometry.
 
@@ -45,3 +47,7 @@ OpenAI’s achievement suggests a different trajectory: by coupling generative s
 ## What to Watch
 
 The next OpenAI release will likely expose the model’s architecture and training data, letting the community assess reproducibility. Parallel efforts at Google and academic labs are already testing multi‑agent pipelines on open problems in topology and number theory. Tracking whether AI‑generated proofs gain acceptance in peer‑reviewed journals will reveal how the research establishment adapts to machine‑crafted mathematics.
+
+## Updates
+
+- **2026-12-12** — Matic is making a robot with arms ([source](https://www.theverge.com/tech/1055093/matic-droid-robot-tidier-teaser))

@@ -1,16 +1,17 @@
 ---
 title: "Tech Firms Tighten AI Rules"
 date: 2026-05-01T22:57:56.811Z
-modified_date: 2026-11-28T22:23:16.197Z
+modified_date: 2026-12-12T09:03:50.521Z
 tags: ["AI","Tech Regulation","Content Creation"]
 hero_image: "/hero/2026-05-01-tech-firms-tighten-ai-rules-7167dc.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI-generated content"
 description: "New policies on AI-generated content and user data emerge"
-sources_count: 5
+sources_count: 6
 author: "maya-chen"
 ---
+
 
 
 
@@ -68,6 +69,7 @@ The tech industry is at a crossroads when it comes to AI-generated content. As A
 
 ## Updates
 
+- **2026-12-12** — Want to avoid mosquito bites? Skip the beer and sleep alone. ([source](https://arstechnica.com/culture/2026/12/mosquitoes-seem-to-have-a-taste-for-people-who-party-hard/))
 - **2026-11-28** — Why your tablet speakers sound muffled (and how to fix them) ([source](https://www.engadget.com/2326018/tablet-speaker-muffled-sound-fix/))
 
 [^1]: [ground.news](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQH9z-WXbp5dQQFMwA4M1z71_vfvAepOUdZzVb_VWPcxfCDDqWwzpS6a-qOYFA6hg2rd2LFGArSY21gRQMANY6C3mmfEenQtHGk2-fcIxbWwcY-GZf6PgUQkslmLFQ2OxitRoTICpKxMq0PBKXaXm0dedJac8mKYbLC0nTAqdQscDjbX7GxcdT7FEWs91g==)

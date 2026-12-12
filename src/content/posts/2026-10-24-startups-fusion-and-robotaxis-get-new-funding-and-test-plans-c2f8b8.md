@@ -1,18 +1,20 @@
 ---
 title: "Startups, Fusion, and Robotaxis Get New Funding and Test Plans"
 date: 2026-10-24T02:55:47.618Z
+modified_date: 2026-12-12T09:03:18.125Z
 tags: ["startups","fusion","robotaxis","venture","technology"]
 hero_image: "/hero/2026-10-24-startups-fusion-and-robotaxis-get-new-funding-and-test-plans-c2f8b8.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "startup employees reviewing stock options, a fusion semiconductor wafer, and a robotaxi on a Kazakh street"
 description: "Carta teams with NewView, Commonwealth Fusion lands $85 M, and inDrive eyes 2027 robotaxi tests in Kazakhstan, reshaping liquidity, fusion hardware, and autonomous mobility."
-sources_count: 4
-author: "maya-chen"
+sources_count: 5
 audio_path: "/audio/2026-10-24-startups-fusion-and-robotaxis-get-new-funding-and-test-plans-c2f8b8.mp3"
 audio_bytes: 587067
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Early Liquidity for Startup Employees
 
@@ -49,3 +51,7 @@ Investors should watch how these experiments scale. If Carta’s program gains t
 ## What to Watch
 
 Track the rollout of Carta’s tender‑offer service across its client base; adoption rates will reveal whether early liquidity becomes a standard perk. Monitor progress reports from Commonwealth Fusion’s $85 million project, especially any prototype milestones that demonstrate radiation‑hard semiconductor performance. Finally, watch for inDrive’s first test‑run data from Nur‑Sultan, including safety metrics and regulatory feedback, which will signal whether Central Asia can become a proving ground for autonomous fleets.
+
+## Updates
+
+- **2026-12-12** — Harley-Davidson&#8217;s electric motorcycle spin-off LiveWire filed for bankruptcy ([source](https://www.theverge.com/transportation/1055143/harley-davidson-livewire-bankruptcy))

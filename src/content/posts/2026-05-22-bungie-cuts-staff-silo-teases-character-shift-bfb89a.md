@@ -1,16 +1,17 @@
 ---
 title: "Bungie Cuts Staff, Silo Teases Character Shift"
 date: 2026-05-22T09:40:51.239Z
-modified_date: 2026-09-21T21:34:54.294Z
+modified_date: 2026-12-12T09:03:01.873Z
 tags: ["gaming","streaming","tech"]
 hero_image: "/hero/2026-05-22-bungie-cuts-staff-silo-teases-character-shift-bfb89a.jpg"
 hero_image_credit_name: "JESHOOTS.com"
 hero_image_credit_url: "https://www.pexels.com/@jeshoots-com-147458"
 visual_keyword: "gaming"
 description: "Bungie lays off a significant number of employees, Silo season 3 reveals a major character change, and Vagon rolls out a no-code streaming platform."
-sources_count: 4
+sources_count: 5
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -60,4 +61,5 @@ As the industry continues to evolve, it will be interesting to see how studios a
 
 ## Updates
 
+- **2026-12-12** — The best microSD Express card for the Switch 2 is the cheapest one you can find ([source](https://www.theverge.com/tech/676075/switch-2-microsd-express-cards-where-to-buy))
 - **2026-09-21** — Tesla will soon roll out FSD Supervised in the Czech Republic ([source](https://www.engadget.com/2264292/tesla-will-soon-roll-out-fsd-supervised-in-the-czech-republic/))

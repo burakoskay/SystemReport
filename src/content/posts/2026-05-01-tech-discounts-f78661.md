@@ -1,19 +1,21 @@
 ---
 title: "Tech Discounts"
 date: 2026-05-01T09:51:32.747Z
-modified_date: 2026-11-06T20:16:36.598Z
+modified_date: 2026-12-12T09:05:04.021Z
 tags: ["tech discounts","promo codes","online shopping"]
 hero_image: "/hero/2026-05-01-tech-discounts-f78661.jpg"
 hero_image_credit_name: "Nataliya Vaitkevich"
 hero_image_credit_url: "https://www.pexels.com/@n-voitkevich"
 visual_keyword: "promo codes"
 description: "Exclusive promo codes for Dell, Google Workspace, and more. Save up to 20% on laptops, software, and services."
-sources_count: 21
+sources_count: 23
 audio_path: "/audio/2026-05-01-tech-discounts-f78661.mp3"
 audio_bytes: 628655
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
+
 
 
 
@@ -55,6 +57,8 @@ The use of promo codes can have a significant impact on consumer behavior. As pe
 
 ## Updates
 
+- **2026-12-12** — Some official Fitbit Air bands are now heavily discounted on Amazon ([source](https://9to5google.com/2026/12/11/some-official-fitbit-air-bands-are-now-heavily-discounted-on-amazon/))
+- **2026-12-12** — Adorama Camera Coupon Codes & Promo Codes: December 2026 ([source](https://www.wired.com/story/adorama-promo-code/))
 - **2026-11-06** — I bought the knock-off Pixel Watch and Fitbit Air bands, and it’s crazy how good they are [Gallery] ([source](https://9to5google.com/2026/11/06/google-pixel-watch-fitbit-air-bands-knock-off/))
 - **2026-10-30** — Ask HN: Are you tired too in this AI era? ([source](https://news.ycombinator.com/item?id=50301479))
 - **2026-10-30** — Many of UGREEN’s best NAS units are 10-15% off right now ([source](https://9to5google.com/2026/10/29/many-of-ugreens-best-nas-units-are-10-15-off-right-now/))

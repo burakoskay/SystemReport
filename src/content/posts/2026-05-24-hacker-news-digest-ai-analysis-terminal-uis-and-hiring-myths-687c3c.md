@@ -1,19 +1,20 @@
 ---
 title: "Hacker News Digest: AI Analysis, Terminal UIs, and Hiring Myths"
 date: 2026-05-24T08:37:20.568Z
-modified_date: 2026-12-08T01:06:17.764Z
+modified_date: 2026-12-12T09:04:31.574Z
 tags: ["Hacker News","AI Analysis","Terminal UIs"]
 hero_image: "/hero/2026-05-24-hacker-news-digest-ai-analysis-terminal-uis-and-hiring-myths-687c3c.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "Hacker News"
 description: "A look at the latest Hacker News discussions on AI analysis, terminal UIs, and hiring myths."
-sources_count: 24
+sources_count: 25
 audio_path: "/audio/2026-05-24-hacker-news-digest-ai-analysis-terminal-uis-and-hiring-myths-687c3c.mp3"
 audio_bytes: 611101
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -88,6 +89,7 @@ For instance, LLMs could be used to identify areas of consensus or disagreement 
 
 ## Updates
 
+- **2026-12-12** — YouTube Music Now Playing redesign adds split view for Lyrics on Android ([source](https://9to5google.com/2026/12/11/youtube-music-now-playing-redesign-split/))
 - **2026-12-08** — Analogue’s gorgeous DAC finally puts Game Boy on your CRT ([source](https://www.theverge.com/games/1051347/analogue-dac-retro-gaming-hdmi-to-rgb-bnc-component-composite-s-video))
 - **2026-12-04** — YouTube finally starts rolling out for Android Auto ([source](https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/))
 - **2026-11-28** — Apple @ Work: Apple quietly fixes the Rosetta problem it created in Golden Gate ([source](https://9to5mac.com/2026/11/28/apple-quietly-fixes-the-rosetta-problem-it-created-in-golden-gate/))

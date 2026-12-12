@@ -1,16 +1,17 @@
 ---
 title: "AI's Double Edge: National Security and Consumer Costs"
 date: 2026-04-18T01:05:03.130Z
-modified_date: 2026-11-18T00:23:37.915Z
+modified_date: 2026-12-12T09:03:34.379Z
 tags: ["ai","cybersecurity","national security","consumer tech"]
 hero_image: "/hero/2026-04-18-ai-s-double-edge-national-security-and-consumer-costs-cb9546.jpg"
 hero_image_credit_name: "Mikhail Nilov"
 hero_image_credit_url: "https://www.pexels.com/@mikhail-nilov"
 visual_keyword: "AI circuit board"
 description: "AI advancements impact national security and consumer prices"
-sources_count: 8
+sources_count: 9
 author: "maya-chen"
 ---
+
 
 
 
@@ -25,6 +26,7 @@ The world of artificial intelligence (AI) is at a crossroads, with recent develo
 
 ## Updates
 
+- **2026-12-12** — Logitech’s Harmony remotes are unresponsive or slow due to an ongoing server issue ([source](https://www.theverge.com/tech/1054770/logitech-harmony-universal-remote-server-outage-hub-alexa-google))
 - **2026-11-18** — Grado's GW200 headphones boast fresh drivers and a longer battery life ([source](https://www.engadget.com/2319483/grados-gw200-headphones-boast-fresh-drivers-and-a-longer-battery-life/))
 - **2026-11-04** — Incident with Pull Requests, Git Operations and Issues ([source](https://www.githubstatus.com/incidents/smtdswd1h2w4))
 - **2026-08-31** — Clipto uses AI to search terabytes of video and is now valued at $250M ([source](https://techcrunch.com/2026/08/31/three-year-old-ai-media-search-startup-clipto-hits-a-250m-valuation/))
