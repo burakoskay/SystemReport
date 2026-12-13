@@ -1,16 +1,17 @@
 ---
 title: "AI trainers, ad‑free news and 3‑D mockups reshape indie tools"
 date: 2026-07-30T08:26:58.524Z
-modified_date: 2026-11-29T22:26:32.090Z
+modified_date: 2026-12-13T01:44:34.347Z
 tags: ["ai","subscription","design","fitness","software"]
 hero_image: "/hero/2026-07-30-ai-trainers-ad-free-news-and-3-d-mockups-reshape-indie-tools-218dd8.jpg"
 hero_image_credit_name: "Leonid Altman"
 hero_image_credit_url: "https://www.pexels.com/@altman"
 visual_keyword: "person reviewing workout form on phone while 3D device mockup renders on screen"
 description: "New AI personal trainer, ad‑free Ars Pro, and a 3‑D mockup generator illustrate how indie apps are betting on subscriptions and real‑time feedback."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ Ars Technica will publish subscriber growth numbers in its next earnings call, o
 
 ## Updates
 
+- **2026-12-13** — The Arctic Gets a Failing Report Card for 2026 ([source](https://www.wired.com/story/the-arctic-gets-a-failing-report-card-for-2026/))
 - **2026-11-29** — Qobuz is my streaming service of choice, and it’s on sale during Cyber Monday ([source](https://www.theverge.com/gadgets/1045951/qobuz-cyber-monday-2026-deal-sale))
 - **2026-11-19** — Keychron’s keyboards and dock are perfect desk accessories, and they’re up to $48 off ([source](https://9to5google.com/2026/11/19/keychrons-keyboards-and-dock-deals-black-friday/))
 - **2026-10-04** — The MacBook Air M5 is $200 off for the first time in months ([source](https://www.theverge.com/gadgets/1000832/macbook-air-m5-amazon-prime-big-deal-sale))

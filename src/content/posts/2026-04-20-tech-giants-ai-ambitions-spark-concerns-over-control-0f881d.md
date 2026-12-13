@@ -1,16 +1,17 @@
 ---
 title: "Tech Giants' AI Ambitions Spark Concerns Over Control"
 date: 2026-04-20T13:13:15.934Z
-modified_date: 2026-10-28T00:54:30.674Z
+modified_date: 2026-12-13T01:46:20.459Z
 tags: ["ai","control","tech giants","society"]
 hero_image: "/hero/2026-04-20-tech-giants-ai-ambitions-spark-concerns-over-control-0f881d.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "AI robot controlling a city"
 description: "Mark Zuckerberg and Jack Dorsey envision AI systems for heightened control, raising questions about the implications for users and society."
-sources_count: 31
+sources_count: 32
 author: "maya-chen"
 ---
+
 
 
 
@@ -47,6 +48,7 @@ The next few months will be critical in determining the future of AI control. Po
 
 ## Updates
 
+- **2026-12-13** — Where we live, and where we don't ([source](https://wherewelive.bogachev.fr/))
 - **2026-10-28** — iPhone 18e reportedly comes with 2nm A20 chip and 60Hz screen ([source](https://www.engadget.com/2299043/iphone-18e-reportedly-comes-with-2nm-a20-chip-and-60hz-screen/))
 - **2026-10-24** — Startups don’t need to go viral to win customers ([source](https://techcrunch.com/2026/10/23/startups-dont-need-to-go-viral-to-win-customers/))
 - **2026-09-28** — This setting change can make your Android phone feel instantly faster ([source](https://www.engadget.com/2268945/simple-setting-change-make-android-phone-faster/))

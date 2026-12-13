@@ -1,15 +1,17 @@
 ---
 title: "Brazilian Court Sanctions Lawyers for Prompt Injection"
 date: 2026-11-01T17:50:30.436Z
+modified_date: 2026-12-13T01:44:44.022Z
 tags: ["ai regulation","prompt injection","legal tech","judicial sanction","artificial intelligence"]
 hero_image: "/hero/2026-11-01-brazilian-court-sanctions-lawyers-for-prompt-injection-a2a360.jpg"
 hero_image_credit_name: "khezez  | خزاز"
 hero_image_credit_url: "https://www.pexels.com/@khezez"
 visual_keyword: "courtroom scene with subtle digital overlay"
 description: "A Brazilian court sanctioned legal representatives for employing prompt injection in a court filing, establishing a novel precedent for AI misuse regulation."
-sources_count: 1
+sources_count: 2
 author: "lena-volkov"
 ---
+
 
 A Brazilian court sanctioned legal representatives for employing a prompt injection technique within a submitted court filing. This action establishes a novel judicial precedent regarding the misuse of artificial intelligence tools in legal proceedings.
 
@@ -52,3 +54,7 @@ Compliance challenges for law firms will intensify. Firms must not only ensure t
 ## What to Watch Next
 
 Future developments will hinge on how other jurisdictions interpret and respond to similar AI misuse incidents. Observers should track whether national bar associations or legal professional bodies issue explicit guidance or update their codes of conduct to specifically address prompt injection and other forms of AI manipulation. The evolution of technical solutions designed to detect or prevent prompt injection in legal AI tools will also be a critical area of focus, as will any subsequent court decisions that elaborate on the scope or severity of such sanctions.
+
+## Updates
+
+- **2026-12-13** — For sale: Custom space program, ready to launch ([source](https://arstechnica.com/space/2026/12/for-sale-custom-space-program-ready-to-launch/))

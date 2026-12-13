@@ -1,19 +1,20 @@
 ---
 title: "AFK gives phones full Mac dev access"
 date: 2026-09-04T20:14:08.762Z
-modified_date: 2026-09-13T22:01:47.443Z
+modified_date: 2026-12-13T01:46:39.778Z
 tags: ["remote-desktop","developer-tools","security","mobile-computing","software"]
 hero_image: "/hero/2026-09-04-afk-gives-phones-full-mac-dev-access-a2ff81.jpg"
 hero_image_credit_name: "Stefan Coders"
 hero_image_credit_url: "https://www.pexels.com/@stefan-coders-1019774"
 visual_keyword: "a smartphone displaying a Mac desktop over a secure connection"
 description: "AFK lets iOS and Android phones control a Mac for coding, touting zero‑server data path and encrypted DTLS‑SRTP links."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-09-04-afk-gives-phones-full-mac-dev-access-a2ff81.mp3"
 audio_bytes: 633880
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Phone‑first remote desktop breaks the Mac‑only barrier
@@ -45,4 +46,5 @@ The next milestone for AFK will be its first major security audit, likely prompt
 
 ## Updates
 
+- **2026-12-13** — What the old internet was and why it was better ([source](https://www.plainmeaning.com/Articles/Money/14_what-the-old-internet-was-and-why-it-was-better.html))
 - **2026-09-13** — Global Shortage Has Led to Motor Oil Rationing at Costco ([source](https://guessingheadlights.com/global-shortage-has-led-to-motor-oil-rationing-at-costco/))
