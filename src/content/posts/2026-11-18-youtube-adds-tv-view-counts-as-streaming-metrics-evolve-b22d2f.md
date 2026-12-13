@@ -1,18 +1,20 @@
 ---
 title: "YouTube adds TV view counts as streaming metrics evolve"
 date: 2026-11-18T09:48:45.236Z
+modified_date: 2026-12-13T15:23:32.871Z
 tags: ["youtube","streaming","av1","media-tools"]
 hero_image: "/hero/2026-11-18-youtube-adds-tv-view-counts-as-streaming-metrics-evolve-b22d2f.jpg"
 hero_image_credit_name: "Nothing Ahead"
 hero_image_credit_url: "https://www.pexels.com/@ian-panelo"
 visual_keyword: "person watching video on a living room television screen"
 description: "YouTube begins showing view totals for TV playback, sparking debate over metrics, streaming efficiency, and creator revenue."
-sources_count: 6
-author: "ryan-tanaka"
+sources_count: 7
 audio_path: "/audio/2026-11-18-youtube-adds-tv-view-counts-as-streaming-metrics-evolve-b22d2f.mp3"
 audio_bytes: 599397
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 YouTube will start adding a public view count when users watch videos on a TV. The change arrives as the platform tweaks how it reports engagement across devices.
 
@@ -45,3 +47,7 @@ The tool integrates with fzf and other terminal UI components, allowing users to
 ## What to watch next
 
 YouTube will publish the exact algorithm that merges TV and non‑TV views in its next developer blog. The industry will watch for any changes to ad‑revenue calculations that accompany the metric. At the same time, AV1 hardware support will land in consumer devices throughout 2020, promising smoother playback on the very TVs that now display view counts. Finally, rights groups are expected to file new transparency requests with the European Commission later this year. Tracking those filings will reveal whether higher view numbers translate into better payouts for creators.
+
+## Updates
+
+- **2026-12-13** — The common mistake that's filling your iPhone's storage (and how to fix it) ([source](https://www.engadget.com/2338787/common-mistake-filling-iphone-storage/))

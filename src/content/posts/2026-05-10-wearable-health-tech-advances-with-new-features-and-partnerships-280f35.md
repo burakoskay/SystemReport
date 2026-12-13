@@ -1,19 +1,20 @@
 ---
 title: "Wearable Health Tech Advances with New Features and Partnerships"
 date: 2026-05-10T22:55:58.054Z
-modified_date: 2026-11-26T01:28:48.909Z
+modified_date: 2026-12-13T15:23:49.360Z
 tags: ["wearable technology","health and fitness","wearable health tech"]
 hero_image: "/hero/2026-05-10-wearable-health-tech-advances-with-new-features-and-partnerships-280f35.jpg"
 hero_image_credit_name: "Ron Lach"
 hero_image_credit_url: "https://www.pexels.com/@ron-lach"
 visual_keyword: "smartwatch"
 description: "The wearable technology market is growing rapidly, with new features and partnerships emerging in the health and fitness space."
-sources_count: 16
+sources_count: 17
 audio_path: "/audio/2026-05-10-wearable-health-tech-advances-with-new-features-and-partnerships-280f35.mp3"
 audio_bytes: 558856
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -65,6 +66,7 @@ As the wearable technology market continues to evolve, we can expect to see new 
 
 ## Updates
 
+- **2026-12-13** — Why iPhones sold in the US don't have a SIM card slot anymore (but European ones do) ([source](https://www.engadget.com/2339154/iphones-sold-in-us-no-sim-card-reasons-why/))
 - **2026-11-26** — Backblaze explains why it's sharing customer information with advertisers ([source](https://arstechnica.com/information-technology/2026/11/backblaze-explains-why-its-sharing-customer-information-with-advertisers/))
 - **2026-10-20** — John Ternus talks his involvement with design teams at Apple ([source](https://9to5mac.com/2026/10/20/john-ternus-talks-his-involvement-with-design-teams-at-apple/))
 - **2026-10-13** — Show HN: Guitoro, a virtual guitar you strum with your keyboard ([source](https://guitoro.com/))
