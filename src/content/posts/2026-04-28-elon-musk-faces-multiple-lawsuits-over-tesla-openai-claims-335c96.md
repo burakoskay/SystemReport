@@ -1,19 +1,20 @@
 ---
 title: "Elon Musk Faces Multiple Lawsuits Over Tesla, OpenAI Claims"
 date: 2026-04-28T19:43:24.910Z
-modified_date: 2026-12-11T01:01:17.382Z
+modified_date: 2026-12-14T06:01:28.627Z
 tags: ["elon musk","tesla","lawsuits","openai"]
 hero_image: "/hero/2026-04-28-elon-musk-faces-multiple-lawsuits-over-tesla-openai-claims-335c96.jpg"
 hero_image_credit_name: "khezez  | خزاز"
 hero_image_credit_url: "https://www.pexels.com/@khezez"
 visual_keyword: "courtroom with legal documents and a tesla vehicle model in background"
 description: "Shareholders sue Tesla over autopilot risks, Musk testifies in OpenAI trial"
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-04-28-elon-musk-faces-multiple-lawsuits-over-tesla-openai-claims-335c96.mp3"
 audio_bytes: 655822
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ The Tesla shareholders’ lawsuit will hinge on evidence of intentional misrepre
 
 ## Updates
 
+- **2026-12-14** — I’m leaving Canonical and planning to support open source software in Namibia ([source](https://vurt.org/articles/leaving-canonical/))
 - **2026-12-11** — The US needs rare earth minerals. This startup has a cleaner way to get them. ([source](https://arstechnica.com/science/2026/12/the-us-needs-rare-earth-minerals-this-startup-has-a-cleaner-way-to-get-them/))
 - **2026-10-22** — Several Linux kernel vulnerabilities accidentally posted to public mailing list ([source](https://www.phoronix.com/news/LKML-New-Trend-Vulnerabilities))
 - **2026-09-30** — Elon Musk&#8217;s AI-powered Grokipedia is updating again ([source](https://www.theverge.com/tech/1002448/elon-musk-grokipedia-ai-updating-again))

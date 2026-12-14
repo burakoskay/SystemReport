@@ -1,18 +1,20 @@
 ---
 title: "Federal Data Leak, Health Policy Scrutiny"
 date: 2026-10-28T20:51:43.062Z
+modified_date: 2026-12-14T06:01:10.455Z
 tags: ["cybersecurity","regulation","politics","surveillance"]
 hero_image: "/hero/2026-10-28-federal-data-leak-health-policy-scrutiny-7a0ef0.jpg"
 hero_image_credit_name: "Christina Morillo"
 hero_image_credit_url: "https://www.pexels.com/@divinetechygirl"
 visual_keyword: "dimly lit server room with glowing monitors and a blurred silhouette of a hacker"
 description: "A DHS breach, Senate probes of Dr. Oz, a CFTC fight over prediction markets, and lax camera enforcement expose mounting tensions in U.S. tech governance."
-sources_count: 6
-author: "elena-marchetti"
+sources_count: 7
 audio_path: "/audio/2026-10-28-federal-data-leak-health-policy-scrutiny-7a0ef0.mp3"
 audio_bytes: 595008
+author: "elena-marchetti"
 audio_mime: "audio/mpeg"
 ---
+
 
 A hacker posted the personal data of more than 40,000 Homeland Security employees online. The breach spotlights a widening gap between federal data stewardship and the politicized tech battles playing out in courts and counties.
 
@@ -35,3 +37,7 @@ Together, these four stories illustrate a fault line where federal data protecti
 What to watch: The DHS will likely issue a formal breach notification in the coming weeks, and the Department of Homeland Security’s Office of the Inspector General may launch an audit of data‑handling practices. The Senate health committee is set to hold a hearing on Oz’s communications with election‑denial groups, a session that could trigger a broader review of CMS’s political neutrality. In the courts, the CFTC’s lawsuit against Utah and the other nine states will proceed to a preliminary injunction hearing, a decision that could set precedent for nationwide prediction‑market regulation. Finally, Florida’s county commissioners have pledged to seek state assistance for AI‑camera oversight, a move that could spark legislative action on surveillance technology standards.
 
 Stakeholders across the spectrum—federal agencies, state lawmakers, fintech firms, and local governments—must decide whether to tighten oversight or risk a cascade of fragmented rules that could undermine both security and innovation.
+
+## Updates
+
+- **2026-12-14** — 9to5Mac Overtime 094: A proof of concept ([source](https://9to5mac.com/2026/12/13/9to5mac-overtime-094-a-proof-of-concept/))

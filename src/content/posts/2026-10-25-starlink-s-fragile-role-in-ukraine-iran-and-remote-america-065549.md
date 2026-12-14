@@ -1,19 +1,20 @@
 ---
 title: "Starlink's Fragile Role in Ukraine, Iran and Remote America"
 date: 2026-10-25T18:45:45.198Z
-modified_date: 2026-11-18T09:38:14.290Z
+modified_date: 2026-12-14T06:01:22.613Z
 tags: ["starlink","satellite-internet","geopolitics"]
 hero_image: "/hero/2026-10-25-starlink-s-fragile-role-in-ukraine-iran-and-remote-america-065549.jpg"
 hero_image_credit_name: "Igor Mashkov"
 hero_image_credit_url: "https://www.pexels.com/@igor-mashkov-14869791"
 visual_keyword: "satellite dish illuminated against night sky over war‑torn city"
 description: "Elon Musk's satellite network juggles war, sanctions and tribal access, exposing the risks of a single private owner of global broadband."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-10-25-starlink-s-fragile-role-in-ukraine-iran-and-remote-america-065549.mp3"
 audio_bytes: 588530
 author: "elena-marchetti"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Ukraine's Uncertain Bandwidth
@@ -50,6 +51,7 @@ What to watch: the Federal Communications Commission’s pending review of Space
 
 ## Updates
 
+- **2026-12-14** — How I’m setting up my Google Pixel to unplug for a week ([source](https://9to5google.com/2026/12/13/google-pixel-vacation-mode/))
 - **2026-11-18** — ‘The Predators Are Real’: Senate Hearing Slams Roblox Over Child Sex Abuse ([source](https://www.wired.com/story/the-predators-are-real-senate-hearing-slams-roblox-over-child-sex-abuse/))
 
 [^1]: [koreatimes.co.kr](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGxQZPAppU_dgBGg9ELHax2LcMhQfgIxR5Zl0mZ2ppnFKA38ZMClh2H8i-7RomPhlCEm8i3KpRMlvaCVzkIilQ5cr09zBjwdiH-lZUc5kFyY73D2ycafVmOtX7V3hgJq30xUzzcmIvRU2R821z8YkmNIcklWI4VcU-xM61d4JtHLXfFkd9Gar1hWIvXYi9c7rL9yMHovyM5brUcY9GdhDQLF2AN30hTjs2ZHkNL-CvtmtnWJqhrtQ==)

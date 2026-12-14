@@ -1,19 +1,20 @@
 ---
 title: "Google banks on Gemini, Motorola adapter disappears"
 date: 2026-11-14T08:35:04.927Z
-modified_date: 2026-11-20T18:15:22.594Z
+modified_date: 2026-12-14T06:01:40.483Z
 tags: ["google","ai","finance","android","antitrust"]
 hero_image: "/hero/2026-11-14-google-banks-on-gemini-motorola-adapter-disappears-72f26e.jpg"
 hero_image_credit_name: "Solen Feyissa"
 hero_image_credit_url: "https://www.pexels.com/@solenfeyissa"
 visual_keyword: "a smartphone screen showing AI chat analyzing bank transactions"
 description: "Google lets Gemini read bank data for expense analysis, Motorola’s new Android Auto dongle vanishes post‑launch, and Epic urges the Supreme Court to keep Apple’s contempt ruling."
-sources_count: 4
+sources_count: 5
 audio_path: "/audio/2026-11-14-google-banks-on-gemini-motorola-adapter-disappears-72f26e.mp3"
 audio_bytes: 578917
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Google ties Gemini to bank accounts
@@ -48,4 +49,5 @@ Epic’s Supreme Court push could reshape the economics of app distribution if t
 
 ## Updates
 
+- **2026-12-14** — AI is writing the equivalent of the public internet every 15 days ([source](https://www.sid.ai/research/llm-output-vs-human-text))
 - **2026-11-20** — Let’s talk about GTA VI ([source](https://www.theverge.com/entertainment/1037545/gta-6-discussion))

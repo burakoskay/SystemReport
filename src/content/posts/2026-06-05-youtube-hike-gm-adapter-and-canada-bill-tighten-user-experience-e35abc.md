@@ -1,19 +1,20 @@
 ---
 title: "YouTube hike, GM adapter, and Canada bill tighten user experience"
 date: 2026-06-05T16:39:53.795Z
-modified_date: 2026-08-22T22:16:16.452Z
+modified_date: 2026-12-14T06:01:04.326Z
 tags: ["youtube","gm","regulation","canada","nepal"]
 hero_image: "/hero/2026-06-05-youtube-hike-gm-adapter-and-canada-bill-tighten-user-experience-e35abc.jpg"
 hero_image_credit_name: "MART  PRODUCTION"
 hero_image_credit_url: "https://www.pexels.com/@mart-production"
 visual_keyword: "busy commuter using smartphone in car with overlay of social media icons and news headlines"
 description: "YouTube raises Premium fees, a DIY adapter revives Android Auto in GM EVs, and new regulations in Canada and Nepal reshape how platforms reach users."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-06-05-youtube-hike-gm-adapter-and-canada-bill-tighten-user-experience-e35abc.mp3"
 audio_bytes: 571813
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Premium price bump hits YouTube users
@@ -41,4 +42,5 @@ In the United States, YouTube will likely monitor churn rates after the Premium 
 
 ## Updates
 
+- **2026-12-14** — What personal computers looked like in the '80s vs. today ([source](https://www.engadget.com/2338830/what-computers-looked-like-1980s-vs-today/))
 - **2026-08-22** — Will the DOJ’s investigation into a16z spook other VCs? ([source](https://techcrunch.com/2026/08/22/will-the-dojs-investigation-into-a16z-spook-other-vcs/))

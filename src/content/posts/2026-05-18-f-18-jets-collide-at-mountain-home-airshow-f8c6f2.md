@@ -1,19 +1,20 @@
 ---
 title: "F-18 Jets Collide at Mountain Home Airshow"
 date: 2026-05-18T04:08:19.771Z
-modified_date: 2026-10-23T02:57:54.883Z
+modified_date: 2026-12-14T06:00:51.767Z
 tags: ["F-18","airshow","military aviation"]
 hero_image: "/hero/2026-05-18-f-18-jets-collide-at-mountain-home-airshow-f8c6f2.jpg"
 hero_image_credit_name: "Rafael Minguet Delgado"
 hero_image_credit_url: "https://www.pexels.com/@thales13"
 visual_keyword: "F-18"
 description: "Two EA-18 fighter jets collided during an airshow at Mountain Home Air Force Base, pilots ejected safely."
-sources_count: 6
+sources_count: 7
 audio_path: "/audio/2026-05-18-f-18-jets-collide-at-mountain-home-airshow-f8c6f2.mp3"
 audio_bytes: 621968
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -77,6 +78,7 @@ Ultimately, the goal of any airshow is to entertain and educate the public while
 
 ## Updates
 
+- **2026-12-14** — Justice made more music for GTA VI than the rest of their albums combined ([source](https://www.theverge.com/entertainment/1055558/justice-gta-vi-bbc-interview))
 - **2026-10-23** — Etsy is cracking down on AI slop listings ([source](https://www.theverge.com/tech/1017261/etsy-ai-rules-policies-restrictions-listing))
 - **2026-08-17** — Whisker’s AI-powered litter robot thinks my cats swapped bodies ([source](https://www.theverge.com/tech/978323/whisker-litter-robot-5-pro-review))
 - **2026-06-06** — The next YouTube phenomenon hitting the big screen ([source](https://www.theverge.com/tech/944942/amazing-digital-circus-lego-pokemon-installer))
