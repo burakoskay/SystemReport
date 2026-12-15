@@ -1,15 +1,17 @@
 ---
 title: "Qualcomm adds Linux to Snapdragon X2"
 date: 2026-09-24T09:07:06.314Z
+modified_date: 2026-12-15T21:07:06.999Z
 tags: ["linux","chrome","qualcomm"]
 hero_image: "/hero/2026-09-24-qualcomm-adds-linux-to-snapdragon-x2-2777c4.jpg"
 hero_image_credit_name: "Jessica Lewis 🦋 thepaintedsquare"
 hero_image_credit_url: "https://www.pexels.com/@thepaintedsquare"
 visual_keyword: "a sleek laptop with a Snapdragon X2 chip displaying a Linux terminal beside a Chrome browser window"
 description: "Qualcomm announces Linux support for Snapdragon X2 AI PCs while Google ships Chrome 5 stable for Linux and macOS, tightening desktop and AI ecosystems."
-sources_count: 4
+sources_count: 5
 author: "maya-chen"
 ---
+
 
 Qualcomm announced Linux support for its Snapdragon X2 series, targeting AI‑focused PCs. Google released Chrome 5 as the first stable version for macOS and Linux.
 
@@ -49,3 +51,6 @@ The Snapdragon X2’s Linux support could accelerate this trend. OEMs that adopt
 
 Track Qualcomm’s first X2‑based laptop shipments for real‑world power and performance metrics. Monitor Chrome’s market share on Linux after the stable release, especially in the wake of Ubuntu’s Netbook Edition rollout. Finally, watch the Hacker News discussion for any concrete proposals that gain traction; a community‑driven desktop redesign could emerge as a direct response to these hardware and software shifts.
 
+## Updates
+
+- **2026-12-15** — Batman Arkham Shadow’s developer is back and better than ever, and Lumines Arise for Meta Quest is just the start ([source](https://9to5google.com/2026/12/15/lumines-arise-has-absolutely-entranced-me-on-quest-and-its-just-the-beginning-for-camouflaj/))

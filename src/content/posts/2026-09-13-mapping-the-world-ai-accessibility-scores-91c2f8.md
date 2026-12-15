@@ -1,19 +1,20 @@
 ---
 title: "Mapping the World: AI, Accessibility Scores"
 date: 2026-09-13T14:07:33.607Z
-modified_date: 2026-11-14T00:37:36.811Z
+modified_date: 2026-12-15T21:07:18.749Z
 tags: ["openstreetmap","mapping","accessibility","ai"]
 hero_image: "/hero/2026-09-13-mapping-the-world-ai-accessibility-scores-91c2f8.jpg"
 hero_image_credit_name: "Vladimir Srajber"
 hero_image_credit_url: "https://www.pexels.com/@vladimirsrajber"
 visual_keyword: "satellite view of rural Thai road network with AI overlay"
 description: "Facebook’s AI road‑mapping, Rollin’s wheelchair scores, and new Python tools reshape OpenStreetMap’s ecosystem."
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-09-13-mapping-the-world-ai-accessibility-scores-91c2f8.mp3"
 audio_bytes: 620296
 author: "elena-marchetti"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -63,6 +64,7 @@ The convergence of AI‑accelerated mapping, granular accessibility data, and lo
 
 ## Updates
 
+- **2026-12-15** — Google’s Gemini agent could win because it’s already everywhere ([source](https://9to5google.com/2026/12/15/googles-gemini-agent-will-win-because-its-already-everywhere/))
 - **2026-11-14** — This young startup wants to power floating data centers with the ocean’s heat, and investors are already on board ([source](https://techcrunch.com/2026/11/13/this-young-startup-wants-to-power-floating-data-centers-with-the-oceans-heat-and-investors-are-already-on-board/))
 - **2026-11-01** — What Democrats Can Learn From New York’s Data Center Moratorium ([source](https://www.wired.com/story/what-democrats-can-learn-new-york-data-center-moratorium/))
 - **2026-10-12** — iPhone Air 2 is coming, here’s everything we know so far ([source](https://9to5mac.com/2026/10/12/iphone-air-2-is-coming-heres-everything-we-know-so-far/))

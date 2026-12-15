@@ -1,16 +1,17 @@
 ---
 title: "Summer Games Done Quick"
 date: 2026-05-16T09:55:53.035Z
-modified_date: 2026-12-04T16:39:09.700Z
+modified_date: 2026-12-15T21:05:12.612Z
 tags: ["gaming","charity","speedrunning"]
 hero_image: "/hero/2026-05-16-summer-games-done-quick-4b6b8e.jpg"
 hero_image_credit_name: "Matilda Wormwood"
 hero_image_credit_url: "https://www.pexels.com/@matilda-wormwood"
 visual_keyword: "speedrunner playing video game"
 description: "Charity video game marathon returns, schedule out now"
-sources_count: 16
+sources_count: 17
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -48,6 +49,7 @@ Overall, the Summer Games Done Quick event is a great opportunity for gamers and
 
 ## Updates
 
+- **2026-12-15** — Best Wireless Earbuds I’d Buy Right Now (2026): Apple, Beats, Bose, and More ([source](https://www.wired.com/story/best-wireless-earbuds/))
 - **2026-12-04** — Phone calls on my Meta glasses haven’t been working, and apparently, it’s a known bug ([source](https://9to5google.com/2026/12/04/phone-calls-on-my-meta-glasses-havent-been-working-and-apparently-its-a-known-bug/))
 - **2026-11-25** — Windows Loudness Equalization, reverse-engineered and ported to PipeWire ([source](https://github.com/xoxorwr/pw-loudness-eq))
 - **2026-11-05** — WhatsApp adds shareable event invites and a new Events hub ([source](https://9to5mac.com/2026/11/05/whatsapp-adds-shareable-event-invites-and-a-new-events-hub/))

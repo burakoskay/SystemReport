@@ -1,16 +1,17 @@
 ---
 title: "Smart Home Automation"
 date: 2026-04-18T11:07:01.302Z
-modified_date: 2026-12-08T01:06:46.694Z
+modified_date: 2026-12-15T21:07:24.547Z
 tags: ["Smart Home","Automation","Curb Appeal","Home Accessories"]
 hero_image: "/hero/2026-04-18-smart-home-automation-4f5311.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "Smart Locks"
 description: "Boost curb appeal with smart locks and lights"
-sources_count: 33
+sources_count: 34
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -53,6 +54,7 @@ Incorporating these devices provides improved convenience and efficiency, accord
 
 ## Updates
 
+- **2026-12-15** — What’s new in Android’s December 2026 Google System Updates [U] ([source](https://9to5google.com/2026/12/14/december-2026-google-system-updates/))
 - **2026-12-08** — What’s new in Android’s December 2026 Google System Updates ([source](https://9to5google.com/2026/12/07/december-2026-google-system-updates/))
 - **2026-12-01** — What’s new in Android’s November 2026 Google System Updates [U] ([source](https://9to5google.com/2026/11/30/november-2026-google-system-updates/))
 - **2026-11-24** — What’s new in Android’s November 2026 Google System Updates [U] ([source](https://9to5google.com/2026/11/23/november-2026-google-system-updates/))

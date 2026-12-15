@@ -1,16 +1,17 @@
 ---
 title: "Google Expands Preferred Sources and Tightens Search Policies"
 date: 2026-04-30T21:21:32.057Z
-modified_date: 2026-11-13T11:49:10.154Z
+modified_date: 2026-12-15T21:07:36.436Z
 tags: ["google","search","ai"]
 hero_image: "/hero/2026-04-30-google-expands-preferred-sources-and-tightens-search-policies-cd75ba.jpg"
 hero_image_credit_name: "Sarah Blocksidge"
 hero_image_credit_url: "https://www.pexels.com/@sarah-blocksidge-69426152"
 visual_keyword: "Google search interface with highlighted Preferred Sources and updated spam policy notices"
 description: "Google rolls out global Preferred Sources and March 2024 spam policies to enhance search quality."
-sources_count: 19
+sources_count: 20
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ Google’s next moves will determine if these updates are evolutionary or revolu
 
 ## Updates
 
+- **2026-12-15** — This CPU spec doesn't matter as much as you think ([source](https://www.engadget.com/2340453/cpu-spec-doesnt-matter-as-much-as-you-think/))
 - **2026-11-13** — Brave Search API now accepts agentic payments via the x402 protocol ([source](https://brave.com/blog/search-api-agentic-payments/))
 - **2026-10-25** — What the US Movement Against Data Centers Can Learn From Abroad ([source](https://www.wired.com/story/what-the-us-anti-data-center-movement-can-learn-from-everywhere-else/))
 - **2026-10-08** — Apple TV just unveiled the new season of last year’s hit comedy ([source](https://9to5mac.com/2026/10/08/apple-tv-just-unveiled-the-new-season-of-last-years-hit-comedy/))

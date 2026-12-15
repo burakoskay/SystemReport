@@ -1,16 +1,17 @@
 ---
 title: "US quantum foundry deal sparks legal doubts amid China tech push"
 date: 2026-05-25T15:27:07.299Z
-modified_date: 2026-11-21T17:05:11.103Z
+modified_date: 2026-12-15T21:06:54.936Z
 tags: ["quantum computing","AI","US-China relations"]
 hero_image: "/hero/2026-05-25-us-quantum-foundry-deal-sparks-legal-doubts-amid-china-tech-push-addeb8.jpg"
 hero_image_credit_name: "Pachon in Motion"
 hero_image_credit_url: "https://www.pexels.com/@pachon-in-motion-426015731"
 visual_keyword: "quantum computing"
 description: "A new quantum foundry partnership raises legal questions as US faces AI exploit growth and China's tech advancements."
-sources_count: 4
+sources_count: 5
 author: "maya-chen"
 ---
+
 
 
 
@@ -46,4 +47,5 @@ The creation of a quantum foundry company in the US marks a significant mileston
 
 ## Updates
 
+- **2026-12-15** — Today’s Android app deals and freebies: FrogBoy, Paper Mayhem, Overrogue, more ([source](https://9to5toys.com/2026/12/15/today-google-play-deals-frogboy-paper-mayhem/))
 - **2026-11-21** — Samsung might copy the iPhone’s Dynamic Island soon, but it actually looks good [Video] ([source](https://9to5google.com/2026/11/20/samsung-iphone-dynamic-island-feature-leak/))

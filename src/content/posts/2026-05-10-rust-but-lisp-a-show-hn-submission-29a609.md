@@ -1,16 +1,17 @@
 ---
 title: "Rust-but-Lisp: A Show HN Submission"
 date: 2026-05-10T06:37:53.071Z
-modified_date: 2026-10-21T14:51:02.476Z
+modified_date: 2026-12-15T21:06:49.006Z
 tags: ["Rust","Lisp","Programming Languages"]
 hero_image: "/hero/2026-05-10-rust-but-lisp-a-show-hn-submission-29a609.jpg"
 hero_image_credit_name: "Valentin Ivantsov"
 hero_image_credit_url: "https://www.pexels.com/@valentin-ivantsov-2154772556"
 visual_keyword: "Rust-but-Lisp"
 description: "Rust-but-Lisp on Hacker News"
-sources_count: 5
+sources_count: 6
 author: "lena-volkov"
 ---
+
 
 
 
@@ -45,6 +46,7 @@ As Rust-but-Lisp continues to gain attention, it is likely that the project will
 
 ## Updates
 
+- **2026-12-15** — Review: Amazon’s Alexa Tablet 11 is a remarkably good choice, especially when it’s on sale ([source](https://9to5google.com/2026/12/15/amazon-alexa-tablet-11-review/))
 - **2026-10-21** — The Future of CSS ([source](https://www.joshwcomeau.com/css/interop-2027/))
 - **2026-08-07** — Show HN: Wyzer Programming Language ([source](https://github.com/Wyzer-Lang/wyzer))
 - **2026-08-06** — The title cards in Blade Runner are amazing ([source](https://randsinrepose.com/archives/blade-runner-title-cards/))

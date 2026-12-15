@@ -1,16 +1,17 @@
 ---
 title: "AI-Led Turnaround"
 date: 2026-05-05T17:30:09.931Z
-modified_date: 2026-11-01T17:32:41.443Z
+modified_date: 2026-12-15T21:06:43.045Z
 tags: ["AI","Tech Industry","Innovation"]
 hero_image: "/hero/2026-05-05-ai-led-turnaround-a47897.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI"
 description: "PayPal cuts jobs, modernizes tech stack with AI-led turnaround"
-sources_count: 14
+sources_count: 15
 author: "maya-chen"
 ---
+
 
 
 
@@ -66,6 +67,7 @@ Additionally, the use of machine learning models in AI-powered trading platforms
 
 ## Updates
 
+- **2026-12-15** — Nintendo’s Switch 2 Pro Controller is receiving a rare discount right now ([source](https://www.theverge.com/gadgets/1050034/nintendo-switch-2-pro-controller-deal-woot-holiday-sale-2026))
 - **2026-11-01** — How to check if your upcoming flight has Starlink Wi-Fi ([source](https://www.engadget.com/2300275/starlink-wifi-how-to-check-upcoming-flight/))
 - **2026-09-18** — Gavin Newsom is pushing for an AI kill switch ([source](https://www.theverge.com/policy/997516/california-governor-newsom-ai-kill-switch))
 - **2026-09-11** — Microsoft’s head of comms is leaving after almost 20 years ([source](https://www.theverge.com/news/993791/microsoft-frank-shaw-leaving-head-of-comms))

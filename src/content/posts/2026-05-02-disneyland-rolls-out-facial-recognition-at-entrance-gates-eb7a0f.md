@@ -1,16 +1,17 @@
 ---
 title: "Disneyland Rolls Out Facial Recognition at Entrance Gates"
 date: 2026-05-02T10:57:16.771Z
-modified_date: 2026-11-09T01:22:33.935Z
+modified_date: 2026-12-15T21:05:18.706Z
 tags: ["Disneyland","Facial Recognition","Technology"]
 hero_image: "/hero/2026-05-02-disneyland-rolls-out-facial-recognition-at-entrance-gates-eb7a0f.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "facial recognition"
 description: "Disneyland now uses facial recognition technology at some entrance lanes to prevent ticket fraud and streamline re-entry."
-sources_count: 14
+sources_count: 15
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -65,6 +66,7 @@ The use of facial recognition technology at Disneyland is likely to be closely w
 
 ## Updates
 
+- **2026-12-15** — The Perfect Tech Travel Kit (2026): 3 Anker Chargers ([source](https://www.wired.com/story/minimalist-tech-travel-kit-deals-december-2026/))
 - **2026-11-09** — Soul Glo’s Diaspora Problems is a hardcore record like no other ([source](https://www.theverge.com/entertainment/1029579/soul-glo-diaspora-problems-hardcore-punk-review))
 - **2026-10-13** — Watch the trailer for Apple TV’s ‘Being Heumann’ ([source](https://9to5mac.com/2026/10/12/watch-the-trailer-for-apple-tvs-being-heumann/))
 - **2026-09-09** — The new Apple Watch will use microphone and other sensors to generate AI recaps of your day ([source](https://9to5mac.com/2026/09/09/the-new-apple-watch-will-use-microphone-and-other-sensors-to-generate-ai-recaps-of-your-day/))
