@@ -1,15 +1,17 @@
 ---
 title: "OpenAI o3 Exposes Cracks in AI Benchmark Regime"
 date: 2026-08-19T10:40:40.970Z
+modified_date: 2026-12-16T09:42:22.060Z
 tags: ["ai","benchmarking","llm","openai"]
 hero_image: "/hero/2026-08-19-openai-o3-exposes-cracks-in-ai-benchmark-regime-6edddf.jpg"
 hero_image_credit_name: "Mikhail Nilov"
 hero_image_credit_url: "https://www.pexels.com/@mikhail-nilov"
 visual_keyword: "researcher analyzing AI benchmark charts on a laptop"
 description: "OpenAI's o3 model scores 88% on ARC-AGI, prompting a reckoning with static benchmarks that are rapidly losing relevance for measuring LLM progress."
-sources_count: 6
+sources_count: 7
 author: "elena-marchetti"
 ---
+
 
 OpenAI's latest model, o3, posted an 88 percent score on the ARC‑AGI test, a result that dwarfs the human ceiling and forces the community to confront a measurement crisis.
 
@@ -44,3 +46,7 @@ Each episode involved a dominant technology outgrowing the tools designed to mon
 ## What to Watch
 
 The next six months will reveal whether ARC‑AGI‑2 or similar procedurally generated suites can restore a meaningful gradient of performance. Regulators, such as the EU’s AI Act steering committee, are also beginning to draft guidelines that reference benchmark transparency, which could force firms to disclose training data overlap with evaluation sets. Finally, OpenAI’s upcoming model roadmap—hinted at in the December release notes—will likely include larger context windows and multimodal inputs, raising fresh questions about how to benchmark across modalities. Tracking the release dates of new benchmarks, the disclosure policies of major AI labs, and any regulatory rulings on benchmark integrity will indicate which measurement paradigm ultimately prevails.
+
+## Updates
+
+- **2026-12-16** — Sky blue is the future of LG’s RGB LED TVs ([source](https://www.theverge.com/tech/1057184/lg-quad-color-announcement-ces-2027))

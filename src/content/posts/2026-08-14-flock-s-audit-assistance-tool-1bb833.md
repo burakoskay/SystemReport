@@ -1,15 +1,17 @@
 ---
 title: "Flock's Audit Assistance Tool"
 date: 2026-08-14T09:05:57.642Z
+modified_date: 2026-12-16T09:42:30.277Z
 tags: ["Surveillance","Police Accountability","Technology"]
 hero_image: "/hero/2026-08-14-flock-s-audit-assistance-tool-1bb833.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "Audit Assistance"
 description: "Flock's new tool aims to identify police abuse, but lacks transparency"
-sources_count: 1
+sources_count: 2
 author: "ryan-tanaka"
 ---
+
 
 ## Introduction to Audit Assistance
 Flock, a surveillance company, has launched Audit Assistance, a tool designed to help identify police abuse. Flock claims Audit Assistance has already assisted in catching abuse, but hasn't provided a detailed explanation of how it works.
@@ -48,3 +50,7 @@ Moreover, the success or failure of Audit Assistance will likely have implicatio
 
 ## What to Watch
 The implementation and impact of Flock's Audit Assistance will be closely watched in the coming months. Key points to track include any detailed explanations Flock provides about the tool's functionality, feedback from customers and law enforcement agencies, and instances where the tool is credited with identifying or preventing police abuse.
+
+## Updates
+
+- **2026-12-16** — Gemini’s computer use is now free on Mac ([source](https://www.theverge.com/ai-artificial-intelligence/1057060/google-gemini-mac-computer-use-free))

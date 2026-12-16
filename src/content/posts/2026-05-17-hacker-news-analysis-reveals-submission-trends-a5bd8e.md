@@ -1,16 +1,17 @@
 ---
 title: "Hacker News Analysis Reveals Submission Trends"
 date: 2026-05-17T06:52:30.954Z
-modified_date: 2026-12-04T07:04:52.873Z
+modified_date: 2026-12-16T09:44:09.865Z
 tags: ["Hacker News","Statistical Analysis","Tech Industry"]
 hero_image: "/hero/2026-05-17-hacker-news-analysis-reveals-submission-trends-a5bd8e.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "Hacker News"
 description: "A statistical analysis of Hacker News submissions reveals trends in user engagement and content popularity."
-sources_count: 16
+sources_count: 17
 author: "maya-chen"
 ---
+
 
 
 
@@ -66,6 +67,7 @@ As Hacker News continues to evolve, it will be interesting to see how the platfo
 
 ## Updates
 
+- **2026-12-16** — Ask HN: Is Hacker News getting slower? ([source](https://news.ycombinator.com/item?id=50910683))
 - **2026-12-04** — OpenAI slapped with a human rights complaint over its climate pollution ([source](https://www.theverge.com/ai-artificial-intelligence/1049817/openai-chatgpt-human-rights-complaint-climate))
 - **2026-10-27** — Twelve South launches new Airfly View dongle with built-in screen ([source](https://9to5mac.com/2026/10/27/twelve-south-launches-new-airfly-view-dongle-with-built-in-screen/))
 - **2026-10-01** — Sony brings AI upscaling to the base PS5 ([source](https://www.engadget.com/2274744/sony-brings-ai-upscaling-to-the-base-ps5/))

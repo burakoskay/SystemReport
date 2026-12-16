@@ -1,16 +1,17 @@
 ---
 title: "Motorola hints at wider Razr Fold as Apple rolls out iPhone Duo"
 date: 2026-09-10T02:51:01.532Z
-modified_date: 2026-12-05T19:46:49.490Z
+modified_date: 2026-12-16T09:43:36.458Z
 tags: ["foldables","motorola","smartphones","technews"]
 hero_image: "/hero/2026-09-10-motorola-hints-at-wider-razr-fold-as-apple-rolls-out-iphone-duo-de79e9.jpg"
 hero_image_credit_name: "Dextar Studio ™"
 hero_image_credit_url: "https://www.pexels.com/@dextarstudio"
 visual_keyword: "wide foldable smartphone displayed on a desk"
 description: "Motorola teases a broader Razr Fold amid Apple’s iPhone Duo launch, sparking pricing wars and raising questions about the next foldable frontier."
-sources_count: 8
+sources_count: 9
 author: "david-okafor"
 ---
+
 
 
 
@@ -46,6 +47,7 @@ Track the official launch details for Motorola’s wide Razr Fold, especially an
 
 ## Updates
 
+- **2026-12-16** — Spotify expands Audiobooks+ with unlimited listening catalog, new plans ([source](https://9to5mac.com/2026/12/15/spotify-expands-audiobooks-with-unlimited-listening-catalog-new-plans/))
 - **2026-12-05** — 5 useful apps you can use on your new Mac mini ([source](https://www.engadget.com/2331674/useful-mac-mini-apps/))
 - **2026-11-04** — Next year’s iPhone Pro redesign gets new update from leaker ([source](https://9to5mac.com/2026/11/04/next-years-iphone-pro-redesign-gets-new-update-from-leaker/))
 - **2026-10-06** — This remote-controlled wagon is silly but so very useful ([source](https://www.theverge.com/tech/1004820/this-remote-controlled-wagon-is-silly-but-useful))

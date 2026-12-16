@@ -1,19 +1,20 @@
 ---
 title: "Google Unveils $99 Fitbit Air and Rebrands Health App"
 date: 2026-05-07T14:32:21.490Z
-modified_date: 2026-10-21T19:56:09.245Z
+modified_date: 2026-12-16T09:43:44.876Z
 tags: ["Google","Fitbit","Wearable Technology"]
 hero_image: "/hero/2026-05-07-google-unveils-99-fitbit-air-and-rebrands-health-app-4631dd.jpg"
 hero_image_credit_name: "Burst"
 hero_image_credit_url: "https://www.pexels.com/@burst"
 visual_keyword: "Fitbit Air"
 description: "Google launches $99 screen-less Fitbit Air and rebrands Google Fit to Google Health, streamlining health and fitness tracking."
-sources_count: 13
+sources_count: 14
 audio_path: "/audio/2026-05-07-google-unveils-99-fitbit-air-and-rebrands-health-app-4631dd.mp3"
 audio_bytes: 594173
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -67,6 +68,7 @@ Looking ahead, Google's focus on health and fitness tracking is likely to contin
 
 ## Updates
 
+- **2026-12-16** — The Fitbit Air never goes on sale, but there are still ways to save a few bucks ([source](https://9to5google.com/2026/12/15/the-fitbit-air-never-goes-on-sale-but-there-are-still-ways-to-save-a-few-bucks/))
 - **2026-10-21** — iPadOS 27.2 adds convenient new feature from the Mac ([source](https://9to5mac.com/2026/10/21/ipados-27-2-adds-convenient-new-feature-from-the-mac/))
 - **2026-10-09** — Google teases Fitbit Edge launch next week ([source](https://www.theverge.com/tech/1008918/google-fitbit-edge-launch-next-week))
 - **2026-09-24** — 2 days left to save up to $200 on a TechCrunch Disrupt 2026 pass — reason 4 of 5 to attend ([source](https://techcrunch.com/2026/09/24/2-days-left-to-save-up-to-200-on-techcrunch-disrupt-2026-reason-5-7-to-attend/))

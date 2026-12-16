@@ -1,16 +1,17 @@
 ---
 title: "AI Startups Surge Amid Skepticism and Transition"
 date: 2026-05-20T15:51:53.386Z
-modified_date: 2026-06-05T10:01:01.261Z
+modified_date: 2026-12-16T09:42:46.804Z
 tags: ["ai","webassembly","rust","developer-tools","gen-z"]
 hero_image: "/hero/2026-05-20-ai-startups-surge-amid-skepticism-and-transition-be1879.jpg"
 hero_image_credit_name: "Markus Spiske"
 hero_image_credit_url: "https://www.pexels.com/@markusspiske"
 visual_keyword: "abstract binary code with rust and webassembly icons on a dark background"
 description: "TechCrunch spotlights AI search growth, while Asm.js deprecation sparks developer debates."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 
 ## TechCrunch Spotlights AI Search Boom
@@ -49,4 +50,5 @@ Three threads demand attention: First, the 2026 WebAssembly 3.0 spec may finaliz
 
 ## Updates
 
+- **2026-12-16** — FDA approves unproven blood test for multiple cancers; experts wary ([source](https://arstechnica.com/health/2026/12/fda-approves-unproven-blood-test-for-multiple-cancers-experts-wary/))
 - **2026-06-05** — C++: The Documentary ([source](https://herbsutter.com/2026/06/04/c-the-documentary-released-today/))
