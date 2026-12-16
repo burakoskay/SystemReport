@@ -1,15 +1,17 @@
 ---
 title: "OpenAI Agent Board, Tool Choices"
 date: 2026-09-04T14:07:02.719Z
+modified_date: 2026-12-16T19:46:20.718Z
 tags: ["openai","large-language-models","ai-inference","coding-agents"]
 hero_image: "/hero/2026-09-04-openai-agent-board-tool-choices-6a671c.jpg"
 hero_image_credit_name: "panumas nikhomkhai"
 hero_image_credit_url: "https://www.pexels.com/@cookiecutter"
 visual_keyword: "data center with glowing AI model icons and server racks"
 description: "A new OpenAI agent forum, fresh tool usage data, GPT‑6 Astra results, and a fast Qwen 3.8 deployment reshape expectations for AI research."
-sources_count: 11
+sources_count: 12
 author: "maya-chen"
 ---
+
 
 OpenAI's latest agent message board surfaced on a public wiki, prompting immediate debate among developers. The forum, hosted at **collusion.wiki**, aggregates prompts, responses, and experiment logs from the company's newest conversational agents.
 
@@ -52,3 +54,7 @@ Stakeholders should monitor OpenAI's policy blog for a statement on the message 
 ---
 
 *This article follows the System Report editorial guidelines and is authored in the style of Maya Chen.*
+
+## Updates
+
+- **2026-12-16** — Over $200 million of stolen Nvidia chips recovered from cargo heist ([source](https://www.theverge.com/tech/1057430/nvidia-chip-theft-california))

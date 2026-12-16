@@ -1,16 +1,17 @@
 ---
 title: "Apple makes a change to its AI team and plans Siri upgrades"
 date: 2026-07-31T21:00:37.743Z
-modified_date: 2026-11-04T20:42:05.546Z
+modified_date: 2026-12-16T19:46:59.384Z
 tags: ["AI","Apple","Siri","Machine Learning"]
 hero_image: "/hero/2026-07-31-apple-makes-a-change-to-its-ai-team-and-plans-siri-upgrades-d85d81.jpg"
 hero_image_credit_name: "Pavel Danilyuk"
 hero_image_credit_url: "https://www.pexels.com/@pavel-danilyuk"
 visual_keyword: "Artificial Intelligence"
 description: "Apple makes executive change to boost AI efforts, Siri functionality to get major overhaul"
-sources_count: 4
+sources_count: 5
 author: "maya-chen"
 ---
+
 
 
 
@@ -62,5 +63,6 @@ Artificial Intelligence
 
 ## Updates
 
+- **2026-12-16** — The best change tvOS 27.3 brought to your Apple TV 4K ([source](https://www.engadget.com/2348035/apple-tv-4k-tvos-27-3-best-change-video-podcasts/))
 - **2026-11-04** — Apple disables Siri AI waitlist in iOS 27, with one exception ([source](https://9to5mac.com/2026/11/04/apple-disables-siri-ai-waitlist-in-ios-27-with-one-exception/))
 - **2026-09-15** — Which new Apple products will launch this year – and which won’t? ([source](https://9to5mac.com/2026/09/15/which-new-apple-products-will-launch-this-year-and-which-wont/))

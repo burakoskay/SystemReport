@@ -1,16 +1,17 @@
 ---
 title: "Tech Disruptions: Bluesky Outages and Netflix Innovations"
 date: 2026-04-18T01:04:56.938Z
-modified_date: 2026-11-04T20:41:17.487Z
+modified_date: 2026-12-16T19:47:28.344Z
 tags: ["tech","innovation","cybersecurity","entertainment"]
 hero_image: "/hero/2026-04-18-tech-disruptions-bluesky-outages-and-netflix-innovations-1e8f53.jpg"
 hero_image_credit_name: "Nikita Belokhonov"
 hero_image_credit_url: "https://www.pexels.com/@traveliving"
 visual_keyword: "cyber attack landscape"
 description: "Bluesky suffers DDoS attack, Netflix unveils AI-driven features"
-sources_count: 12
+sources_count: 13
 author: "maya-chen"
 ---
+
 
 
 
@@ -26,6 +27,7 @@ The world of tech is abuzz with news of disruptions and innovations. Bluesky, a 
 
 ## Updates
 
+- **2026-12-16** — Google Phone app finally brings back Contacts bottom bar tab [U] ([source](https://9to5google.com/2026/12/16/google-phone-contacts-tab/))
 - **2026-11-04** — Pangram expands its AI detection tools to video and images ([source](https://www.engadget.com/2307116/pangram-expands-its-ai-detection-tools-to-video-and-images/))
 - **2026-10-29** — Windows 11 gets right-click menu improvements as PC revenue slides ([source](https://arstechnica.com/gadgets/2026/10/windows-11-gets-right-click-menu-improvements-as-pc-revenue-slides/))
 - **2026-10-09** — IDC: Mac shipments drop 11% in Q3 as global PC market slides 20% ([source](https://9to5mac.com/2026/10/08/idc-mac-shipments-drop-11-in-q3-as-global-pc-market-slides-20/))

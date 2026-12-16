@@ -1,19 +1,20 @@
 ---
 title: "Microsoft, Lyft, Samsung and Honor Shift Audience and Device Play"
 date: 2026-09-09T14:09:46.001Z
-modified_date: 2026-11-08T01:01:09.821Z
+modified_date: 2026-12-16T19:47:47.801Z
 tags: ["microsoft","lyft","samsung","honor","technology"]
 hero_image: "/hero/2026-09-09-microsoft-lyft-samsung-and-honor-shift-audience-and-device-play-8c7c39.jpg"
 hero_image_credit_name: "Vladimir Srajber"
 hero_image_credit_url: "https://www.pexels.com/@vladimirsrajber"
 visual_keyword: "futuristic newsroom and autonomous car service with foldable phone prototype"
 description: "Microsoft pushes fan-community features, Lyft trains drivers to service Waymo fleets, Samsung advises Apple on foldables, and Honor’s robot phone sparks niche demand."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-09-09-microsoft-lyft-samsung-and-honor-shift-audience-and-device-play-8c7c39.mp3"
 audio_bytes: 572649
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 Microsoft’s news division is turning its audience into a fan club, a move that signals a deeper shift toward participatory media.
@@ -52,4 +53,5 @@ These developments will shape how media, mobility, and hardware companies captur
 
 ## Updates
 
+- **2026-12-16** — Review: Galaxy Buds On sound way better than open-ear earbuds should ([source](https://9to5google.com/2026/12/16/samsung-galaxy-buds-on-review/))
 - **2026-11-08** — How do spam callers get your number in the first place? ([source](https://www.engadget.com/2307324/spam-callers-how-they-get-your-number/))

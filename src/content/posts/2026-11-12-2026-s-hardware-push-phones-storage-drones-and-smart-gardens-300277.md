@@ -1,19 +1,20 @@
 ---
 title: "2026’s Hardware Push: Phones, Storage, Drones and Smart Gardens"
 date: 2026-11-12T00:05:16.524Z
-modified_date: 2026-12-06T01:24:28.376Z
+modified_date: 2026-12-16T19:45:51.745Z
 tags: ["hardware","ai","consumer-tech","smartphones","storage"]
 hero_image: "/hero/2026-11-12-2026-s-hardware-push-phones-storage-drones-and-smart-gardens-300277.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "modern smart home devices with AI drones and hydroponic garden"
 description: "A look at how new camera tech, hybrid drives, AI security drones and indoor hydroponics are reshaping consumer devices this year."
-sources_count: 6
+sources_count: 7
 audio_path: "/audio/2026-11-12-2026-s-hardware-push-phones-storage-drones-and-smart-gardens-300277.mp3"
 audio_bytes: 614652
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 2026 is seeing a cascade of hardware upgrades that push legacy components out of the way.
@@ -54,4 +55,5 @@ The next quarter will reveal whether Metalenz can mass‑produce filter‑free s
 
 ## Updates
 
+- **2026-12-16** — Even Apple can’t make ‘health age’ a good idea ([source](https://www.theverge.com/column/1057587/optimizer-meta-apple-health-app))
 - **2026-12-06** — OpenAI and Anthropic found ‘weaknesses’ in internet cryptography ([source](https://www.theverge.com/ai-artificial-intelligence/1050928/openai-anthropic-weaknesses-internet-cryptography))

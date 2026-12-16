@@ -1,15 +1,17 @@
 ---
 title: "Why Massive Review Data and AI Summaries Are Changing How We Buy"
 date: 2026-07-31T13:56:38.676Z
+modified_date: 2026-12-16T19:48:16.749Z
 tags: ["product-reviews","big-data","ai-summarization","network-effects","spark"]
 hero_image: "/hero/2026-07-31-why-massive-review-data-and-ai-summaries-are-changing-how-we-buy-919637.jpg"
 hero_image_credit_name: "ThisIsEngineering"
 hero_image_credit_url: "https://www.pexels.com/@thisisengineering"
 visual_keyword: "engineer analyzing massive review dataset on laptop screen"
 description: "Big‑scale Amazon review datasets, Spark processing, and GPT‑3 summarizers are reshaping product research and the hardware market."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 ## The data flood behind every purchase decision
 
@@ -44,6 +46,10 @@ The key indicator will be whether any startup can combine Spark‑level ingestio
 ---
 
 *Tags*: "product‑reviews", "big‑data", "ai‑summarization", "network‑effects", "spark"
+
+## Updates
+
+- **2026-12-16** — This clever rotating power brick is a great travel option for Apple devices ([source](https://9to5mac.com/2026/12/16/this-clever-rotating-power-brick-is-a-great-travel-option-for-apple-devices/))
 
 [^1]: [stanford.edu](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEchO-pMHxmLYA41BW-Lnp090d4H-mXx7BeE02fY9jFCsrKS9oA-4YoYU90PjzytXg0wOD7be2jfueQPuNHFnI6dTQWcuGgqmBq6XzKFlxWm03U2jppn29GLt_CSQfTWnegsdGrCtwXa9oxJZsT)
 [^2]: [kaggle.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEH0MtC0xhlqRPs2BrJH4g45dtGOZ59iigInLNL06X8GzV_Bvb2QomQQXH7cxs3MqSNbyqYBFWQde_6FwpGkgraxnhE8pVu0yKNxdvaic9ADFqf1MG0_CSYYE0VQsW1IUOA_NM3ak1FCIiZEfIaaZ9fDFX-S4os7C3NM3862KMU6HADew==)
