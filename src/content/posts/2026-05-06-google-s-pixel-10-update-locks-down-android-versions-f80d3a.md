@@ -1,19 +1,20 @@
 ---
 title: "Google's Pixel 10 Update Locks Down Android Versions"
 date: 2026-05-06T03:39:59.472Z
-modified_date: 2026-11-25T04:47:27.540Z
+modified_date: 2026-12-17T01:16:04.900Z
 tags: ["Google","Pixel 10","Android","Security"]
 hero_image: "/hero/2026-05-06-google-s-pixel-10-update-locks-down-android-versions-f80d3a.jpg"
 hero_image_credit_name: "Czapp Árpád"
 hero_image_credit_url: "https://www.pexels.com/@czapp-arpad-3647289"
 visual_keyword: "Google Pixel 10"
 description: "Google's May 2026 update for Pixel 10 series devices introduces an anti-rollback measure, preventing installation of older Android versions. This move enhances security but limits user control."
-sources_count: 16
+sources_count: 17
 audio_path: "/audio/2026-05-06-google-s-pixel-10-update-locks-down-android-versions-f80d3a.mp3"
 audio_bytes: 599189
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -71,6 +72,7 @@ The anti-rollback measure on Pixel devices is a significant change that reflects
 
 ## Updates
 
+- **2026-12-17** — Android 17 QPR3 Beta 6 rolling out for Pixel ([source](https://9to5google.com/2026/12/16/android-17-qpr3-beta-6-pixel/))
 - **2026-11-25** — Australia to pass safety bill that could result in massive fines for tech platforms ([source](https://www.engadget.com/2327499/australia-to-pass-safety-bill-that-could-result-in-massive-fines-for-tech-platforms/))
 - **2026-08-24** — Apple releases beta 7 for iPadOS 27, watchOS 27, and more ([source](https://9to5mac.com/2026/08/24/apple-releases-beta-7-for-ipados-27-tvos-27-and-more/))
 - **2026-08-14** — US conducted mass spying campaign against leftwing and anti-ICE protesters ([source](https://www.theguardian.com/us-news/2026/aug/13/us-government-spied-anti-ice-protesters))

@@ -1,16 +1,17 @@
 ---
 title: "Elon Musk's xAI Sues Apple and OpenAI Over AI Exclusivity"
 date: 2026-05-14T18:06:13.959Z
-modified_date: 2026-10-25T14:04:26.579Z
+modified_date: 2026-12-17T01:15:21.952Z
 tags: ["AI","Apple","OpenAI"]
 hero_image: "/hero/2026-05-14-elon-musk-s-xai-sues-apple-and-openai-over-ai-exclusivity-3805e8.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI"
 description: "Elon Musk's xAI has filed a lawsuit against Apple and OpenAI, accusing them of colluding to prevent competition in the AI industry."
-sources_count: 5
+sources_count: 6
 author: "maya-chen"
 ---
+
 
 
 
@@ -72,4 +73,5 @@ The future of AI-powered chatbots is uncertain, but one thing is clear: the indu
 
 ## Updates
 
+- **2026-12-17** — This compact 45W power bank with two built-in cables is down to $30 ([source](https://www.theverge.com/gadgets/1057643/baseus-picogo-ar11-power-bank-two-usb-c-cablesdeal-sale))
 - **2026-10-25** — Google’s AI search changes upended online publishing ([source](https://www.theverge.com/column/1017983/google-ai-search-online-publishing))

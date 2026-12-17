@@ -1,15 +1,17 @@
 ---
 title: "Tech Roundup: Microsoft, Apple, and HelloFresh Updates"
 date: 2026-05-14T10:27:49.775Z
+modified_date: 2026-12-17T01:16:34.050Z
 tags: ["Microsoft","Apple","HelloFresh"]
 hero_image: "/hero/2026-05-14-tech-roundup-microsoft-apple-and-hellofresh-updates-79d1b0.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "Windows Update"
 description: "Microsoft improves Windows Update, Apple fixes Safari bugs, and HelloFresh expands meal kit options."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 
 ## Microsoft Improves Windows Update with Automatic Driver Rollback
@@ -90,3 +92,6 @@ The next significant release or update to track is Apple's anticipated iOS relea
 
 In conclusion, the tech industry is rapidly evolving, and companies are innovating to stay ahead of the curve. Microsoft, Apple, and HelloFresh are just a few examples of companies that are pushing the boundaries of what is possible.
 
+## Updates
+
+- **2026-12-17** — This Apple Podcasts feature is useful even if you use another podcast app ([source](https://9to5mac.com/2026/12/16/this-apple-podcasts-feature-is-useful-even-if-you-use-another-podcast-app/))

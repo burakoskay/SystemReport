@@ -1,16 +1,17 @@
 ---
 title: "OpenAI’s hardware tease collides with LinkedIn’s compute freeze"
 date: 2026-07-30T12:06:04.382Z
-modified_date: 2026-08-25T14:39:05.664Z
+modified_date: 2026-12-17T01:15:50.801Z
 tags: ["ai","hardware","security","cloud","compute"]
 hero_image: "/hero/2026-07-30-openai-s-hardware-tease-collides-with-linkedin-s-compute-freeze-e13598.jpg"
 hero_image_credit_name: "Anete Lusina"
 hero_image_credit_url: "https://www.pexels.com/@anete-lusina"
 visual_keyword: "sleek tabletop AI device resembling a HomePad with subtle lighting"
 description: "OpenAI hints at a HomePad‑like device while LinkedIn stalls data‑center growth; new research shows AI chatbots out‑trust humans, raising security stakes."
-sources_count: 14
+sources_count: 15
 author: "maya-chen"
 ---
+
 
 
 OpenAI’s first consumer‑grade AI device will not appear until next year, and LinkedIn is already tightening its compute budget. The timing creates a clash between hardware ambition and cloud‑spending restraint, and it sharpens a security problem that recent research says AI chatbots can exploit better than people.
@@ -45,4 +46,5 @@ Finally, track follow‑up studies on AI‑driven social engineering. If additio
 
 ## Updates
 
+- **2026-12-17** — Spotify offers 15 more hours of Audiobooks+ per month with new add-on ([source](https://www.engadget.com/2348453/spotify-offers-15-more-hours-of-audiobooks-per-month-with-new-add-on/))
 - **2026-08-25** — Accel-backed Keenable is indexing the web for AI agents ([source](https://techcrunch.com/2026/08/25/accel-backed-keenable-is-indexing-the-web-for-ai-agents/))

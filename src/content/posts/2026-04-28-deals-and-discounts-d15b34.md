@@ -1,16 +1,17 @@
 ---
 title: "Deals and Discounts"
 date: 2026-04-28T06:34:10.367Z
-modified_date: 2026-11-24T11:57:40.339Z
+modified_date: 2026-12-17T01:16:19.521Z
 tags: ["deals","discounts","tech"]
 hero_image: "/hero/2026-04-28-deals-and-discounts-d15b34.jpg"
 hero_image_credit_name: "Adriana Beckova"
 hero_image_credit_url: "https://www.pexels.com/@adriana-beckova-1584864721"
 visual_keyword: "deals"
 description: "Find the latest deals on tech and more, plus a new rewards app that tracks your every move"
-sources_count: 36
+sources_count: 37
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -74,6 +75,7 @@ The Miles rewards app and other deals and discounts platforms have significant d
 
 ## Updates
 
+- **2026-12-17** — Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more ([source](https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/))
 - **2026-11-24** — 9to5Mac Daily: November 23, 2026 – Apple agentic AI, spring product rumors ([source](https://9to5mac.com/2026/11/23/daily-november-23-2026/))
 - **2026-11-19** — Deals – Black Friday Week now live: Pixel 11 $400 off, Watch 5, Android Auto adapter, Sony 1000X headphones up to $100 off, more ([source](https://9to5google.com/2026/11/19/black-friday-week-pixel-11-watch-5-android-auto-1000x/))
 - **2026-11-10** — Sam's Club Promo Codes and Membership Deals for November 2026 ([source](https://www.wired.com/story/sams-club-coupon/))

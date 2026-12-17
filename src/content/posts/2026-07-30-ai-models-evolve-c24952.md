@@ -1,16 +1,17 @@
 ---
 title: "AI Models Evolve"
 date: 2026-07-30T01:53:03.415Z
-modified_date: 2026-11-10T12:03:02.660Z
+modified_date: 2026-12-17T01:15:43.606Z
 tags: ["AI","Machine Learning","Tech Giants"]
 hero_image: "/hero/2026-07-30-ai-models-evolve-c24952.jpg"
 hero_image_credit_name: "Pavel Danilyuk"
 hero_image_credit_url: "https://www.pexels.com/@pavel-danilyuk"
 visual_keyword: "Artificial Intelligence"
 description: "Tech giants invest in AI, offer new models and services"
-sources_count: 8
+sources_count: 9
 author: "maya-chen"
 ---
+
 
 
 # Introduction to AI Advancements
@@ -38,4 +39,5 @@ The AI industry is evolving rapidly, with significant investments and advancemen
 
 ## Updates
 
+- **2026-12-17** — The risks of giving ChatGPT access to your computer ([source](https://www.engadget.com/2348384/risks-giving-chatgpt-computer-access/))
 - **2026-11-10** — California’s proposed ‘billionaire tax’ fails to pass ([source](https://techcrunch.com/2026/11/09/californias-proposed-billionaire-tax-fails-to-pass/))

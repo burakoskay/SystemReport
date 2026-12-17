@@ -1,19 +1,20 @@
 ---
 title: "Microsoft Unveils Surface Laptop Ultra and RTX Spark Dev Box"
 date: 2026-06-03T17:01:44.923Z
-modified_date: 2026-12-12T09:04:47.803Z
+modified_date: 2026-12-17T01:15:57.857Z
 tags: ["Microsoft","Surface Laptop Ultra","RTX Spark Dev Box","Nvidia"]
 hero_image: "/hero/2026-06-03-microsoft-unveils-surface-laptop-ultra-and-rtx-spark-dev-box-bfe8e0.jpg"
 hero_image_credit_name: "Josh Sorenson"
 hero_image_credit_url: "https://www.pexels.com/@joshsorenson"
 visual_keyword: "Surface Laptop Ultra"
 description: "Microsoft debuts two new Surface devices powered by Nvidia's RTX Spark chips, targeting performance and development needs."
-sources_count: 15
+sources_count: 16
 audio_path: "/audio/2026-06-03-microsoft-unveils-surface-laptop-ultra-and-rtx-spark-dev-box-bfe8e0.mp3"
 audio_bytes: 625311
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -80,6 +81,7 @@ Overall, the Surface Laptop Ultra and RTX Spark Dev Box represent a significant 
 
 ## Updates
 
+- **2026-12-17** — Gemini agent is widely rolling out in 4 countries for free ([source](https://9to5google.com/2026/12/16/gemini-agent-rollout/))
 - **2026-12-12** — Motorola’s next earbuds will have  tiny cameras, leak says ([source](https://9to5google.com/2026/12/11/leaked-moto-buds-loop-have-a-camera/))
 - **2026-12-11** — YouTube is making AI-generated music ineligible for payouts and adding voice likeness detection ([source](https://9to5google.com/2026/12/10/youtube-demonitizing-ai-generated-music/))
 - **2026-12-11** — YouTube made a dedicated hub for free audiobooks and book content ([source](https://www.engadget.com/2342448/youtube-made-a-dedicated-hub-for-free-audiobooks-and-book-content/))
