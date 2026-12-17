@@ -1,16 +1,17 @@
 ---
 title: "Bacteria, Coffee and Neanderthal Brains Upend Assumptions"
 date: 2026-04-29T06:43:32.060Z
-modified_date: 2026-10-27T20:27:25.209Z
+modified_date: 2026-12-17T20:15:01.474Z
 tags: ["bacteria","coffee","neanderthal","science","research"]
 hero_image: "/hero/2026-04-29-bacteria-coffee-and-neanderthal-brains-upend-assumptions-8aeea9.jpg"
 hero_image_credit_name: "Wassily Kandark"
 hero_image_credit_url: "https://www.pexels.com/@wkandark"
 visual_keyword: "laboratory scene with bacterial culture, coffee apparatus, and brain scan overlay"
 description: "New research shows necrotizing bacteria can consume tissue in days, electrical testing reshapes coffee profiling, and Neanderthal brains match modern size."
-sources_count: 7
+sources_count: 8
 author: "david-okafor"
 ---
+
 
 
 
@@ -54,6 +55,7 @@ Clinicians should monitor emerging protocols that incorporate rapid visual diagn
 
 ## Updates
 
+- **2026-12-17** — ‘Dune: Part Three’ Is Fan Fiction. And That’s a Good Thing ([source](https://www.wired.com/story/dune-part-three-is-fan-fiction-and-thats-a-good-thing/))
 - **2026-10-27** — Is my data used for model training? ([source](https://privacy.claude.com/en/articles/7996868-is-my-data-used-for-model-training))
 - **2026-09-14** — Monday’s Android app deals and freebies: Defenchick, KNIGHTS, Red Ronin, more ([source](https://9to5toys.com/2026/09/14/todays-highlight-google-play-deals-6/))
 - **2026-05-31** — A new Apple TV and HomePod mini could arrive in the fall ([source](https://www.engadget.com/2184409/a-new-apple-tv-and-homepod-mini-could-arrive-in-the-fall/))

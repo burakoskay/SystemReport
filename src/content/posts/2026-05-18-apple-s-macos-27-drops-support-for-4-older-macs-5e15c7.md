@@ -1,19 +1,20 @@
 ---
 title: "Apple's macOS 27 Drops Support for 4 Older Macs"
 date: 2026-05-18T21:18:11.068Z
-modified_date: 2026-12-04T07:06:01.548Z
+modified_date: 2026-12-17T20:15:09.683Z
 tags: ["Apple","macOS 27","iOS 27"]
 hero_image: "/hero/2026-05-18-apple-s-macos-27-drops-support-for-4-older-macs-5e15c7.jpg"
 hero_image_credit_name: "Lex Photography"
 hero_image_credit_url: "https://www.pexels.com/@lexovertoom"
 visual_keyword: "macOS"
 description: "Apple's upcoming macOS 27 will no longer support four older Mac models. The company also introduces new security features, including AI-powered vulnerability detection."
-sources_count: 25
+sources_count: 26
 audio_path: "/audio/2026-05-18-apple-s-macos-27-drops-support-for-4-older-macs-5e15c7.mp3"
 audio_bytes: 647463
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -92,6 +93,7 @@ In conclusion, Apple's macOS 27 and iOS 27 represent a significant step forward 
 
 ## Updates
 
+- **2026-12-17** — Apple and Micron announce $8.5 billion deal for American-made memory ([source](https://arstechnica.com/gadgets/2026/12/apple-and-micron-announce-8-5-billion-deal-for-american-made-memory/))
 - **2026-12-04** — Today’s Android app deals and freebies: Artika, Elemental Dungeon, Stop Santa, more ([source](https://9to5toys.com/2026/12/03/todays-highlight-google-play-deals-57/))
 - **2026-11-23** — Newest Apple Watch Series 12 and Ultra 4 now $100 off for Black Friday, more from just $179 ([source](https://9to5mac.com/2026/11/23/best-apple-watch-black-friday-deals-2/))
 - **2026-11-23** — Can you safely use a 140w charger on an iPhone? ([source](https://www.engadget.com/2319546/can-iphone-safely-use-140w-charger/))

@@ -1,16 +1,17 @@
 ---
 title: "Waymo Tightens Age Rules as AV Industry Faces New Challenges"
 date: 2026-05-02T03:37:02.132Z
-modified_date: 2026-12-04T16:39:29.085Z
+modified_date: 2026-12-17T20:17:03.242Z
 tags: ["autonomous vehicles","Waymo","PTIO"]
 hero_image: "/hero/2026-05-02-waymo-tightens-age-rules-as-av-industry-faces-new-challenges-655446.jpg"
 hero_image_credit_name: "Ministar Samuel"
 hero_image_credit_url: "https://www.pexels.com/@ministar"
 visual_keyword: "self-driving car with LiDAR hub on a city street"
 description: "Waymo adds age verification checks to restrict solo minors in driverless cars while industry players form new partnerships and grapple with public safety concerns."
-sources_count: 18
+sources_count: 19
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -54,6 +55,7 @@ The next six months will test the AV industry's ability to balance innovation wi
 
 ## Updates
 
+- **2026-12-17** — macOS 27.4 public beta 1 now available, here’s what to expect ([source](https://9to5mac.com/2026/12/17/macos-27-4-public-beta-1-now-available-heres-what-to-expect/))
 - **2026-12-04** — Retired teacher hid AirTags inside stuffed animals, caught thieves stealing donations for kids ([source](https://9to5mac.com/2026/12/04/retired-teacher-hid-airtags-inside-stuffed-animals-caught-thieves-stealing-donations-for-kids/))
 - **2026-11-25** — The ‘True Crime Community’ Is Inspiring Violent Attacks Through TikTok ([source](https://www.wired.com/story/the-true-crime-community-is-inspiring-violent-attacks-through-tiktok/))
 - **2026-10-25** — ‘Cyberselfish’ author takes aim at techno-libertarianism as her book returns from the dead ([source](https://techcrunch.com/2026/10/25/cyberselfish-author-takes-aim-at-techno-libertarianism-as-her-book-returns-from-the-dead/))

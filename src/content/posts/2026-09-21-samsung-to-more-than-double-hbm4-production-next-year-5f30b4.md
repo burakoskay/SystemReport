@@ -1,16 +1,17 @@
 ---
 title: "Samsung to More Than Double HBM4 Production Next Year"
 date: 2026-09-21T00:12:23.667Z
-modified_date: 2026-11-13T02:31:53.430Z
+modified_date: 2026-12-17T20:14:20.824Z
 tags: ["memory","semiconductor","hbm","samsung"]
 hero_image: "/hero/2026-09-21-samsung-to-more-than-double-hbm4-production-next-year-5f30b4.jpg"
 hero_image_credit_name: "Marta Branco"
 hero_image_credit_url: "https://www.pexels.com/@martabranco"
 visual_keyword: "Samsung semiconductor fab with high-bandwidth memory wafers"
 description: "Samsung plans to more than double output of its HBM4 and HBM4E DRAM chips, a move that could reshape high‑bandwidth memory supply for AI workloads."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 
 ## Samsung ramps up HBM4 output
@@ -45,4 +46,5 @@ Finally, watch the regulatory filings for Samsung's Pyeongtaek expansion. Enviro
 
 ## Updates
 
+- **2026-12-17** — Congress Quietly Bans Chinese Car Sales From the US for at Least 15 Years ([source](https://www.wired.com/story/congress-quietly-bans-chinese-car-sales-from-the-us-for-at-least-15-years/))
 - **2026-11-13** — Xbox announces Wolfenstein 3 ([source](https://www.theverge.com/news/1032431/xbox-bethesda-wolfenstein-3))

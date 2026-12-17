@@ -1,16 +1,17 @@
 ---
 title: "Chinese Hacker Extradited, Critical Infrastructure Firm Breached"
 date: 2026-04-27T21:17:30.174Z
-modified_date: 2026-08-04T12:01:33.599Z
+modified_date: 2026-12-17T20:15:17.854Z
 tags: ["cybersecurity","hacking","extradition","critical infrastructure"]
 hero_image: "/hero/2026-04-27-chinese-hacker-extradited-critical-infrastructure-firm-breached-e70482.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "cybersecurity breach and extradition in critical infrastructure sector"
 description: "A Chinese national accused of state-backed cyberattacks is extradited to the US as Itron, a provider of energy/water meters, reveals a breach. What's next for cybersecurity?"
-sources_count: 7
+sources_count: 8
 author: "priya-raman"
 ---
+
 
 
 ## Extradition and Breach Unfold
@@ -43,4 +44,5 @@ Congress will vote on the Cyber Incident Response Act by October 2024. A "no" vo
 
 ## Updates
 
+- **2026-12-17** — LG announces "AI sidekick" software for its 2027 monitors ([source](https://arstechnica.com/gadgets/2026/12/lg-announces-ai-sidekick-software-for-its-2027-monitors/))
 - **2026-08-04** — Can Reddit fend off a new wave of AI SEO spam? ([source](https://www.theverge.com/ai-artificial-intelligence/973098/reddit-ai-search-seo-marketing-brands-spam))

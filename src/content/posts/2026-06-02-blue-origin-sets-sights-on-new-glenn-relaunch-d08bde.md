@@ -1,19 +1,20 @@
 ---
 title: "Blue Origin Sets Sights on New Glenn Relaunch"
 date: 2026-06-02T16:44:23.361Z
-modified_date: 2026-12-10T06:02:42.353Z
+modified_date: 2026-12-17T20:14:12.726Z
 tags: ["Blue Origin","New Glenn","Launch Industry"]
 hero_image: "/hero/2026-06-02-blue-origin-sets-sights-on-new-glenn-relaunch-d08bde.jpg"
 hero_image_credit_name: "André Eusébio"
 hero_image_credit_url: "https://www.pexels.com/@andreeusebio"
 visual_keyword: "New Glenn"
 description: "New Glenn to launch again this year"
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-06-02-blue-origin-sets-sights-on-new-glenn-relaunch-d08bde.mp3"
 audio_bytes: 563871
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ A successful launch will also have implications for the company's competitors. S
 
 ## Updates
 
+- **2026-12-17** — Howard Lutnick Tells Senators the Nvidia Scandal Is Everyone’s Fault but His Own ([source](https://www.wired.com/story/howard-lutnick-tells-senators-the-nvidia-scandal-is-everyones-fault-but-his-own/))
 - **2026-12-10** — Howard Lutnick Is About to Sit in the Hot Seat ([source](https://www.wired.com/story/howard-lutnick-is-about-to-sit-in-the-hot-seat/))
 - **2026-11-29** — My Frame TV died on Black Friday, so I bought a Hisense instead ([source](https://www.theverge.com/gadgets/1045877/why-i-bought-a-hisense-canvastv-over-a-samsung-frame-art-tv-black-friday-cyber-monday))
 - **2026-06-06** — The Trump administration might take an equity stake in OpenAI ([source](https://techcrunch.com/2026/06/06/the-trump-administration-might-take-an-equity-stake-in-openai/))

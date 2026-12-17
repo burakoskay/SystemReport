@@ -1,19 +1,20 @@
 ---
 title: "Bumble Bets on Overhaul as Paying Users Slip"
 date: 2026-05-06T06:43:08.371Z
-modified_date: 2026-12-15T21:08:12.351Z
+modified_date: 2026-12-17T20:16:54.916Z
 tags: ["Bumble","dating apps","CDN market"]
 hero_image: "/hero/2026-05-06-bumble-bets-on-overhaul-as-paying-users-slip-d18625.jpg"
 hero_image_credit_name: "Steve Burcham"
 hero_image_credit_url: "https://www.pexels.com/@steve-burcham-626383500"
 visual_keyword: "Bumble"
 description: "Bumble's paying users decline as the company focuses on getting users to meet in real life. The dating app is redesigning profiles and interactions."
-sources_count: 19
+sources_count: 20
 audio_path: "/audio/2026-05-06-bumble-bets-on-overhaul-as-paying-users-slip-d18625.mp3"
 audio_bytes: 578082
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -90,6 +91,7 @@ The success of Bumble's overhaul will depend on its ability to attract and retai
 
 ## Updates
 
+- **2026-12-17** — iOS 27.4: New features, release date, more ([source](https://9to5mac.com/2026/12/17/ios-27-4-features-iphone-release-date/))
 - **2026-12-15** — Apple launches new ‘Creators Call’ video series to showcase its creative apps ([source](https://9to5mac.com/2026/12/15/apple-launches-new-creators-call-video-series-to-showcase-its-creative-apps/))
 - **2026-12-13** — Apple Watch keeps getting smarter with three December app launches ([source](https://9to5mac.com/2026/12/12/new-apple-watch-apps-december-2026/))
 - **2026-12-08** — Pixel Tag review: Better than you thought, quite good in fact [Video] ([source](https://9to5google.com/2026/12/07/pixel-tag-review/))

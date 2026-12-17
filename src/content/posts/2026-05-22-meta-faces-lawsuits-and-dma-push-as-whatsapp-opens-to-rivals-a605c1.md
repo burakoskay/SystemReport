@@ -1,19 +1,20 @@
 ---
 title: "Meta faces lawsuits and DMA push as WhatsApp opens to rivals"
 date: 2026-05-22T20:00:06.108Z
-modified_date: 2026-08-12T20:38:23.316Z
+modified_date: 2026-12-17T20:14:53.311Z
 tags: ["meta","whatsapp","digital markets act","privacy lawsuits"]
 hero_image: "/hero/2026-05-22-meta-faces-lawsuits-and-dma-push-as-whatsapp-opens-to-rivals-a605c1.jpg"
 hero_image_credit_name: "Anton"
 hero_image_credit_url: "https://www.pexels.com/@anton-8100"
 visual_keyword: "WhatsApp and Messenger chat bubbles merging with third-party app icons"
 description: "Meta battles Texas and Indian courts while gearing up for EU interoperability, reshaping WhatsApp and Messenger for third‑party chats."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-05-22-meta-faces-lawsuits-and-dma-push-as-whatsapp-opens-to-rivals-a605c1.mp3"
 audio_bytes: 602115
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -59,5 +60,6 @@ The next few months will reveal whether Meta can turn its interoperability roadm
 
 ## Updates
 
+- **2026-12-17** — A Zero-Click Spyware Attack Could Use Friend Requests to Hack Your WeChat ([source](https://www.wired.com/story/a-malicious-friend-request-could-hack-wechat-accounts-with-zero-clicks/))
 - **2026-08-12** — The next big indie game publisher is taking some exciting swings ([source](https://www.theverge.com/games/977985/kinetic-publishing-showcase-sam-barlow-precognition))
 - **2026-06-03** — Greg Bovino Was the Star at a European Remigration Conference ([source](https://www.wired.com/story/greg-bovino-was-the-star-at-a-european-remigration-conference/))

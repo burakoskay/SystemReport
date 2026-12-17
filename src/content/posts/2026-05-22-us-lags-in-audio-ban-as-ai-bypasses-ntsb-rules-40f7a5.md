@@ -1,19 +1,20 @@
 ---
 title: "US Lags in Audio Ban as AI Bypasses NTSB Rules"
 date: 2026-05-22T21:21:27.986Z
-modified_date: 2026-12-09T14:07:46.732Z
+modified_date: 2026-12-17T20:16:14.528Z
 tags: ["NTSB","AI","VPN","Ad-Tech","Digital Privacy"]
 hero_image: "/hero/2026-05-22-us-lags-in-audio-ban-as-ai-bypasses-ntsb-rules-40f7a5.jpg"
 hero_image_credit_name: "Kindel Media"
 hero_image_credit_url: "https://www.pexels.com/@kindelmedia"
 visual_keyword: "law-enforcement"
 description: "A look at the NTSB's cockpit-audio crackdown, a police VPN bust, and a massive ad-tech settlement, and what they mean for digital privacy."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-05-22-us-lags-in-audio-ban-as-ai-bypasses-ntsb-rules-40f7a5.mp3"
 audio_bytes: 577037
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -49,6 +50,7 @@ Watch for legislative proposals that address AI-generated media, especially any 
 
 ## Updates
 
+- **2026-12-17** — GTA VI had the biggest game launch in US history ([source](https://www.theverge.com/entertainment/1058062/gta-6-launch-sales-numbers-us))
 - **2026-12-09** — New York governor says she made ‘over 500’ reforms with the help of AI ([source](https://www.theverge.com/ai-artificial-intelligence/1052708/new-york-governor-kathy-hochul-ai-reforms))
 - **2026-11-06** — The Enough Phone is made by and for people fed up with big screens ([source](https://www.theverge.com/tech/1028160/enough-small-phone-kickstarter-sleke))
 - **2026-08-26** — Apple’s ‘Surprise and shine’ hashmoji is already live on X ([source](https://9to5mac.com/2026/08/26/apples-surprise-and-shine-hashmoji-is-already-live-on-x/))

@@ -1,16 +1,17 @@
 ---
 title: "Ghostty Exits GitHub, Developers Seek Alternatives"
 date: 2026-04-29T14:32:04.847Z
-modified_date: 2026-09-18T14:02:44.474Z
+modified_date: 2026-12-17T20:14:45.298Z
 tags: ["github","alternatives","tooling","open-source","dev-ops"]
 hero_image: "/hero/2026-04-29-ghostty-exits-github-developers-seek-alternatives-93bf5f.jpg"
 hero_image_credit_name: "Markus Spiske"
 hero_image_credit_url: "https://www.pexels.com/@markusspiske"
 visual_keyword: "developers using terminal-based tools with minimal interface elements"
 description: "Ghostty's departure from GitHub sparks interest in alternatives like AgentKit and Gottp as developers seek new tools for collaboration and API management."
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -50,6 +51,7 @@ Key observables include: Ghostty's migration timeline (current estimates: 4-6 we
 
 ## Updates
 
+- **2026-12-17** — TikTok Hit With Record $2 Billion Fine for Addictive Design ([source](https://www.wired.com/story/tiktok-hit-with-record-eu-fine-for-addictive-design/))
 - **2026-09-18** — He Won the Nobel Prize for Protein Design. Now He Uses AI to Create Molecules Not Found in Nature ([source](https://www.wired.com/story/nobel-prize-protein-design-now-using-ai-to-create-molecules-beyond-nature/))
 - **2026-09-02** — The Range Rover Electric: Specs, Price, Availability ([source](https://www.wired.com/story/the-range-rover-electric-has-finally-arrived/))
 - **2026-08-10** — The AI Slop Backlash Is Actually Having an Impact ([source](https://www.wired.com/story/the-ai-slop-backlash-is-actually-having-an-impact/))

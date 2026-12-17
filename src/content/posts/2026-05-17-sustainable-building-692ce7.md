@@ -1,16 +1,17 @@
 ---
 title: "Sustainable Building"
 date: 2026-05-17T09:51:37.828Z
-modified_date: 2026-09-15T13:06:04.860Z
+modified_date: 2026-12-17T20:16:46.860Z
 tags: ["sustainable building","eco-friendly materials","construction industry"]
 hero_image: "/hero/2026-05-17-sustainable-building-692ce7.jpg"
 hero_image_credit_name: "Calvin Seng"
 hero_image_credit_url: "https://www.pexels.com/@calvinseng"
 visual_keyword: "sustainable building"
 description: "New materials and technologies are changing the construction sector"
-sources_count: 6
+sources_count: 7
 author: "elena-marchetti"
 ---
+
 
 
 ## Introduction to Sustainable Building
@@ -53,4 +54,5 @@ The future of sustainable building is likely to be shaped by a combination of te
 
 ## Updates
 
+- **2026-12-17** — Meta Quest headsets are getting more 3D movies from Peacock ([source](https://www.engadget.com/2348801/meta-quest-headsets-3d-movies-peacock/))
 - **2026-09-15** — Samsung’s taking a “More is More” approach to foldable competition ([source](https://9to5google.com/2026/09/15/samsungs-taking-a-more-is-more-approach-to-foldable-competition/))

@@ -1,16 +1,17 @@
 ---
 title: "Nvidia pulls back as OpenAI builds its own silicon"
 date: 2026-09-23T00:18:06.889Z
-modified_date: 2026-12-09T14:07:56.396Z
+modified_date: 2026-12-17T20:14:28.880Z
 tags: ["nvidia","openai","ai-hardware","open-models","tech-industry"]
 hero_image: "/hero/2026-09-23-nvidia-pulls-back-as-openai-builds-its-own-silicon-938e5a.jpg"
 hero_image_credit_name: "UMA media"
 hero_image_credit_url: "https://www.pexels.com/@uma-media-2149408028"
 visual_keyword: "conference hall with NVIDIA and OpenAI logos, hardware schematics in background"
 description: "Nvidia trims its stakes in OpenAI and Anthropic while OpenAI sources its own DRAM and hires silicon talent, signaling a shift in the AI hardware race."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 
 
@@ -48,5 +49,6 @@ Watch Nvidia’s next earnings call for clues on inventory levels and any furthe
 
 ## Updates
 
+- **2026-12-17** — Mistral Thinks Its New Open-Weight AI Models Are Cheap Enough to Leapfrog China’s ([source](https://www.wired.com/story/mistral-nano-flash-5-ai-models-china/))
 - **2026-12-09** — Spotify is cutting 5 percent of its global workforce ([source](https://www.theverge.com/entertainment/1052696/spotify-layoffs-5-percent-global-workforce))
 - **2026-09-28** — OpenAI keeps bulldozing mathematicians ([source](https://www.theverge.com/ai-artificial-intelligence/1001477/openai-math-advisory-group))
