@@ -1,18 +1,20 @@
 ---
 title: "AI Sector Sees Major Investments and Product Updates"
 date: 2026-05-05T23:01:01.973Z
+modified_date: 2026-12-18T01:10:24.799Z
 tags: ["AI","investments","product updates"]
 hero_image: "/hero/2026-05-05-ai-sector-sees-major-investments-and-product-updates-f39935.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI"
 description: "Altara secures $7M for AI-powered R&D, Anthropic agrees to pay Google $200 billion for chips and cloud access, and ChatGPT updates its default model."
-sources_count: 6
-author: "maya-chen"
+sources_count: 7
 audio_path: "/audio/2026-05-05-ai-sector-sees-major-investments-and-product-updates-f39935.mp3"
 audio_bytes: 604413
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Altara Secures $7M to Bridge Data Gap in Physical Sciences
@@ -63,3 +65,6 @@ The AI sector is rapidly evolving, with major investments and product updates. A
 
 The AI sector is rapidly evolving, with major investments and product updates. The developments in the AI sector have significant downstream implications, and it will be interesting to see how these developments will impact various industries and society as a whole.
 
+## Updates
+
+- **2026-12-18** — Celebrate the holidays with this nanoscale Christmas tree ([source](https://arstechnica.com/science/2026/12/celebrate-the-holidays-with-this-nanoscale-christmas-tree/))

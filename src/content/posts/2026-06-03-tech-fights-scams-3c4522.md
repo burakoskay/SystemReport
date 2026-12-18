@@ -1,19 +1,20 @@
 ---
 title: "Tech Fights Scams"
 date: 2026-06-03T04:43:16.834Z
-modified_date: 2026-08-23T12:26:27.463Z
+modified_date: 2026-12-18T01:11:47.571Z
 tags: ["Google","Meta","Samsung"]
 hero_image: "/hero/2026-06-03-tech-fights-scams-3c4522.jpg"
 hero_image_credit_name: "Sarah Blocksidge"
 hero_image_credit_url: "https://www.pexels.com/@sarah-blocksidge-69426152"
 visual_keyword: "Google"
 description: "Google detects fake calls, Meta tracks employees, and Samsung fixes foldable issues"
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-06-03-tech-fights-scams-3c4522.mp3"
 audio_bytes: 619042
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -60,4 +61,5 @@ The intersection of technology and society is complex and multifaceted. As we mo
 
 ## Updates
 
+- **2026-12-18** — iPhone Duo takes home MKBHD’s ‘Phone of the Year’ award ([source](https://9to5mac.com/2026/12/17/iphone-duo-takes-home-mkbhds-phone-of-the-year-award/))
 - **2026-08-23** — What’s the Best Kindle of 2026? (So Far) ([source](https://www.wired.com/gallery/best-kindle/))

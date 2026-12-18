@@ -1,0 +1,40 @@
+{
+  "generated_at": "2026-12-18T01:16:18.754Z",
+  "window_days": 7,
+  "total_records": 249,
+  "variants": {
+    "draft:v4-1100w": {
+      "calls": 198,
+      "success": 66,
+      "success_rate": 0.3333333333333333,
+      "latency_p50": 7513,
+      "latency_p95": 12501,
+      "response_chars_mean": 1235,
+      "error_classes": {
+        "unknown": 132
+      }
+    },
+    "revise:v2-800w": {
+      "calls": 3,
+      "success": 1,
+      "success_rate": 0.3333333333333333,
+      "latency_p50": 6833,
+      "latency_p95": 6833,
+      "response_chars_mean": 1356,
+      "error_classes": {
+        "unknown": 2
+      }
+    },
+    "lengthen:v1": {
+      "calls": 3,
+      "success": 1,
+      "success_rate": 0.3333333333333333,
+      "latency_p50": 16109,
+      "latency_p95": 16109,
+      "response_chars_mean": 1348,
+      "error_classes": {
+        "unknown": 2
+      }
+    }
+  }
+}

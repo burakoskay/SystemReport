@@ -1,19 +1,20 @@
 ---
 title: "Meta's Paid Tiers Diversify Revenue Amid Ad Stagnation"
 date: 2026-05-27T18:36:14.439Z
-modified_date: 2026-09-22T13:01:14.695Z
+modified_date: 2026-12-18T01:09:46.707Z
 tags: ["meta","subscriptions","datacenters","private-equity","techpolicy"]
 hero_image: "/hero/2026-05-27-meta-s-paid-tiers-diversify-revenue-amid-ad-stagnation-63d6ca.jpg"
 hero_image_credit_name: "Der_ Hördt"
 hero_image_credit_url: "https://www.pexels.com/@der_-hordt-765451816"
 visual_keyword: "social media icons with price tags beside a data center surrounded by green fields"
 description: "Meta rolls out paid plans for its apps as Last.fm goes independent, Italy taxes green data centers, and private equity tightens its grip on U.S. services."
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-05-27-meta-s-paid-tiers-diversify-revenue-amid-ad-stagnation-63d6ca.mp3"
 audio_bytes: 581844
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -57,6 +58,7 @@ Track Meta’s subscription pricing as the company publishes tier details and mo
 
 ## Updates
 
+- **2026-12-18** — NYC passes Delivery Protection Act that would limit Amazon’s third-party deliveries ([source](https://www.theverge.com/policy/1058863/new-york-city-delivery-protection-act-passed-amazon))
 - **2026-09-22** — The UK Government Faces a Reckoning Over Palantir ([source](https://www.wired.com/story/the-uk-government-faces-a-reckoning-over-palantir/))
 - **2026-08-27** — Fashion startup Atorie raises $9.5M to bring consumers luxury goods without the markup ([source](https://techcrunch.com/2026/08/27/fashion-startup-atorie-raises-9-5m-to-bring-consumers-luxury-goods-without-the-markup/))
 - **2026-08-26** — The Hugging Face incident and the road ahead ([source](https://openai.com/index/hugging-face-incident-and-the-road-ahead/))

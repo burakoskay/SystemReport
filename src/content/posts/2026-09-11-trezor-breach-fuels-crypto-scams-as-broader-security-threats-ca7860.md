@@ -1,18 +1,20 @@
 ---
 title: "Trezor breach fuels crypto scams as broader security threats"
 date: 2026-09-11T20:23:37.502Z
+modified_date: 2026-12-18T01:10:17.184Z
 tags: ["trezor","crypto","security","data-breach","phishing"]
 hero_image: "/hero/2026-09-11-trezor-breach-fuels-crypto-scams-as-broader-security-threats-ca7860.jpg"
 hero_image_credit_name: "Ann H"
 hero_image_credit_url: "https://www.pexels.com/@ann-h-45017"
 visual_keyword: "cybersecurity breach illustration with email icons and crypto wallet symbols"
 description: "A second breach of Trezor’s email provider exposed hundreds of thousands of users, prompting phishing attacks while other tech firms grapple with malware, privacy lawsuits, and data‑sale concerns."
-sources_count: 5
-author: "lena-volkov"
+sources_count: 6
 audio_path: "/audio/2026-09-11-trezor-breach-fuels-crypto-scams-as-broader-security-threats-ca7860.mp3"
 audio_bytes: 582053
+author: "lena-volkov"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Trezor breach triggers a wave of phishing attacks
 
@@ -47,3 +49,7 @@ If the transaction proceeds, it would transfer large volumes of user data to a t
 ## What to watch
 
 Watch for Trezor’s next security bulletin and any forensic reports that detail the email provider’s breach vectors. Monitor the spread of ClickFix variants in threat‑intel feeds, as they often piggyback on high‑profile phishing campaigns. Track further litigation involving LinkedIn’s handling of extension data, especially any appeals that could reshape privacy standards. Finally, follow the regulatory response to Spirit’s proposed data sale, which may prompt new guidance on bankruptcy‑related data transfers.
+
+## Updates
+
+- **2026-12-18** — Congress found a guy they’re madder at than Jensen Huang ([source](https://www.theverge.com/policy/1058656/commerce-secretary-howard-lutnick-senate-hearing))

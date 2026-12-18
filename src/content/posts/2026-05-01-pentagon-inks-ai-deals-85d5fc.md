@@ -1,19 +1,20 @@
 ---
 title: "Pentagon Inks AI Deals"
 date: 2026-05-01T17:02:53.498Z
-modified_date: 2026-09-27T22:45:35.721Z
+modified_date: 2026-12-18T01:11:32.816Z
 tags: ["AI","Pentagon","Google","Microsoft","AWS"]
 hero_image: "/hero/2026-05-01-pentagon-inks-ai-deals-85d5fc.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI"
 description: "Google, Microsoft, and AWS partner with the Pentagon to deploy AI on classified networks, amid controversy and employee pushback"
-sources_count: 13
+sources_count: 14
 audio_path: "/audio/2026-05-01-pentagon-inks-ai-deals-85d5fc.mp3"
 audio_bytes: 623849
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -59,6 +60,7 @@ As the AI industry continues to evolve, it is likely that we will see significan
 
 ## Updates
 
+- **2026-12-18** — WhatsApp is bringing official Harry Potter chat themes to the iPhone app ([source](https://9to5mac.com/2026/12/17/whatsapp-is-bringing-official-harry-potter-chat-themes-to-the-iphone-app/))
 - **2026-09-27** — Anthropic’s CEO is about to have dinner with President Trump ([source](https://techcrunch.com/2026/09/27/anthropics-ceo-is-about-to-have-dinner-with-president-trump/))
 - **2026-07-29** — The 15 Best Pool Accessories to Upgrade Your Summer (2026) ([source](https://www.wired.com/story/the-best-pool-accessories/))
 - **2026-06-05** — This chunky little tablet got my kid to clean up his toys ([source](https://www.theverge.com/tech/943219/skylight-buddy-kids-calendar-chore-tracker-review))
