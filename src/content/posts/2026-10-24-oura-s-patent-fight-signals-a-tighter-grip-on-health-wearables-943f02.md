@@ -1,19 +1,20 @@
 ---
 title: "Oura’s Patent Fight Signals a Tighter Grip on Health Wearables"
 date: 2026-10-24T02:58:21.706Z
-modified_date: 2026-10-29T01:32:03.727Z
+modified_date: 2026-12-18T07:39:16.310Z
 tags: ["wearables","healthtech","regulation"]
 hero_image: "/hero/2026-10-24-oura-s-patent-fight-signals-a-tighter-grip-on-health-wearables-943f02.jpg"
 hero_image_credit_name: "KATRIN  BOLOVTSOVA"
 hero_image_credit_url: "https://www.pexels.com/@ekaterina-bolovtsova"
 visual_keyword: "two smart rings on a courtroom table, legal documents scattered, muted lighting"
 description: "Oura sues Ultrahuman over its Ring Pro, highlighting growing legal and regulatory pressure on health‑focused wearables."
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-10-24-oura-s-patent-fight-signals-a-tighter-grip-on-health-wearables-943f02.mp3"
 audio_bytes: 585186
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 Oura filed a fresh lawsuit accusing Ultrahuman’s Ring Pro of infringing two of its patents, a move that could reshape the competitive dynamics of the smart‑ring market.
@@ -56,6 +57,7 @@ The Oura‑Ultrahuman case will likely set a precedent for how courts view biome
 
 ## Updates
 
+- **2026-12-18** — Block is fined nearly $1 billion for allowing Cash App to become 'a fast lane for dirty money' ([source](https://www.engadget.com/2350156/block-fined-1-billion-cash-app-fast-lane-for-dirty-money/))
 - **2026-10-29** — Formlabs Studio 1 $699 Resin Printer ([source](https://formlabs.com/products/form-studio-1-basic-founders-edition/))
 
 [^1]: [androidcentral.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQElAXFGXxFMNZQ3dCXXwlfejesPmYEpZC53E7ej_n2gOoR1AqcnvHpFCpvO9AxiLkLKkQGaCiB7qvvxd8bsqieKPg8I3lZgjoFbg4Y0tNA173Bq4Nwn7PJv2I3L7UBr8IhIGUcHInfO2ZnYy8r3ipSKCmD0lh2hvgOKtALb_oWbxGaSVI0xnGlcv5siRvus99Yvu9ch-8AU2WFSlxugHMvronY3HeYr0mQ-gba7_lXEruInEedECA1ekWE1l6MKknNP)
