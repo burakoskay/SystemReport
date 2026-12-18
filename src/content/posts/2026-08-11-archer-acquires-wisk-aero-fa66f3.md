@@ -1,16 +1,17 @@
 ---
 title: "Archer Acquires Wisk Aero"
 date: 2026-08-11T10:46:59.371Z
-modified_date: 2026-10-03T17:44:23.639Z
+modified_date: 2026-12-18T14:37:07.654Z
 tags: ["eVTOL","Archer","Wisk Aero"]
 hero_image: "/hero/2026-08-11-archer-acquires-wisk-aero-fa66f3.jpg"
 hero_image_credit_name: "Joerg Mangelsen"
 hero_image_credit_url: "https://www.pexels.com/@joerg-mangelsen-337913024"
 visual_keyword: "eVTOL aircraft"
 description: "Archer buys former rival Wisk Aero"
-sources_count: 3
+sources_count: 4
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -31,5 +32,6 @@ Archer and Wisk have a complex history, with the two companies once embroiled in
 
 ## Updates
 
+- **2026-12-18** — What to Watch: The 20 Best Movies About Technology, AI, and Surveillance ([source](https://www.wired.com/story/the-20-most-wired-movies-of-all-time/))
 - **2026-10-03** — California will fine robotaxi companies if their vehicles block first responders ([source](https://www.engadget.com/2276543/california-fine-robotaxi-companies-vehicles-block-first-responders/))
 - **2026-08-17** — WordPress.com targets the next generation of web creators with a free student plan ([source](https://techcrunch.com/2026/08/17/wordpress-com-targets-the-next-generation-of-web-creators-with-a-free-student-plan/))

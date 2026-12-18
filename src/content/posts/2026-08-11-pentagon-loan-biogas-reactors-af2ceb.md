@@ -1,15 +1,17 @@
 ---
 title: "Pentagon loan, biogas reactors"
 date: 2026-08-11T08:49:30.621Z
+modified_date: 2026-12-18T14:37:31.797Z
 tags: ["batteries","energy storage","clean tech","funding"]
 hero_image: "/hero/2026-08-11-pentagon-loan-biogas-reactors-af2ceb.jpg"
 hero_image_credit_name: "Heru Dharma"
 hero_image_credit_url: "https://www.pexels.com/@heru-dharma-2148751843"
 visual_keyword: "industrial battery factory floor with engineers examining a self-charging coin cell prototype"
 description: "A $1.4 B DoD loan, container‑scale biogas chemistry, and a piezo‑battery hybrid signal a shift in how energy is stored and generated."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 ## Pentagon cash fuels Sila's scaling push
 
@@ -44,3 +46,7 @@ The industry also suffers from “trigger value” limits. Some units cannot mod
 ## What to watch
 
 Track the DoD’s next procurement milestone for Sila; a contract award will reveal whether the silicon anodes meet the durability specs the military requires. Follow Rise Reforming’s commercial rollout schedule, especially the first off‑take shipment of DME, to gauge whether container reactors can compete with traditional gas‑to‑liquid plants. Finally, monitor regulatory guidance on home‑energy measurement accuracy, as tighter standards could push manufacturers toward faster control loops like Powerflow’s F‑POINT. The convergence of funding, modular chemistry, and smarter control will dictate which battery‑related startups survive the next wave of clean‑energy investment.
+
+## Updates
+
+- **2026-12-18** — The first live-action Zelda movie footage is coming next week ([source](https://www.theverge.com/games/1059045/legend-of-zelda-movie-trailer-date))

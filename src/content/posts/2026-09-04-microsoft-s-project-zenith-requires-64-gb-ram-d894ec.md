@@ -1,16 +1,17 @@
 ---
 title: "Microsoft's Project Zenith Requires 64 GB RAM"
 date: 2026-09-04T20:17:56.347Z
-modified_date: 2026-09-21T21:35:56.394Z
+modified_date: 2026-12-18T14:38:12.135Z
 tags: ["microsoft","windows","developers","operating-systems"]
 hero_image: "/hero/2026-09-04-microsoft-s-project-zenith-requires-64-gb-ram-d894ec.jpg"
 hero_image_credit_name: "Startup Stock Photos"
 hero_image_credit_url: "https://www.pexels.com/@startup-stock-photos"
 visual_keyword: "clean minimalist desktop on a high‑end workstation"
 description: "Microsoft unveiled Project Zenith, a stripped-down Windows build aimed at developers, but it only runs on PCs with 64 GB of RAM."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -54,6 +55,7 @@ The next data point to track is Microsoft’s rollout timeline. If the company r
 
 ## Updates
 
+- **2026-12-18** — Apple Vision Pro takes you to the Arctic in new immersive film ([source](https://9to5mac.com/2026/12/18/cnn-the-vanishing-edge-apple-vision-pro/))
 - **2026-09-21** — MediaTek’s flagship laptop chip is the Dimensity CX C10 Max, debuts in a Lenovo Googlebook ([source](https://9to5google.com/2026/09/21/mediatek-googlebook-dimensity-cx-c10-max/))
 - **2026-09-08** — Tesla Cybercab doesn’t have any manual controls — but it does have a virtual joystick ([source](https://www.theverge.com/transportation/991400/tesla-cybercab-virtual-joystick-manual-control))
 

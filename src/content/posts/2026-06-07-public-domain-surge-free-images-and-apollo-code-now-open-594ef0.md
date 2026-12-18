@@ -1,19 +1,20 @@
 ---
 title: "Public Domain Surge: Free Images and Apollo Code Now Open"
 date: 2026-06-07T19:43:44.958Z
-modified_date: 2026-09-20T02:52:07.354Z
+modified_date: 2026-12-18T14:38:36.240Z
 tags: ["public domain","open source","software heritage","image resources"]
 hero_image: "/hero/2026-06-07-public-domain-surge-free-images-and-apollo-code-now-open-594ef0.jpg"
 hero_image_credit_name: "Pixabay"
 hero_image_credit_url: "https://www.pexels.com/@pixabay"
 visual_keyword: "collage of vintage computer assembly code sheets beside public domain photographs"
 description: "A new image archive and NASA's Apollo 11 code release illustrate how public domain resources are reshaping developer workflows and creative projects."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-06-07-public-domain-surge-free-images-and-apollo-code-now-open-594ef0.mp3"
 audio_bytes: 612355
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 The tech community just got two big freebies: a searchable archive of public‑domain photos and the original Apollo 11 guidance code, both dropped into the public domain.  Those drops lower the barrier for engineers, designers, and hobbyists who need raw assets without licensing headaches.
@@ -50,4 +51,5 @@ Keep an eye on the PDIA’s growth metrics—new submissions, API usage, and int
 
 ## Updates
 
+- **2026-12-18** — These amazing MacBook deals still arrive in time for Christmas ([source](https://9to5mac.com/2026/12/18/best-last-minute-mac-christmas-deals/))
 - **2026-09-20** — The Slate Truck is cheap, but its battery range can't compete ([source](https://www.engadget.com/2258757/slate-truck-lower-battery-range-than-average/))

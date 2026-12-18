@@ -1,16 +1,17 @@
 ---
 title: "Schematik"
 date: 2026-04-18T11:07:18.841Z
-modified_date: 2026-12-13T01:46:10.845Z
+modified_date: 2026-12-18T14:38:28.198Z
 tags: ["hardware","coding","Anthropic"]
 hero_image: "/hero/2026-04-18-schematik-da3d27.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "hardware"
 description: "Schematik helps code physical devices with 'vibe code'"
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 
 
@@ -28,6 +29,7 @@ The company's vision contrasts with concerns about its development.
 
 ## Updates
 
+- **2026-12-18** — Apple Watch keeps getting better with these four new AI apps ([source](https://9to5mac.com/2026/12/18/apple-watch-ai-apps-chatgpt-claude-grok-bot-muse-siri/))
 - **2026-12-13** — Critical security update in Home Assistant 2026.12.2 ([source](https://www.home-assistant.io/blog/2026/12/11/critical-security-update-in-home-assistant-2026-12-2/))
 - **2026-11-25** — This Hollywood Star Took on Crypto. Now He’s Got a New Target ([source](https://www.wired.com/story/this-hollywood-star-took-on-crypto-now-hes-got-a-new-target/))
 - **2026-10-28** — Amazon's new Echo Dot now works as an eero Wi-Fi extender and smart home hub ([source](https://www.engadget.com/2299279/amazon-new-echo-dot-now-works-as-eero-wi-fi-extender-and-smart-home-hub/))

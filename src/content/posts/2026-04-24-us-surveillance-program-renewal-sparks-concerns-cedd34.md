@@ -1,18 +1,20 @@
 ---
 title: "US Surveillance Program Renewal Sparks Concerns"
 date: 2026-04-24T17:24:55.456Z
+modified_date: 2026-12-18T14:38:44.280Z
 tags: ["surveillance","FISA","civil liberties"]
 hero_image: "/hero/2026-04-24-us-surveillance-program-renewal-sparks-concerns-cedd34.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "surveillance"
 description: "A US surveillance program that lets the FBI view Americans' communications without a warrant is up for renewal, sparking concerns among lawmakers."
-sources_count: 14
-author: "maya-chen"
+sources_count: 15
 audio_path: "/audio/2026-04-24-us-surveillance-program-renewal-sparks-concerns-cedd34.mp3"
 audio_bytes: 587277
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Surveillance Program Renewal Sparks Concerns
 
@@ -61,3 +63,7 @@ The US surveillance program is not an isolated issue, as many countries have sim
 ## Conclusion
 
 The renewal of the surveillance program is a complex issue that requires careful consideration of the trade-offs between national security and civil liberties. As lawmakers debate the bill, they must weigh the need for effective surveillance against the need to protect Americans' rights and freedoms. The program has significant implications for Americans' privacy and civil liberties, and lawmakers must ensure that adequate safeguards are in place to prevent abuse.
+
+## Updates
+
+- **2026-12-18** — How to adjust the onscreen keyboard on your iPad ([source](https://www.engadget.com/2344628/how-to-adjust-onscreen-keyboard-ipad/))
