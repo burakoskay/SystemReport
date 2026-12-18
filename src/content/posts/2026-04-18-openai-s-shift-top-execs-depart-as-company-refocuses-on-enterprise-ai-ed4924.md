@@ -1,16 +1,17 @@
 ---
 title: "OpenAI's Shift: Top Execs Depart as Company Refocuses on Enterprise AI"
 date: 2026-04-18T01:04:41.771Z
-modified_date: 2026-12-18T14:37:15.692Z
+modified_date: 2026-12-18T20:19:14.231Z
 tags: ["ai","openai","enterprise"]
 hero_image: "/hero/2026-04-18-openai-s-shift-top-execs-depart-as-company-refocuses-on-enterprise-ai-ed4924.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI brain network"
 description: "OpenAI's pivot towards enterprise AI leads to key departures"
-sources_count: 15
+sources_count: 16
 author: "maya-chen"
 ---
+
 
 
 
@@ -29,6 +30,7 @@ OpenAI, the company behind the revolutionary ChatGPT, is undergoing a significan
 
 ## Updates
 
+- **2026-12-18** — ChatGPT Voice gets two iPhone features that were missing from GPT-Live at launch ([source](https://9to5mac.com/2026/12/18/chatgpt-voice-iphone-gpt-live-video-screen-sharing/))
 - **2026-12-18** — You Can Be a Polyamorous AI Researcher With a Top-Secret Clearance, Experts Say ([source](https://www.wired.com/story/you-can-be-a-polyamorous-ai-researcher-with-a-top-secret-clearance-experts-say/))
 - **2026-11-19** — UK court rules Apple can share the top secret order everyone already knew ([source](https://9to5mac.com/2026/11/19/uk-court-rules-apple-can-share-the-top-secret-order-everyone-already-knew/))
 - **2026-11-13** — OpenAI launches ChatGPT Wallet, enabling ‘dot’ agents to make purchases ([source](https://9to5mac.com/2026/11/13/openai-launches-chatgpt-wallet-enabling-dot-agents-to-make-purchases/))

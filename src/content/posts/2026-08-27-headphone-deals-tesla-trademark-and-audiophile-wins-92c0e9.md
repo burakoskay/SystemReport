@@ -1,16 +1,17 @@
 ---
 title: "Headphone Deals, Tesla Trademark, and Audiophile Wins"
 date: 2026-08-27T06:44:20.804Z
-modified_date: 2026-10-19T21:57:13.363Z
+modified_date: 2026-12-18T20:17:09.157Z
 tags: ["headphones","audio","tesla","audiophile","pricing"]
 hero_image: "/hero/2026-08-27-headphone-deals-tesla-trademark-and-audiophile-wins-92c0e9.jpg"
 hero_image_credit_name: "Andrey Matveev"
 hero_image_credit_url: "https://www.pexels.com/@zeleboba"
 visual_keyword: "over-ear headphones on a discount tag beside a Tesla logo"
 description: "Nothing headphones drop to $100, Tesla files a trademark for audio gear, and community‑driven Fostex and Grado models prove value still matters."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 ## Nothing’s Deep Discount Stuns Budget Buyers
@@ -51,4 +52,5 @@ The next week will reveal whether the Nothing discount triggers a broader price 
 
 ## Updates
 
+- **2026-12-18** — 007 First Light is getting a sequel ([source](https://www.theverge.com/entertainment/1059072/007-first-light-sequel))
 - **2026-10-19** — The fossil fuel comeback is here ([source](https://www.theverge.com/science/1013954/fossil-fuel-power-infrastructure-data-centers-report))

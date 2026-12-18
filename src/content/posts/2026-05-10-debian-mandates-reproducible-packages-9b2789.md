@@ -1,15 +1,17 @@
 ---
 title: "Debian Mandates Reproducible Packages"
 date: 2026-05-10T09:45:09.210Z
+modified_date: 2026-12-18T20:18:54.936Z
 tags: ["Debian","Reproducible Packages","Software Supply Chain Security"]
 hero_image: "/hero/2026-05-10-debian-mandates-reproducible-packages-9b2789.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "reproducible packages"
 description: "Debian requires packages to be reproducible, ensuring binary code matches source code for security and trust."
-sources_count: 1
+sources_count: 2
 author: "priya-raman"
 ---
+
 
 
 ## Mandatory Reproducibility
@@ -59,3 +61,7 @@ The impact of this move will be significant. By mandating reproducibility, Debia
 ## Long-term Effects
 
 In the long term, Debian's reproducibility requirement could have far-reaching effects on the software ecosystem. It could lead to a shift towards more transparent and accountable software development practices, which could have significant benefits for security and trust. Additionally, it could lead to the development of new tools and processes for ensuring software supply chain security, which could have a positive impact on the broader software ecosystem.
+
+## Updates
+
+- **2026-12-18** — iPhone screen protectors work perfectly on the Honor Magic 9 Pro Max, and that’s hilariously amazing ([source](https://9to5google.com/2026/12/18/iphone-screen-protectors-work-perfectly-on-the-honor-magic-9-pro-max-and-thats-hilariously-amazing/))

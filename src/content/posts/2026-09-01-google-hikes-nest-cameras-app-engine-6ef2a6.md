@@ -1,16 +1,17 @@
 ---
 title: "Google hikes Nest cameras, App Engine"
 date: 2026-09-01T09:06:18.575Z
-modified_date: 2026-12-18T14:37:47.942Z
+modified_date: 2026-12-18T20:16:49.961Z
 tags: ["google","pricing","cloud"]
 hero_image: "/hero/2026-09-01-google-hikes-nest-cameras-app-engine-6ef2a6.jpg"
 hero_image_credit_name: "Digital Buggu"
 hero_image_credit_url: "https://www.pexels.com/@digitalbuggu"
 visual_keyword: "Google Nest cameras on a price tag, App Engine code on a server, .dev domain text on a computer screen"
 description: "Google raises prices on Nest hardware, revamps App Engine billing, and faces backlash over a misreported .dev domain surge."
-sources_count: 9
+sources_count: 10
 author: "david-okafor"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ Track the first quarterly earnings report after the Nest price change for any sh
 
 ## Updates
 
+- **2026-12-18** — My Favorite Stick Vac, the Levoit VortexIQ Pro, Is 50% Off ([source](https://www.wired.com/story/levoit-vortexiq-pro-cordless-vacuum-deal/))
 - **2026-12-18** — Anthropic wants scientists to test Claude’s thousands of biology ‘discoveries’ ([source](https://www.theverge.com/ai-artificial-intelligence/1059029/anthropic-claude-conjectures-biology-hypotheses))
 - **2026-11-20** — The week everything fell apart ([source](https://www.theverge.com/podcast/1038419/outage-outlook-ground-stop-tech-failure-vergecast))
 - **2026-11-11** — The unfolding Jensen Huang scandal: a timeline ([source](https://techcrunch.com/2026/11/11/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/))

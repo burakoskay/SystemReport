@@ -1,16 +1,17 @@
 ---
 title: "Lutris Unveils Gamepad UI for Linux"
 date: 2026-05-10T13:45:41.332Z
-modified_date: 2026-12-15T21:07:54.392Z
+modified_date: 2026-12-18T20:19:04.628Z
 tags: ["Linux gaming","Lutris","Gamepad UI"]
 hero_image: "/hero/2026-05-10-lutris-unveils-gamepad-ui-for-linux-270865.jpg"
 hero_image_credit_name: "Stas Knop"
 hero_image_credit_url: "https://www.pexels.com/@stasknop"
 visual_keyword: "gamepad"
 description: "Lutris debuts TV-friendly, gamepad-navigable frontend for Linux, allowing users to browse and launch games with a controller."
-sources_count: 14
+sources_count: 15
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -67,6 +68,7 @@ In conclusion, the introduction of the gamepad UI by Lutris marks a significant 
 
 ## Updates
 
+- **2026-12-18** — Apple TV changes release schedule next week for three big finales ([source](https://9to5mac.com/2026/12/18/apple-tv-changes-release-schedule-next-week-for-three-big-finales/))
 - **2026-12-15** — This Android 17 privacy feature protects your AI activity, but only for some users ([source](https://www.engadget.com/2340242/android-17-privacy-feature-only-for-some-users-ai-seal/))
 - **2026-11-03** — iPhone 18 rumors suggest a bigger battery, higher price next year ([source](https://www.theverge.com/tech/1025748/apple-iphone-18-rumors-price-hike-battery))
 - **2026-10-13** — The Nothing Headphone A are half off for the first time ([source](https://www.theverge.com/gadgets/1010384/nothing-headphone-a-charli-xcx-deal-sale))

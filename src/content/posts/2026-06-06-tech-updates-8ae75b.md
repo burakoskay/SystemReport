@@ -1,19 +1,20 @@
 ---
 title: "Tech Updates"
 date: 2026-06-06T03:55:51.390Z
-modified_date: 2026-12-10T06:05:50.217Z
+modified_date: 2026-12-18T20:18:26.114Z
 tags: ["Google Messages","Instagram","WhatsApp","Snapchat","Apple Watch"]
 hero_image: "/hero/2026-06-06-tech-updates-8ae75b.jpg"
 hero_image_credit_name: "MOHI SYED"
 hero_image_credit_url: "https://www.pexels.com/@luckysam"
 visual_keyword: "smartphone"
 description: "Google Messages introduces 'Tap to draft' for Smart Replies, Instagram's feed update sparks outrage"
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-06-06-tech-updates-8ae75b.mp3"
 audio_bytes: 625102
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ The recent updates in the tech industry will have significant downstream implica
 
 ## Updates
 
+- **2026-12-18** — Nomad is back on Android, and its Galaxy S26 Ultra leather cases were worth the wait ([source](https://9to5google.com/2026/12/18/nomad-is-back-on-android-and-its-galaxy-s26-ultra-leather-cases-were-worth-the-wait/))
 - **2026-12-10** — Samsung hits big undo button to bring back 128GB for Galaxy S27 series, leak says ([source](https://9to5google.com/2026/12/09/galaxy-s27-could-start-at-128gb/))
 - **2026-11-03** — BMW is taking on Tesla’s FSD with urban driver assist starting in 2027 ([source](https://www.theverge.com/transportation/1024616/bmw-level-2-city-driver-assist-2027))
 - **2026-08-12** — The Pixel Tag is Google’s answer to the AirTag ([source](https://www.theverge.com/tech/978713/google-pixel-tag-uwb-bluetooth-channel-finding-news))

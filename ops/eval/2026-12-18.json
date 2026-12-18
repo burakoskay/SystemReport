@@ -1,17 +1,17 @@
 {
-  "generated_at": "2026-12-18T14:43:28.922Z",
+  "generated_at": "2026-12-18T20:23:10.282Z",
   "window_days": 7,
-  "total_records": 293,
+  "total_records": 315,
   "variants": {
     "draft:v4-1100w": {
-      "calls": 234,
-      "success": 78,
+      "calls": 252,
+      "success": 84,
       "success_rate": 0.3333333333333333,
-      "latency_p50": 7531,
-      "latency_p95": 12501,
+      "latency_p50": 7549,
+      "latency_p95": 11911,
       "response_chars_mean": 1245,
       "error_classes": {
-        "unknown": 156
+        "unknown": 168
       }
     },
     "revise:v2-800w": {

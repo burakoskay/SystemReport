@@ -1,19 +1,20 @@
 ---
 title: "Google Weighs SpaceX Partnership for Orbital Data Centers"
 date: 2026-05-12T21:26:53.287Z
-modified_date: 2026-11-11T23:58:37.309Z
+modified_date: 2026-12-18T20:18:35.738Z
 tags: ["Google","SpaceX","Orbital Data Centers","Space Technology"]
 hero_image: "/hero/2026-05-12-google-weighs-spacex-partnership-for-orbital-data-centers-e2fb77.jpg"
 hero_image_credit_name: "SpaceX"
 hero_image_credit_url: "https://www.pexels.com/@spacex"
 visual_keyword: "SpaceX"
 description: "Google considers partnering with SpaceX for data centers in orbit, a plan explored since late 2025."
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-05-12-google-weighs-spacex-partnership-for-orbital-data-centers-e2fb77.mp3"
 audio_bytes: 637014
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -59,6 +60,7 @@ In conclusion, the proposed partnership between Google and SpaceX represents a s
 
 ## Updates
 
+- **2026-12-18** — Friday’s Android app deals and freebies:  Red Dead Redemption, Thronefall, Project Neon, more ([source](https://9to5toys.com/2026/12/18/todays-highlight-google-play-deals-63/))
 - **2026-11-11** — Mid-week Android app deals and freebies: Wind Peaks, Box Head, 9th Dawn, more ([source](https://9to5toys.com/2026/11/11/todays-highlight-google-play-deals-47/))
 - **2026-10-26** — Monday’s Android app deals and freebies: War of Mine, Siralim Ultimate, 20 Minutes Till Dawn, more ([source](https://9to5toys.com/2026/10/26/todays-highlight-google-play-deals-36/))
 - **2026-09-23** — Mid-week Android app deals and freebies: Dwarves, Hitman GO, Hitman Sniper, more ([source](https://9to5toys.com/2026/09/23/todays-highlight-google-play-deals-13/))

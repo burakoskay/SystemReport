@@ -1,16 +1,17 @@
 ---
 title: "Alibaba Splits, Google Bolsters Media Production Tech"
 date: 2026-11-01T17:46:59.081Z
-modified_date: 2026-11-11T08:45:20.634Z
+modified_date: 2026-12-18T20:18:45.357Z
 tags: ["media-tech","cloud-computing","artificial-intelligence","vfx","corporate-restructuring"]
 hero_image: "/hero/2026-11-01-alibaba-splits-google-bolsters-media-production-tech-b489a9.jpg"
 hero_image_credit_name: "Santhosh Kanthala"
 hero_image_credit_url: "https://www.pexels.com/@santhosh-kanthala-372615"
 visual_keyword: "cloud-rendering"
 description: "Alibaba Group divides into six entities, including a Digital Media and Entertainment Group. Google Cloud launches OpenCue and a limited AI celebrity recognition tool for M&E."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 
 
@@ -52,5 +53,6 @@ What to watch next includes the progress of Alibaba's various groups toward pote
 
 ## Updates
 
+- **2026-12-18** — Deals: Pixel Watch 5 up to $200 off, Android tabs from $130, Best Buy Last-Minute Doorbuster sale, more ([source](https://9to5google.com/2026/12/18/deals-pixel-watch-5-best-buy-last-minute-doorbuster-sale/))
 - **2026-11-11** — Nvidia’s crisis has corporate governance experts reaching for the popcorn ([source](https://techcrunch.com/2026/11/10/nvidias-crisis-has-corporate-governance-experts-reaching-for-the-popcorn/))
 - **2026-11-04** — Google’s latest smart home products make the perfect gifts, and they’re on sale at Best Buy ([source](https://9to5google.com/2026/11/04/google-smart-home-products-make-great-gifts/))
