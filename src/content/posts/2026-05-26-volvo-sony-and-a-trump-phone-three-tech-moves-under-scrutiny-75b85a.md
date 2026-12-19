@@ -1,16 +1,17 @@
 ---
 title: "Volvo, Sony, and a Trump Phone: Three Tech Moves Under Scrutiny"
 date: 2026-05-26T23:17:44.097Z
-modified_date: 2026-12-06T01:24:15.949Z
+modified_date: 2026-12-19T13:47:17.127Z
 tags: ["volvo","sony","trump-phone","tech-regulation","gaming"]
 hero_image: "/hero/2026-05-26-volvo-sony-and-a-trump-phone-three-tech-moves-under-scrutiny-75b85a.jpg"
 hero_image_credit_name: "Athena Sandrini"
 hero_image_credit_url: "https://www.pexels.com/@athena"
 visual_keyword: "connected car dashboard, gaming console controller, gold smartphone on desk"
 description: "Volvo clears US connected‑car hurdle, Sony pulls Destruction AllStars, and a gold Trump phone ships amid design controversy."
-sources_count: 9
+sources_count: 10
 author: "david-okafor"
 ---
+
 
 
 
@@ -50,6 +51,7 @@ What to watch next: The Federal Trade Commission is expected to release guidance
 
 ## Updates
 
+- **2026-12-19** — Christmas Apple deals: AirPods, MacBook Air, PROLED MacBook Pro, Apple Watch, more ([source](https://9to5mac.com/2026/12/19/christmas-apple-deals-airpods-macbook/))
 - **2026-12-06** — Yo, one of the most pointless apps ever, is back ([source](https://www.theverge.com/tech/1050940/yo-social-app-back))
 - **2026-11-19** — Siri Modular Apple Watch face gains two new styles with watchOS 27.3 ([source](https://9to5mac.com/2026/11/18/siri-modular-apple-watch-face-gains-two-new-styles-with-watchos-27-3/))
 - **2026-10-30** — Report: Apple expected to ship up to 1.5 million OLED touchscreen MacBook Pros in 2027 ([source](https://9to5mac.com/2026/10/29/report-apple-expected-to-ship-up-to-1-5-million-oled-touchscreen-macbook-pros-in-2027/))

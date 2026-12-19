@@ -1,16 +1,17 @@
 ---
 title: "People of Note Brings a Fresh Spin to the RPG Genre"
 date: 2026-04-18T12:46:19.998Z
-modified_date: 2026-12-15T21:06:13.189Z
+modified_date: 2026-12-19T13:46:34.430Z
 tags: ["RPG","Music","Vacation","Relaxing","Engaging"]
 hero_image: "/hero/2026-04-18-people-of-note-brings-a-fresh-spin-to-the-rpg-genre-3d63dc.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "gameplay"
 description: "Annapurna Interactive and Iridium Studios' RPG is a must-play for fans of the genre"
-sources_count: 18
+sources_count: 19
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -45,6 +46,7 @@ In conclusion, People of Note is a game that brings a fresh spin to the RPG genr
 
 ## Updates
 
+- **2026-12-19** — Best AT&T Plan (2026): From Value to Elite ([source](https://www.wired.com/story/best-atandt-plan/))
 - **2026-12-15** — Bluesky gets an edit button ([source](https://www.theverge.com/tech/1056900/bluesky-post-edit-button))
 - **2026-10-23** — OpenShell – A safe, private runtime for fleets of autonomous AI agents ([source](https://github.com/NVIDIA/OpenShell))
 - **2026-10-22** — Canva’s first AI image model plans designs before generating them ([source](https://www.theverge.com/ai-artificial-intelligence/1017151/canva-craft-in-house-ai-model))

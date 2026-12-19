@@ -1,16 +1,17 @@
 ---
 title: "EU Considers US Cloud Restrictions Over Security Concerns"
 date: 2026-05-17T22:57:29.179Z
-modified_date: 2026-11-27T22:31:30.930Z
+modified_date: 2026-12-19T13:47:08.512Z
 tags: ["cloud","EU","security"]
 hero_image: "/hero/2026-05-17-eu-considers-us-cloud-restrictions-over-security-concerns-c0a401.jpg"
 hero_image_credit_name: "Pixabay"
 hero_image_credit_url: "https://www.pexels.com/@pixabay"
 visual_keyword: "cloud"
 description: "EU weighs restricting US cloud platforms for government data"
-sources_count: 3
+sources_count: 4
 author: "priya-raman"
 ---
+
 
 
 ## Introduction to the Issue
@@ -61,4 +62,5 @@ In conclusion, the EU's consideration of restricting US cloud platforms is a com
 
 ## Updates
 
+- **2026-12-19** — 10 cloud security tips you'll want to follow to protect your data ([source](https://www.engadget.com/2337713/cloud-security-tips-to-protect-data/))
 - **2026-11-27** — Hackers reportedly infiltrated the Air Force's cloud systems ([source](https://www.engadget.com/2329586/hackers-reportedly-infiltrated-the-air-force-cloud-systems/))

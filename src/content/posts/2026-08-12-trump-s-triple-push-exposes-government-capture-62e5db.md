@@ -1,16 +1,17 @@
 ---
 title: "Trump’s Triple Push Exposes Government Capture"
 date: 2026-08-12T15:04:03.852Z
-modified_date: 2026-11-12T14:29:36.276Z
+modified_date: 2026-12-19T13:46:16.979Z
 tags: ["regulation","fema","fcc"]
 hero_image: "/hero/2026-08-12-trump-s-triple-push-exposes-government-capture-62e5db.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "trump in office with overlapping icons of FEMA, vaccine vial, and FCC gavel"
 description: "A week of moves on FEMA, vaccine policy, and the FCC reveals how political pressure reshapes regulation amid security threats."
-sources_count: 9
+sources_count: 10
 author: "elena-marchetti"
 ---
+
 
 
 Trump’s push to reshape three regulatory fronts this week exposed a pattern of political interference. The moves involve a FEMA contractor payment, a demand to split a childhood vaccine, and a reshaped FCC board.
@@ -57,4 +58,5 @@ Stakeholders should monitor the upcoming FEMA audit report, the FDA’s response
 
 ## Updates
 
+- **2026-12-19** — Celebrities Aren’t the Worst Part of the Border Control Data Exposures ([source](https://www.wired.com/story/kernel-panic-border-control-data-exposures-fallout/))
 - **2026-11-12** — The Polar Vortex Is About to Make Weather Weird From the UK to the US ([source](https://www.wired.com/story/the-polar-vortex-is-about-to-make-weather-weird-from-the-uk-to-the-us/))
