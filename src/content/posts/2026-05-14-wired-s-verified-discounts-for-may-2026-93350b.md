@@ -1,16 +1,17 @@
 ---
 title: "WIRED's Verified Discounts for May 2026"
 date: 2026-05-14T06:50:12.741Z
-modified_date: 2026-12-03T09:43:10.564Z
+modified_date: 2026-12-19T01:01:06.322Z
 tags: ["Retail","Discounts","Promotions","Sephora","Birdfy"]
 hero_image: "/hero/2026-05-14-wired-s-verified-discounts-for-may-2026-93350b.jpg"
 hero_image_credit_name: "David Kouakou"
 hero_image_credit_url: "https://www.pexels.com/@david-kouakou-536418893"
 visual_keyword: "Sephora"
 description: "Exclusive promo codes for Sephora, Birdfy, and more"
-sources_count: 21
+sources_count: 22
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -45,6 +46,7 @@ Consumer behavior and preferences are constantly evolving, and retailers must be
 
 ## Updates
 
+- **2026-12-19** — Anker Soundcore Liberty 5 Pro and Pro Max review: Clear calls and useful AI note taking ([source](https://www.engadget.com/2350944/anker-soundcore-liberty-5-pro-and-pro-max-review/))
 - **2026-12-03** — Vitamix Promo Codes and Deals: $25 Off + Free Shipping ([source](https://www.wired.com/story/vitamix-promo-code/))
 - **2026-11-26** — Samsung’s R95H TV shows what RGB LED is capable of ([source](https://www.theverge.com/tech/1042613/samsung-r95h-rgb-led-tv-review))
 - **2026-11-03** — Moft’s new origami case adds a kickstand and grip to the iPhone Duo ([source](https://www.theverge.com/tech/1025364/moft-dynamic-folio-case-stand-grip-apple-iphone-duo))

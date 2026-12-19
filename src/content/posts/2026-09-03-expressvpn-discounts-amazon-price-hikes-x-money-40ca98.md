@@ -1,15 +1,17 @@
 ---
 title: "ExpressVPN discounts, Amazon price hikes, X Money"
 date: 2026-09-03T08:44:27.171Z
+modified_date: 2026-12-19T01:00:50.397Z
 tags: ["vpn","pricing","payments","renewable","ai"]
 hero_image: "/hero/2026-09-03-expressvpn-discounts-amazon-price-hikes-x-money-40ca98.jpg"
 hero_image_credit_name: "Stefan Coders"
 hero_image_credit_url: "https://www.pexels.com/@stefan-coders-1019774"
 visual_keyword: "montage of a laptop with VPN coupon banner, Amazon Echo speaker, X Money logo, geothermal power plant, and refurbished computer"
 description: "A hard look at ExpressVPN’s deep coupons, Amazon’s holiday price spikes, X’s payout shift, Google’s geothermal power purchase, and Jio’s ultra‑cheap AI‑ready PCs."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 ## ExpressVPN's coupon blitz
 
@@ -45,6 +47,9 @@ The low price point is enticing, but the performance ceiling of refurbished hard
 
 Track how ExpressVPN’s deep‑discount model affects churn rates and whether competitors launch similar coupon campaigns. Monitor Amazon’s price adjustments through the holiday season to see if sales volume compensates for higher per‑unit revenue. Keep an eye on creator sentiment toward X Money as the first payout cycles roll out. Watch whether Google’s geothermal purchase expands to the projected gigawatt and how that influences its data‑center operating costs. Finally, follow Jio’s rollout metrics—subscription uptake, device reliability, and any partnership announcements that could scale the $11 AI‑ready PC model.
 
+## Updates
+
+- **2026-12-19** — Chemists turn carbon dioxide from the air into recyclable plastic ([source](https://arstechnica.com/science/2026/12/chemists-turn-carbon-dioxide-from-the-air-into-recyclable-plastic/))
 
 [^1]: [gizmodo.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQE0-cmDKp87BWPNoAMbZhLKFbsRNdhkPlfDb0hLbvIrYqiKkBbfQTq4C2DpQEK5zmmvn8KOuJRMmAFHSs9JMEbdJMkfA2QyxsF6d7tAr3Dw_bDvR9WoT2xlIguSgP6ozZgB28a7QWa_KHaUDpvot6ie5XZmaabBvUrrpM3FUQ17zMUs8DS8M1lAuv3hgg3O9cu6H5a1I9vOSjOx4MzfLe43SsoFlw==)
 [^2]: [techjury.net](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFYYd89HKuNgsgE2uZ8uQXrWsi1teQ5YxlU3kWhZQFKWQmZzeuJeGPKVCGgXljU1p15jCagz0pnCcUhCahXaLrvu1Q92VjMAyr_2LgFw5uUJvyz_KOwyE79rqwAVDu9xtr25E9A1gUO)

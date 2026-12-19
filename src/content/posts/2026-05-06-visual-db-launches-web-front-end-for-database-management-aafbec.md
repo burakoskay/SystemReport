@@ -1,19 +1,20 @@
 ---
 title: "Visual DB Launches Web Front End for Database Management"
 date: 2026-05-06T14:28:17.325Z
-modified_date: 2026-11-08T21:34:32.306Z
+modified_date: 2026-12-19T01:01:30.381Z
 tags: ["no-code development","database management","Visual DB"]
 hero_image: "/hero/2026-05-06-visual-db-launches-web-front-end-for-database-management-aafbec.jpg"
 hero_image_credit_name: "panumas nikhomkhai"
 hero_image_credit_url: "https://www.pexels.com/@cookiecutter"
 visual_keyword: "database"
 description: "Visual DB offers a drag-and-drop tool for creating professional databases, forms, sheets, and reports without coding."
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-05-06-visual-db-launches-web-front-end-for-database-management-aafbec.mp3"
 audio_bytes: 624893
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -75,6 +76,7 @@ The competitive landscape for database management tools is complex, with many es
 
 ## Updates
 
+- **2026-12-19** — Apple News+ puzzles are now available in more countries ([source](https://9to5mac.com/2026/12/18/apple-news-puzzles-are-now-available-in-more-countries/))
 - **2026-11-08** — Elvis and Eminem rights holders are suing Suno ([source](https://www.theverge.com/ai-artificial-intelligence/1029533/elvis-eminem-suno-ai-music-clone-lawsuit))
 - **2026-10-22** — There isn't an easy exploit for this PHP vulnerability ([source](https://eliastaylor.com/noexploit/))
 - **2026-06-07** — Hacked, leaked, and held for ransom: the worst breaches of 2026 so far ([source](https://techcrunch.com/2026/06/07/the-worst-hacks-and-breaches-of-2026-so-far/))
