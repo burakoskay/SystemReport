@@ -1,15 +1,17 @@
 ---
 title: "AI features creep into cooking, homes, and cloud work"
 date: 2026-11-09T09:04:53.333Z
+modified_date: 2026-12-19T18:01:30.149Z
 tags: ["ai","consumer-tech","cloud","robotics"]
 hero_image: "/hero/2026-11-09-ai-features-creep-into-cooking-homes-and-cloud-work-520f4b.jpg"
 hero_image_credit_name: "Airam Dato-on"
 hero_image_credit_url: "https://www.pexels.com/@airamdphoto"
 visual_keyword: "AI-powered cooking app interface beside a smart home hub and a cloud server icon"
 description: "New AI tweaks land in NYT Cooking, Apple HomeView, world-model research, and SpaceXAI's Grok Bot, exposing trade‑offs and pricing puzzles for power users."
-sources_count: 8
+sources_count: 9
 author: "maya-chen"
 ---
+
 
 ## AI‑driven recipe tweaks hit the mainstream
 The New York Times rolled out a beta feature in its Cooking app that swaps ingredients on demand. Users can replace dairy, cut sugar, or shift cuisines without leaving the recipe view.[^6]
@@ -34,6 +36,9 @@ The trade‑off is complexity. Users gain flexibility—swap almond milk for oat
 ## What to watch
 Track the NYT Cooking beta rollout metrics for adoption rates and error logs; a surge in usage could pressure other media outlets to follow suit. Monitor Apple’s HomeView release notes for the activation of the Conversational Apps flag and any third‑party chatbot listings. In the robotics arena, watch for benchmark papers that compare world‑model‑trained agents against real‑world trials. Finally, keep an eye on SpaceXAI’s pricing updates—any simplification or tier consolidation will signal how the market values cloud‑based multi‑step AI work.
 
+## Updates
+
+- **2026-12-19** — Anthropic is becoming one of the greatest threats to scientific freedom ([source](https://twitter.com/mark_k/status/2134189805395120497))
 
 [^1]: [emergent.sh](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEUb7IDaYLRCHxYr4wVMF03cXYQ13VL0mEdMMCIhllVqGecgitT9HC6cG_qWuKNM_6vbQNUPbFxeIaEReyuwmhf9es7f4N8v7chjQ4bANB91_6R0VTn0yulAXoqmcZYXKV2l_FUROmrtpZBiE41CAk3MrBUJA2mwbKV-iRgJJFu6g==)
 [^2]: [niemanlab.org](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFefDw_ULiecOl7y3_kRdmzuGFAoutU1zhQRFU0i5H6bbXDWuK6CM6yRmPUVkkY_fXlcyzuDnayqcZX2k_Bk_h5eThx78fxXWIPwLc7gF0Z0XBFIyaN4LQfwLa28FJ6_tbN02PZ8ZXHD2NqfIPruYZj-ldwBMJoUMRnFEPrmLWRGQvuRbx_LhvwJmL8yfhYxihy3e5x04aSpJbRNQBAXCupiNs6BPG3QqcJY6uzkxrZJLD2AgfLpcg=)
