@@ -1,15 +1,17 @@
 ---
 title: "Starlink spectrum, Let's Encrypt certs, Amazon VPC upgrades"
 date: 2026-10-09T22:18:23.035Z
+modified_date: 2026-12-19T21:06:12.498Z
 tags: ["starlink","lets-encrypt","aws","networking"]
 hero_image: "/hero/2026-10-09-starlink-spectrum-let-s-encrypt-certs-amazon-vpc-upgrades-ad193f.jpg"
 hero_image_credit_name: "Qing Luo"
 hero_image_credit_url: "https://www.pexels.com/@luoqing"
 visual_keyword: "satellite dish over city skyline with data streams"
 description: "Starlink secures 800 MHz spectrum for indoor mobile, Let's Encrypt cuts SSL cert lifetimes to 64 days, and Amazon opens VPC to direct internet access."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 Starlink secured a nationwide 800 MHz block to push indoor mobile coverage, while Let's Encrypt trimmed SSL certificate lifetimes to 64 days and Amazon broadened VPC connectivity to the public internet. These moves hit the core layers of connectivity, identity, and cloud networking in a single week.
 
@@ -42,3 +44,7 @@ Amazon’s VPC expansion blurs the line between private cloud and public interne
 ## What to watch
 
 Watch for Starlink’s first indoor coverage pilots and any regulatory response from the FCC, which could set precedent for future satellite spectrum allocations. Track Let’s Encrypt’s adoption metrics after February 2027 to see whether the 64‑day window drives measurable reductions in certificate‑related incidents. Finally, monitor AWS customers’ migration patterns as they re‑architect VPCs for direct internet exposure, especially any spikes in security incidents tied to mis‑configured public subnets. These data points will reveal whether the upgrades translate into real‑world performance gains or simply add new operational complexity.
+
+## Updates
+
+- **2026-12-19** — Hands-on: Anker’s SmartTrack Card E40 lets you track your wallet with Find My ([source](https://9to5mac.com/2026/12/19/anker-eufy-smarttrack-card-e40-find-my-hands-on/))

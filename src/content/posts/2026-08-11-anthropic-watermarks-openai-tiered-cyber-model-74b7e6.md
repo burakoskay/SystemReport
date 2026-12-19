@@ -1,15 +1,17 @@
 ---
 title: "Anthropic Watermarks, OpenAI Tiered Cyber Model"
 date: 2026-08-11T15:04:18.738Z
+modified_date: 2026-12-19T21:06:30.252Z
 tags: ["anthropic","openai","apple","ai-watermarking","cybersecurity"]
 hero_image: "/hero/2026-08-11-anthropic-watermarks-openai-tiered-cyber-model-74b7e6.jpg"
 hero_image_credit_name: "Alexey Demidov"
 hero_image_credit_url: "https://www.pexels.com/@alexeydemidov"
 visual_keyword: "abstract overlay of invisible watermark pattern on generated text"
 description: "Anthropic adds watermarking to legacy models, OpenAI expands Daybreak access, and Apple eyes a photo authentication feature for iOS 27."
-sources_count: 3
+sources_count: 4
 author: "maya-chen"
 ---
+
 
 Anthropic announced expanded watermarking for its AI text generators. The move arrives as firms scramble to tag synthetic content.
 
@@ -58,6 +60,10 @@ Monitor OpenAI’s Daybreak enrollment numbers. A surge would suggest strong dem
 Watch Apple’s iOS 27 beta releases for a Reference Image toggle. Early adopters will surface usability and privacy concerns.
 
 The convergence of tagging, tiered access, and provenance tools signals a shift toward accountable AI output. Industry standards may emerge as developers test these mechanisms in production.
+
+## Updates
+
+- **2026-12-19** — MIT + NO CLAUDE License (MITNC-1.0) ([source](https://github.com/the-shop/mitnc))
 
 [^1]: [pluang.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQG3Pir2sexRx6xY_640L5K7sr6kN-CaXhm7J6-s9z3Ms6U_jvZU6dNJ4O9hyKM6kQl-IcuDwriznO-Y37qudm3IBiTOtRSczx6Q_Q5zbPLz3ND_HPFiHEN4eI-q3urE_zv-nK6m1gqv_ZvxgOzRjF5-tmCuEVC-UCYfzwNvoMW3G_Lpubu5JpCfe4wLrg==)
 [^2]: [businessinsider.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGsPbfWsR4I_u0qaXvdxkgGk0Bo4lDGK-Qxktq5j_IdWViXFJeaEXQnfMQ9K1t8pbXP2dsTuEjKjLOMKYXvUYY-JF7g1z9K1K3pg5jxjP4kSzKEVHA7uuuG7LNcIF9t_K5qxmRH_Y4rA-MRucqrlH2zTvdZqQLPbxsIk3sko8Xejg6GEv9HS8pJOmXMBw-WXZqhootwekBhOmGblnwKKmyebiQ2eDce)

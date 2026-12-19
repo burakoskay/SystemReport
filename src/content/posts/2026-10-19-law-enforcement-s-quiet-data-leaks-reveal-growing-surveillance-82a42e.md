@@ -1,18 +1,20 @@
 ---
 title: "Law Enforcement’s Quiet Data Leaks Reveal Growing Surveillance"
 date: 2026-10-19T16:51:18.238Z
+modified_date: 2026-12-19T21:06:18.402Z
 tags: ["surveillance","law enforcement","privacy"]
 hero_image: "/hero/2026-10-19-law-enforcement-s-quiet-data-leaks-reveal-growing-surveillance-82a42e.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "city police officer handing a laptop to an immigration agent in a dim office"
 description: "From a fired Savannah officer’s ICE access to murky surveillance at Standing Rock and campus safety apps, unchecked data sharing fuels privacy risk."
-sources_count: 3
-author: "ryan-tanaka"
+sources_count: 4
 audio_path: "/audio/2026-10-19-law-enforcement-s-quiet-data-leaks-reveal-growing-surveillance-82a42e.mp3"
 audio_bytes: 611101
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 Savannah police officer’s unauthorized sharing of the Flock system to an ICE agent sparked a wave of scrutiny over law‑enforcement access to civilian surveillance tools. The incident, revealed after the officer was ousted, shows how personal connections can turn public safety platforms into back‑door channels for federal immigration enforcement.
 
@@ -49,6 +51,10 @@ When a campus safety tool records a student’s exact whereabouts, the line betw
 Policymakers and university boards should monitor three developments. First, municipalities must audit access logs for platforms like Flock and enforce strict credential revocation when staff leave. Second, the federal and state agencies implicated at Standing Rock need to produce transparent reports on CSS usage or formally deny deployment, allowing independent technical verification. Third, institutions adopting campus safety apps must publish data‑handling policies, retention schedules, and third‑party audit results to reassure users that their location data will not be repurposed.
 
 The next wave of scrutiny will likely come from state legislators proposing oversight bills for surveillance technology. Tracking those proposals, along with any legal challenges filed by civil‑rights groups, will reveal whether the current opacity is a temporary blind spot or an entrenched feature of law‑enforcement data practices.
+
+## Updates
+
+- **2026-12-19** — Indie App Spotlight: ‘Health Stats’ gives you a years-end recap for Apple Health data ([source](https://9to5mac.com/2026/12/19/indie-app-spotlight-health-stats-gives-you-a-years-end-recap-for-apple-health-data/))
 
 [^1]: [gizmodo.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHrGemhVNHFp1FzgBZWVoWELXZ078569LlUMmLnQ0U3C0GS9eXkpYGkq3NDFJA6GvYdiIHKDJZxKwLOx6rkbVi5ciG_cf5AJDCfM42IH294Pq9avJLVKUf3mZkkH-0KghUocF3ECrMprCf10dkCmid8hTDM0Zo_B2Oc7P4lYA87y7u2LQ7XCwkzxS7z1SzPTX-2UfwZ_X6rKYI=)
 [^2]: [techtimes.co.uk](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGEflj_nXB0Rt-YLOBneuhjij3V0uGS5jVjLQAM0NhFW5hILETnyxO94tAPswp7ag9JNyae-oBGFZ_YqjFisAbekh-a3JnUgEqNnAgB3aPv4eL1TuV9tNzaH28NCVKIur5BIgk1QF5yU0c0in5WtnlzPRQhk_bWOOefNOcA0QpXBgJnOYN9tiPR03pp)
