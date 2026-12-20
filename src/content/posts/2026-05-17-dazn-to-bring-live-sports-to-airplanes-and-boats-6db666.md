@@ -1,16 +1,17 @@
 ---
 title: "DAZN to Bring Live Sports to Airplanes and Boats"
 date: 2026-05-17T13:44:07.643Z
-modified_date: 2026-12-18T07:39:06.642Z
+modified_date: 2026-12-20T14:01:04.049Z
 tags: ["DAZN","Live Sports Streaming","In-Flight Entertainment"]
 hero_image: "/hero/2026-05-17-dazn-to-bring-live-sports-to-airplanes-and-boats-6db666.jpg"
 hero_image_credit_name: "Efrem  Efre"
 hero_image_credit_url: "https://www.pexels.com/@efrem-efre-2786187"
 visual_keyword: "airplane"
 description: "DAZN plans to launch live sports streaming for travelers on airplanes and boats in 2027, addressing a pain point for sports fans."
-sources_count: 9
+sources_count: 10
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -70,6 +71,7 @@ DAZN's move into live sports streaming on airplanes and boats is a bold step tha
 
 ## Updates
 
+- **2026-12-20** — What drove 2026’s extraordinary heat and storms? El Niño is only part of the answer. ([source](https://arstechnica.com/science/2026/12/what-drove-2026s-extraordinary-heat-and-storms-el-nino-is-only-part-of-the-answer/))
 - **2026-12-18** — Lawsuit accuses Grok of encouraging gambling and giving suicide instructions ([source](https://www.engadget.com/2350161/lawsuit-accuses-grok-encouraging-gambling-giving-suicide-instructions/))
 - **2026-08-11** — Ars Live: Ross Scott discusses the Stop Killing Games movement ([source](https://arstechnica.com/gaming/2026/08/ars-live-ross-scott-discusses-the-stop-killing-games-movement/))
 - **2026-05-29** — Trump’s mass deportations are only possible with racial profiling ([source](https://www.theverge.com/policy/939434/trump-ice-racial-profiling-dhs-mass-deportations))

@@ -1,16 +1,17 @@
 ---
 title: "Human Brain Organoids Form Eyes and Power Early Wetware Computers"
 date: 2026-08-11T12:56:16.775Z
-modified_date: 2026-12-04T07:05:50.166Z
+modified_date: 2026-12-20T14:00:53.899Z
 tags: ["organoids","biocomputing","neuroscience"]
 hero_image: "/hero/2026-08-11-human-brain-organoids-form-eyes-and-power-early-wetware-computers-67ca33.jpg"
 hero_image_credit_name: "turek"
 hero_image_credit_url: "https://www.pexels.com/@turek3024"
 visual_keyword: "microscopic view of human brain organoids with tiny eye structures and electrode wires"
 description: "Lab-grown mini-brains now grow rudimentary eyes and serve as living processors, sparking technical hurdles and ethical debate."
-sources_count: 13
+sources_count: 14
 author: "maya-chen"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ The next milestones will be public. Watch for a peer‑reviewed report on extend
 
 ## Updates
 
+- **2026-12-20** — I Let OpenAI’s Skydive Loose on My iPhone—and I Could Barely Keep Up ([source](https://www.wired.com/story/i-let-openai-skydive-loose-on-my-iphone-and-i-could-barely-keep-up/))
 - **2026-12-04** — Deals: PROLED MacBook Pro $1,000 off, iPad Pro $350 off, MacBook Air $400 off, Apple Sport Band $12, more ([source](https://9to5mac.com/2026/12/03/deals-proled-macbook-pro-ipad-pro-macbook-air/))
 - **2026-10-05** — Poland's antitrust regulator accuses Google of unfair market practices ([source](https://www.engadget.com/2277403/polands-antitrust-regulator-accuses-google-of-unfair-market-practices/))
 - **2026-09-29** — GPT 6.1 Sol: Near-Astra intelligence for a fifth of the price ([source](https://openai.com/index/introducing-gpt-6-1-sol/))
