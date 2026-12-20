@@ -1,16 +1,17 @@
 ---
 title: "AI code, watch‑controlled cams reshape creator tools"
 date: 2026-05-08T14:04:50.422Z
-modified_date: 2026-12-19T13:46:43.009Z
+modified_date: 2026-12-20T18:14:26.156Z
 tags: ["AI","creator tools","wearable technology"]
 hero_image: "/hero/2026-05-08-ai-code-watch-controlled-cams-reshape-creator-tools-a3f9d6.jpg"
 hero_image_credit_name: "Zana Latif"
 hero_image_credit_url: "https://www.pexels.com/@zana-latif-2772032"
 visual_keyword: "AI-powered camera"
 description: "Airbnb's AI writes most new code, Blackmagic adds Apple Watch remote, and Zens launches a semi-solid-state powerbank."
-sources_count: 8
+sources_count: 9
 author: "maya-chen"
 ---
+
 
 
 
@@ -67,6 +68,7 @@ The future of creator tools is likely to be shaped by the intersection of AI, sp
 
 ## Updates
 
+- **2026-12-20** — 11 Gmail alternatives with better privacy protections ([source](https://www.engadget.com/2345102/gmail-alternatives-better-privacy-protections/))
 - **2026-12-19** — The Best Sonos Deals (2026): 30% Off Soundbars and Speakers ([source](https://www.wired.com/story/best-sonos-deals-december-2026/))
 - **2026-10-09** — Herman Miller Promo Codes: 40% Off October 2026 ([source](https://www.wired.com/story/herman-miller-promo-code/))
 - **2026-10-01** — Security Bite Podcast: The new era of bug hunting with OpenHack’s Ananay Arora ([source](https://9to5mac.com/2026/10/01/security-bite-podcast-the-new-era-of-bug-hunting-with-openhacks-ananay-arora/))

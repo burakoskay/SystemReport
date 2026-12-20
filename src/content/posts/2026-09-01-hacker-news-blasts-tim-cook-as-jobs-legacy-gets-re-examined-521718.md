@@ -1,15 +1,17 @@
 ---
 title: "Hacker News Blasts Tim Cook as Jobs’ Legacy Gets Re‑examined"
 date: 2026-09-01T14:45:19.458Z
+modified_date: 2026-12-20T18:14:17.757Z
 tags: ["tech","open-source","policy"]
 hero_image: "/hero/2026-09-01-hacker-news-blasts-tim-cook-as-jobs-legacy-gets-re-examined-521718.jpg"
 hero_image_credit_name: "The Six"
 hero_image_credit_url: "https://www.pexels.com/@the-six-2148199655"
 visual_keyword: "Hacker News discussion thread with tech headlines"
 description: "A Hacker News post accusing Tim Cook of selling out Steve Jobs ignites debate, while Google Play’s policy shift forces AnkiDroid to drop its Open Collective link, highlighting funding pressures on open‑source projects."
-sources_count: 7
+sources_count: 8
 author: "maya-chen"
 ---
+
 
 ## Tim Cook’s Reputation Under Fire on Hacker News
 A Hacker News post titled "Tim Cook Sold Out Steve Jobs (2025)" rose to 132 points and attracted 165 comments within hours of posting. The headline alone framed Cook as betraying the vision of his predecessor, and the comment thread quickly split into two camps.
@@ -34,6 +36,9 @@ Similarly, Haskell enthusiasts publish "Aha!" moments on personal blogs to demys
 ## What to Watch
 Watch for Google’s next policy clarification on external donation links; a revised guideline could restore Open Collective pathways or cement the shift toward in‑app billing. On the Apple side, monitor whether the criticism of Tim Cook’s strategic choices translates into boardroom pressure or shifts in product roadmap—especially as investors weigh legacy brand value against revenue growth. Both stories underscore a tension between platform governance and the open‑source ecosystem’s funding model; the next quarter will reveal whether communities adapt or retreat.
 
+## Updates
+
+- **2026-12-20** — How to turn off the MacBook Pro glowing LED logo ([source](https://www.engadget.com/2345429/how-to-turn-off-macbook-pro-proled-xdr-display-led-logo/))
 
 [^1]: [bsky.app](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHGUDglewZyh_itBNIGMDFm7ep0M2I6On22TqXppzFD2EGumYvgm4ftYs6TRvb5JCpc1_6lLysMPVFfS4lV4u2k2WyoqctydM8MQzVlxut58rfSqa42RCSxbQ-OW_QeT3kh34qJHXKwPZkBolfbhmtEqVOK)
 [^2]: [anildash.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHDh7F4bNQySM_fzOoJZjtiio0oS451BuVCju8qllOw0yziIN4VWZG4bEJtLTiaPt062dPUahXMxFFjkuJUHughk2jlqe2asqagtuNfzmbmbADfr8QnPC5pLcm_vY8qw1uF7oQuIqXkFMc2Sc4Yz_38SfoHUWw06HpNZZrUyo006g==)

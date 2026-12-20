@@ -1,19 +1,20 @@
 ---
 title: "London Founder House"
 date: 2026-07-26T17:13:41.091Z
-modified_date: 2026-11-18T00:24:05.188Z
+modified_date: 2026-12-20T18:15:16.443Z
 tags: ["London Founder House","Work-Life Balance","Startup Ecosystem"]
 hero_image: "/hero/2026-07-26-london-founder-house-ab9506.jpg"
 hero_image_credit_name: "Bryce Carithers"
 hero_image_credit_url: "https://www.pexels.com/@bryce-carithers-11680701"
 visual_keyword: "Founder House"
 description: "London founder house prioritizes work-life balance"
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-07-26-london-founder-house-ab9506.mp3"
 audio_bytes: 533987
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -40,6 +41,7 @@ Groq will continue to experiment with its approach, refining its methods and gat
 
 ## Updates
 
+- **2026-12-20** — Claudnt: A chatbot that refuses every request ([source](https://www.daniellitt.com/research-preview/))
 - **2026-11-18** — OpenAI upgrades ChatGPT and Codex with new GPT-6.2 Astra and Sol models ([source](https://9to5mac.com/2026/11/17/openai-upgrades-chatgpt-and-codex-with-new-gpt-6-2-astra-and-sol-models/))
 - **2026-10-28** — Amazon announced five new Alexa devices, including 16-inch Echo Show ([source](https://9to5mac.com/2026/10/28/amazon-announced-five-new-alexa-devices-including-16-inch-echo-show/))
 - **2026-09-04** — Apple TV’s big fall lineup: Here’s every new show and movie coming soon ([source](https://9to5mac.com/2026/09/04/apple-tvs-fall-lineup-reveals-every-new-show-and-movie-coming-soon/))

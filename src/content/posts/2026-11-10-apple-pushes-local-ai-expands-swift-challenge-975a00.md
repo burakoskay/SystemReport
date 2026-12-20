@@ -1,18 +1,20 @@
 ---
 title: "Apple pushes local AI, expands Swift Challenge"
 date: 2026-11-10T20:59:15.402Z
+modified_date: 2026-12-20T18:15:08.071Z
 tags: ["apple","ios","mac","developer","ai"]
 hero_image: "/hero/2026-11-10-apple-pushes-local-ai-expands-swift-challenge-975a00.jpg"
 hero_image_credit_name: "Daniil Komov"
 hero_image_credit_url: "https://www.pexels.com/@dkomov"
 visual_keyword: "Apple devices on a desk with code and AI icons"
 description: "Apple releases iOS 27.2, previews Harbor for on‑device AI, broadens the Swift Student Challenge and hints at HomeView upgrades, signaling tighter hardware‑software ties."
-sources_count: 7
-author: "ryan-tanaka"
+sources_count: 8
 audio_path: "/audio/2026-11-10-apple-pushes-local-ai-expands-swift-challenge-975a00.mp3"
 audio_bytes: 565751
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## iOS 27.2 lands with six app tweaks
 
@@ -55,3 +57,7 @@ Skeptics will point out that Apple has a history of announcing features that nev
 ## What to watch next
 
 The next few weeks will reveal whether Apple’s incremental updates translate into real user value. iOS 27.2’s app tweaks will be measured by adoption rates and bug reports. Harbor’s beta will show if developers truly need a one‑click local AI solution on macOS. The Swift Student Challenge will produce a new class of cross‑platform student apps that could influence Apple’s developer tools roadmap. Finally, HomeView’s Friday launch will confirm whether the leaked features arrive as promised. Track the App Store release notes, developer forums, and the first batch of HomeView reviews to gauge how these moves reshape Apple’s hardware‑software synergy.
+
+## Updates
+
+- **2026-12-20** — iPhone Duo: Three iPad-inspired improvements I’d like to see with iOS 28 ([source](https://9to5mac.com/2026/12/20/iphone-duo-ios-28-feature-suggestions-based-on-ipad/))

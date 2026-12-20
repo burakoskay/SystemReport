@@ -1,16 +1,17 @@
 ---
 title: "Apple Opens AI"
 date: 2026-05-05T21:09:11.584Z
-modified_date: 2026-12-13T15:24:30.544Z
+modified_date: 2026-12-20T18:14:34.566Z
 tags: ["Apple","AI","iOS 27"]
 hero_image: "/hero/2026-05-05-apple-opens-ai-b3e80b.jpg"
 hero_image_credit_name: "Yaroslav Shuraev"
 hero_image_credit_url: "https://www.pexels.com/@yaroslav-shuraev"
 visual_keyword: "Apple Intelligence"
 description: "Apple plans to let users choose their preferred AI model in iOS 27"
-sources_count: 22
+sources_count: 23
 author: "maya-chen"
 ---
+
 
 
 
@@ -69,6 +70,7 @@ In conclusion, Apple's decision to open up its AI features to third-party models
 
 ## Updates
 
+- **2026-12-20** — 20 unexpected gadgets you're allowed to take through TSA ([source](https://www.engadget.com/2345444/unexpected-gadgets-allowed-take-through-tsa/))
 - **2026-12-13** — Installing PWA just became way easier ([source](https://blogs.windows.com/msedgedev/2026/12/10/making-the-web-a-better-place-to-discover-and-install-apps/))
 - **2026-11-25** — Amazon is knocking almost $50 off six months of Apple TV ([source](https://www.theverge.com/gadgets/1040046/apple-tv-subscription-streaming-sale-deal-black-friday))
 - **2026-11-13** — Apple announces release dates for the first Apple Home Collection smart devices ([source](https://www.theverge.com/tech/1032920/apple-smart-home-collection-release-ship-dates-available-pricing))

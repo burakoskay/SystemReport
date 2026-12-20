@@ -1,16 +1,17 @@
 ---
 title: "Practical Fixes for Developer Pain Points"
 date: 2026-05-25T04:18:03.449Z
-modified_date: 2026-12-06T09:45:33.406Z
+modified_date: 2026-12-20T18:14:51.199Z
 tags: ["developer tools","Git","Rust","DSL"]
 hero_image: "/hero/2026-05-25-practical-fixes-for-developer-pain-points-355c11.jpg"
 hero_image_credit_name: "Jorge Urosa"
 hero_image_credit_url: "https://www.pexels.com/@jorgeural"
 visual_keyword: "developer_tools"
 description: "New blog posts offer concrete solutions for Git complexity, language migration, and DSL development."
-sources_count: 11
+sources_count: 12
 author: "lena-volkov"
 ---
+
 
 
 
@@ -61,6 +62,7 @@ Watch for the first open-source projects that adopt Jujutsu as their primary Git
 
 ## Updates
 
+- **2026-12-20** — Here's what the Parallel Port on older PCs was used for ([source](https://www.engadget.com/2345409/parallel-port-on-older-pcs-uses/))
 - **2026-12-06** — The bitter lesson for agent memory ([source](https://hatchery.build/blog/the-bitter-lesson-for-agent-memory))
 - **2026-11-28** — Apple’s excellent Beats 360 headphones are finally on sale for Black Friday weekend ([source](https://9to5mac.com/2026/11/28/apples-excellent-beats-360-headphones-are-finally-on-sale-for-black-friday-weekend/))
 - **2026-11-07** — Pixelated 124: Is it time for a Nest Hub comeback? ([source](https://9to5google.com/2026/11/06/pixelated-124-is-it-time-for-a-nest-hub-comeback/))
