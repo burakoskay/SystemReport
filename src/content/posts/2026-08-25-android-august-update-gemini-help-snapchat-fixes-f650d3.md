@@ -1,16 +1,17 @@
 ---
 title: "Android August Update, Gemini Help, Snapchat Fixes"
 date: 2026-08-25T08:44:06.263Z
-modified_date: 2026-09-02T17:52:02.928Z
+modified_date: 2026-12-21T11:27:33.263Z
 tags: ["android","gemini","snapchat"]
 hero_image: "/hero/2026-08-25-android-august-update-gemini-help-snapchat-fixes-f650d3.jpg"
 hero_image_credit_name: "Airam Dato-on"
 hero_image_credit_url: "https://www.pexels.com/@airamdphoto"
 visual_keyword: "smartphone screen showing AI assistant chat and privacy settings"
 description: "Google’s August 2026 system notes add Play updates, Gemini’s new Device help on Pixel 11 Pro, and Snapchat’s breach‑response opt‑out, reshaping user‑developer dynamics."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 ## Android’s August 2026 System Update Rollout
@@ -38,4 +39,5 @@ Track the September 2026 Google System Release Notes for any follow‑up to the 
 
 ## Updates
 
+- **2026-12-21** — I Saw the Wacky Huawei AI Machine Taking on Nvidia. It Just Might (Eventually) Work ([source](https://www.wired.com/story/huaweis-plan-to-beat-nvidia-atlas-950/))
 - **2026-09-02** — Digital scans of more than 153 million driver's licenses leaked to the dark web ([source](https://www.engadget.com/2249522/digital-scans-of-153-million-drivers-licenses-leaked-to-the-dark-web/))
