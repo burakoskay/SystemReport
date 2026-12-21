@@ -1,19 +1,20 @@
 ---
 title: "Meta AI Workers Face Layoffs"
 date: 2026-04-28T19:34:40.925Z
-modified_date: 2026-12-18T14:38:04.033Z
+modified_date: 2026-12-21T03:35:53.769Z
 tags: ["AI","Meta","Layoffs"]
 hero_image: "/hero/2026-04-28-meta-ai-workers-face-layoffs-7ab748.jpg"
 hero_image_credit_name: "Murry Lee"
 hero_image_credit_url: "https://www.pexels.com/@murry"
 visual_keyword: "AI Workers"
 description: "Over 700 jobs at risk in Ireland"
-sources_count: 12
+sources_count: 13
 audio_path: "/audio/2026-04-28-meta-ai-workers-face-layoffs-7ab748.mp3"
 audio_bytes: 620923
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ The future of AI development is likely to be shaped by the experiences of worker
 
 ## Updates
 
+- **2026-12-21** — These are the best MacBook deals right now: December 2026 Buyer’s Guide ([source](https://9to5mac.com/2026/12/20/best-macbook-deals-for-holidays-december-2026/))
 - **2026-12-18** — TP-Link changed its name to Arqorem in the US ([source](https://www.theverge.com/gadgets/1059006/tp-link-arqorem-name-change-chinese-router-ban))
 - **2026-12-12** — OpenAI says GPT-6.3 Astra now natively understands video and audio ([source](https://www.theverge.com/ai-artificial-intelligence/1054987/openai-gpt-6-3-astra))
 - **2026-11-28** — Swift Saw the Secrets of Space Before Falling to Earth ([source](https://www.wired.com/story/swift-saw-the-secrets-of-space-before-falling-to-earth/))

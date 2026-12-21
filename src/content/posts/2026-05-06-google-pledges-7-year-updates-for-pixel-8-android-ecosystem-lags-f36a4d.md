@@ -1,16 +1,17 @@
 ---
 title: "Google Pledges 7-Year Updates for Pixel 8, Android Ecosystem Lags"
 date: 2026-05-06T23:03:43.188Z
-modified_date: 2026-12-10T06:05:39.783Z
+modified_date: 2026-12-21T03:35:32.682Z
 tags: ["android-updates","pixel-8","obtainium"]
 hero_image: "/hero/2026-05-06-google-pledges-7-year-updates-for-pixel-8-android-ecosystem-lags-f36a4d.jpg"
 hero_image_credit_name: "Steve A Johnson"
 hero_image_credit_url: "https://www.pexels.com/@steve"
 visual_keyword: "abstract geometric shapes in blue and green tones"
 description: "Google extends software support for Pixel 8 to 2030, but Android’s update chaos persists. Samsung and Apple still dominate."
-sources_count: 28
+sources_count: 29
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ Google’s Pixel 8 update timeline will determine whether it can keep up with An
 
 ## Updates
 
+- **2026-12-21** — Apple's iOS won't autocorrect certain words and phrases for you — here's why ([source](https://www.engadget.com/2345327/why-apple-ios-wont-autocorrect-certain-words-phrases-gray-list/))
 - **2026-12-10** — YouTube adds support for 3D video recorded by iPhone, Apple Vision Pro, more ([source](https://9to5google.com/2026/12/09/youtube-3d-video-iphone-apple-vision-pro/))
 - **2026-11-25** — PenGPT: A Generative Transformer for Handwriting and Sketches ([source](https://greydanus.github.io/2026/11/12/pengpt/))
 - **2026-11-12** — Google’s new Android XR glasses work with iOS, Made for iPhone certified ([source](https://9to5google.com/2026/11/12/google-glasses-iphone-support/))

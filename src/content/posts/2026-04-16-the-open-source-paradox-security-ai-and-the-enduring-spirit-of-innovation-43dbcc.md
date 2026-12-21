@@ -1,16 +1,17 @@
 ---
 title: "The Open Source Paradox: Security, AI"
 date: 2026-04-16T05:31:12.916Z
-modified_date: 2026-12-07T01:41:07.893Z
+modified_date: 2026-12-21T03:36:15.244Z
 tags: ["open source","ai","cybersecurity","software development","innovation"]
 hero_image: "/hero/2026-04-16-the-open-source-paradox-security-ai-and-the-enduring-spirit-of-innovation-43dbcc.jpg"
 hero_image_credit_name: "Markus Spiske"
 hero_image_credit_url: "https://www.pexels.com/@markusspiske"
 visual_keyword: "Digital lock, AI neural network, and open source code"
 description: "Amid security flaws like Windows Recall and AI's impact on open source, the tech world faces evolving challenges. Yet, the spirit of grassroots innovation thrives."
-sources_count: 10
+sources_count: 11
 author: "maya-chen"
 ---
+
 
 
 
@@ -31,6 +32,7 @@ This era demands nuanced understanding. Open source is not dying; it is transfor
 
 ## Updates
 
+- **2026-12-21** — Luxir: Open-source, Full-text, vector and faceted search with analytics engine ([source](https://luxir.org/))
 - **2026-12-07** — This open-source alternative could give NVIDIA's DLSS a run for its money ([source](https://www.engadget.com/2334455/nvidia-dlss-open-source-alternative-apex-compute/))
 - **2026-11-29** — I love my Govee Permanent Outdoor Lights, and now they’re down to $125 ([source](https://9to5google.com/2026/11/28/govee-permanent-outdoor-lights-black-friday-cyber-monday-2026-deal/))
 - **2026-11-15** — US IRS free online tax filing open source repo (2025) ([source](https://github.com/IRS-Public/direct-file))

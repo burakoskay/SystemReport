@@ -1,15 +1,17 @@
 ---
 title: "LiteLLM supply-chain breach and AI‑found PHP RCE raise alarm"
 date: 2026-10-21T20:12:21.118Z
+modified_date: 2026-12-21T03:35:22.132Z
 tags: ["security","php","supply-chain","ai"]
 hero_image: "/hero/2026-10-21-litellm-supply-chain-breach-and-ai-found-php-rce-raise-alarm-a15259.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "cybersecurity analysts monitoring code repositories"
 description: "A compromised LiteLLM release on PyPI and an AI‑detected PHP remote code execution expose supply‑chain and language‑level risks as PHP 8.2.35 rolls out."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 ## New supply‑chain breach hits LiteLLM on PyPI
 
@@ -38,3 +40,7 @@ Patch the Planet’s response plan includes publishing hash signatures for the c
 ## What to watch
 
 Track the next PHP security release for an explicit fix to the AI‑identified RCE. Monitor the PyPI registry for any additional compromised packages linked to the LiteLLM incident. Finally, watch Patch the Planet’s advisory updates for new mitigation scripts and for any indication that the backdoor has been weaponized in the wild.
+
+## Updates
+
+- **2026-12-21** — Tesla's Cybertruck is winding down in production but gearing up in the used market ([source](https://www.engadget.com/2345261/tesla-cybertruck-used-market-growth/))
