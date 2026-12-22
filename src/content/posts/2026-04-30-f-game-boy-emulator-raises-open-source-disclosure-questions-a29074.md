@@ -1,16 +1,17 @@
 ---
 title: "F# Game Boy Emulator Raises Open-Source Disclosure Questions"
 date: 2026-04-30T21:18:09.089Z
-modified_date: 2026-12-09T14:06:38.805Z
+modified_date: 2026-12-22T10:57:55.640Z
 tags: ["fsharp","open-source","emulation","security-disclosure"]
 hero_image: "/hero/2026-04-30-f-game-boy-emulator-raises-open-source-disclosure-questions-a29074.jpg"
 hero_image_credit_name: "Paras Katwal"
 hero_image_credit_url: "https://www.pexels.com/@paras"
 visual_keyword: "Game Boy emulator code on a screen"
 description: "A functional programming emulator project sparks debates over transparency and development practices in open-source communities."
-sources_count: 11
+sources_count: 12
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -45,6 +46,7 @@ For now, Kossolapov’s work stands as a proof point: even retro gaming can forc
 
 ## Updates
 
+- **2026-12-22** — Pebble Time 2 Review: Long Battery Life and Open-Source Fun ([source](https://www.wired.com/review/pebble-time-2/))
 - **2026-12-09** — He Was Trapped in a Scam Compound. Now He’s an Award-Winning Scam Fighter ([source](https://www.wired.com/story/he-was-trapped-in-a-scam-compound-now-hes-an-award-winning-scam-fighter/))
 - **2026-10-12** — A New Anti-Aging Drug Looks to Turn Back the Clock on Skin Age ([source](https://www.wired.com/story/new-anti-aging-drug-trial-for-skin/))
 - **2026-10-09** — Anthropic launches free AI security scans for open-source projects ([source](https://www.theverge.com/ai-artificial-intelligence/1008521/anthropic-open-source-oss-scanner))

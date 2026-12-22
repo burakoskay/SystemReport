@@ -1,16 +1,17 @@
 ---
 title: "Bluesky Embraces Long-Form Content"
 date: 2026-05-28T23:28:52.254Z
-modified_date: 2026-11-03T17:37:58.522Z
+modified_date: 2026-12-22T10:58:06.039Z
 tags: ["Bluesky","long-form content","social media"]
 hero_image: "/hero/2026-05-28-bluesky-embraces-long-form-content-4dd175.jpg"
 hero_image_credit_name: "Justin Piggy"
 hero_image_credit_url: "https://www.pexels.com/@yhken0123"
 visual_keyword: "Bluesky"
 description: "Bluesky announces support for long-form content, challenging X's character limits."
-sources_count: 2
+sources_count: 3
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -56,4 +57,5 @@ In conclusion, Bluesky's decision to support long-form content marks a significa
 
 ## Updates
 
+- **2026-12-22** — Is SpaceX's Starship finally "operational"? Yes, with a few caveats. ([source](https://arstechnica.com/space/2026/12/is-spacexs-starship-finally-operational-yes-with-a-few-caveats/))
 - **2026-11-03** — The 'Astra can read and write weights to improve Qwen' post is misleading ([source](https://honnibal.dev/blog/astra-read-write-misleading))

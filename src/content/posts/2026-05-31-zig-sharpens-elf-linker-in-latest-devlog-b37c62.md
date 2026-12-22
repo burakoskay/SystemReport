@@ -1,16 +1,17 @@
 ---
 title: "Zig sharpens ELF linker in latest devlog"
 date: 2026-05-31T04:29:05.427Z
-modified_date: 2026-10-30T01:30:41.097Z
+modified_date: 2026-12-22T10:58:16.372Z
 tags: ["zig","linker","programming-language","systems"]
 hero_image: "/hero/2026-05-31-zig-sharpens-elf-linker-in-latest-devlog-b37c62.jpg"
 hero_image_credit_name: "Pixabay"
 hero_image_credit_url: "https://www.pexels.com/@pixabay"
 visual_keyword: "terminal window showing Zig compiler output with ELF binary details"
 description: "Zig’s May 30 devlog rolls out ELF linker tweaks, sparking debate over performance, usability, and the language’s minimalist ethos."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 Zig posted a devlog on May 30 2026 announcing a batch of ELF linker improvements. The entry instantly gathered 180 points and 52 comments on Hacker News, signalling strong community interest in how the change will affect Zig’s low‑level toolchain.
@@ -53,4 +54,5 @@ The next milestone for Zig will be the integration of these linker changes into 
 
 ## Updates
 
+- **2026-12-22** — Google said ‘the contract is breaking’ for websites amid AI search, then deleted it ([source](https://9to5google.com/2026/12/21/google-ai-search-contract-is-breaking-deleted/))
 - **2026-10-30** — What to Know About China’s Top-Secret Spaceplane ([source](https://www.wired.com/story/what-to-know-about-chinas-top-secret-spaceplane/))
