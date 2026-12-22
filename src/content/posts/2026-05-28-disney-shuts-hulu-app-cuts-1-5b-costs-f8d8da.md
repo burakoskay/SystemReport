@@ -1,19 +1,20 @@
 ---
 title: "Disney shuts Hulu app, cuts $1.5B costs"
 date: 2026-05-28T20:46:01.771Z
-modified_date: 2026-06-01T04:44:04.763Z
+modified_date: 2026-12-22T18:39:57.710Z
 tags: ["Disney","Hulu","Fubo","streaming services","merger"]
 hero_image: "/hero/2026-05-28-disney-shuts-hulu-app-cuts-1-5b-costs-f8d8da.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "Disney+"
 description: "Disney plans to retire Hulu app, merge live TV with Fubo, and write down $1.5 billion in content costs."
-sources_count: 5
-author: "sam-whitfield"
+sources_count: 6
 audio_path: "/audio/2026-05-28-disney-shuts-hulu-app-cuts-1-5b-costs-f8d8da.mp3"
 audio_bytes: 614653
+author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -52,4 +53,5 @@ In conclusion, the shutdown of the Hulu app and merger with Fubo marks a signifi
 
 ## Updates
 
+- **2026-12-22** — Audiences Don’t Want AI. Hollywood Should Listen to Them ([source](https://www.wired.com/story/expired-tired-wired-hollywood-ai/))
 - **2026-06-01** — Everyone Has Their Targets Set on the MacBook Neo ([source](https://www.wired.com/story/everyone-has-their-targets-set-on-the-macbook-neo/))

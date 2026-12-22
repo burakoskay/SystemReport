@@ -1,19 +1,20 @@
 ---
 title: "Clouted Raises $7M"
 date: 2026-05-20T23:24:53.860Z
-modified_date: 2026-08-18T16:26:25.032Z
+modified_date: 2026-12-22T18:43:58.733Z
 tags: ["video clipping","content creation","short-form video"]
 hero_image: "/hero/2026-05-20-clouted-raises-7m-27b014.jpg"
 hero_image_credit_name: "Alex Fu"
 hero_image_credit_url: "https://www.pexels.com/@alexfu"
 visual_keyword: "video editing"
 description: "Clouted, a video clipping startup, raises $7 million"
-sources_count: 2
+sources_count: 3
 audio_path: "/audio/2026-05-20-clouted-raises-7m-27b014.mp3"
 audio_bytes: 638895
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -46,4 +47,5 @@ As Clouted continues to grow and expand its offerings, it is likely to face new 
 
 ## Updates
 
+- **2026-12-22** — Watch the Apple Music teaser video for Jay-Z’s Super Bowl Halftime Show ([source](https://9to5mac.com/2026/12/22/watch-the-apple-music-teaser-video-for-jay-zs-super-bowl-halftime-show/))
 - **2026-08-18** — Fairphone officially starts selling its new repairable Android phone in the US for $649 ([source](https://9to5google.com/2026/08/18/fairphone-gen-6-plus-us-launch-price-specs/))

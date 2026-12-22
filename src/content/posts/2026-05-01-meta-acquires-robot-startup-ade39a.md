@@ -1,16 +1,17 @@
 ---
 title: "Meta Acquires Robot Startup"
 date: 2026-05-01T22:54:54.249Z
-modified_date: 2026-05-21T04:09:18.465Z
+modified_date: 2026-12-22T18:44:19.741Z
 tags: ["Meta","AI","Robotics"]
 hero_image: "/hero/2026-05-01-meta-acquires-robot-startup-ade39a.jpg"
 hero_image_credit_name: "Pavel Danilyuk"
 hero_image_credit_url: "https://www.pexels.com/@pavel-danilyuk"
 visual_keyword: "robotics"
 description: "Meta buys Assured Robot Intelligence to improve AI models for robots. Apple spotlights Perplexity's Mac-native platform."
-sources_count: 5
+sources_count: 6
 author: "maya-chen"
 ---
+
 
 
 
@@ -61,4 +62,5 @@ The proposed IPO in the travel industry is also worth watching, as it could lead
 
 ## Updates
 
+- **2026-12-22** — Ask HN: Any way we could have an additional, non-AI frontpage? ([source](https://news.ycombinator.com/item?id=51004044))
 - **2026-05-21** — Show HN: I reverse engineered Apple's video wallpapers ([source](https://github.com/kageroumado/phosphene))

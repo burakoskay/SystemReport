@@ -1,18 +1,20 @@
 ---
 title: "Google Home uses Gemini camera for automations"
 date: 2026-05-27T18:34:16.501Z
+modified_date: 2026-12-22T18:41:00.549Z
 tags: ["google home","gemini","mediatek","android","ai"]
 hero_image: "/hero/2026-05-27-google-home-uses-gemini-camera-for-automations-a39d84.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "smart home hub with camera overlay and smartphone chipset diagram"
 description: "Google Home now leverages Gemini’s camera scene understanding for automations, while MediaTek’s Dimensity 8550 brings Gemini support to low‑cost Android flagships."
-sources_count: 10
-author: "maya-chen"
+sources_count: 11
 audio_path: "/audio/2026-05-27-google-home-uses-gemini-camera-for-automations-a39d84.mp3"
 audio_bytes: 580799
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Google Home adds camera‑driven automations
 
@@ -41,3 +43,7 @@ Competitors are pursuing similar paths. Apple’s on‑device neural engine and 
 ## What to watch
 
 The next few months will reveal whether developers adopt the new Home automations at scale. Adoption metrics will likely surface in Google’s developer reports or in third‑party analytics platforms. MediaTek’s chipset shipments will indicate how quickly manufacturers integrate Gemini support into new flagships. Finally, the effectiveness of Preferred Sources in AI Mode will be measured by user trust signals and any shifts in misinformation rates. Tracking these data points will show whether the edge‑first strategy delivers on its promise of faster, more private AI experiences.
+
+## Updates
+
+- **2026-12-22** — Google admits AI search is making ‘far fewer people’ visit websites ([source](https://www.theverge.com/tech/1060907/google-admits-ai-reducing-search-traffic-websites))

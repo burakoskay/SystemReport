@@ -1,15 +1,17 @@
 ---
 title: "BetterWorks Leverages Small-Biz Perks to Challenge Groupon Model"
 date: 2026-10-26T22:31:21.197Z
+modified_date: 2026-12-22T18:42:55.641Z
 tags: ["perks","startup","platform"]
 hero_image: "/hero/2026-10-26-betterworks-leverages-small-biz-perks-to-challenge-groupon-model-29c3c1.jpg"
 hero_image_credit_name: "Nataliya Vaitkevich"
 hero_image_credit_url: "https://www.pexels.com/@n-voitkevich"
 visual_keyword: "modern coworking space with employees browsing local vendor discounts on laptops"
 description: "BetterWorks gives startups a DIY perks platform, securing 17,000 users and 2,400 vendors while big‑brand discounts stay out of reach."
-sources_count: 3
+sources_count: 4
 author: "sam-whitfield"
 ---
+
 
 ## The Startup That Turned a Burger Joint Into a Perk Test
 
@@ -50,3 +52,7 @@ BetterWorks aims to hit 25,000 employees by the end of next year while expanding
 If BetterWorks can sustain its vendor growth while maintaining healthy margins, it may force larger HR SaaS providers to rethink how they bundle perks. Companies like Gusto and Rippling already offer benefits administration, but none provide a fully self‑service marketplace with real‑time discount negotiation. A successful BetterWorks model could push incumbents toward open‑API integrations or even acquisitions.
 
 The underlying question isn’t whether small businesses want perks—it's whether they can access them without handing over a chunk of their payroll to a consulting firm. BetterWorks claims to have cracked that puzzle with a few minutes of setup and a transparent pricing tier. The next few quarters will reveal whether the market buys the solution or sticks with the status‑quo of ad‑hoc vendor negotiations.
+
+## Updates
+
+- **2026-12-22** — Google finally says the quiet part out loud ([source](https://9to5google.com/2026/12/22/google-finally-said-the-quiet-part-out-loud/))

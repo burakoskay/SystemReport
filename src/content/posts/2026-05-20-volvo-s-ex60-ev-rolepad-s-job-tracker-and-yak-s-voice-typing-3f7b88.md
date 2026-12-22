@@ -1,16 +1,17 @@
 ---
 title: "Volvo's EX60 EV, Rolepad's Job Tracker, and Yak's Voice Typing"
 date: 2026-05-20T08:01:05.739Z
-modified_date: 2026-10-05T19:02:30.220Z
+modified_date: 2026-12-22T18:43:06.073Z
 tags: ["EV","Productivity","Voice Typing"]
 hero_image: "/hero/2026-05-20-volvo-s-ex60-ev-rolepad-s-job-tracker-and-yak-s-voice-typing-3f7b88.jpg"
 hero_image_credit_name: "Oli Liao"
 hero_image_credit_url: "https://www.pexels.com/@oli-liao-883836674"
 visual_keyword: "Volvo EX60"
 description: "New Volvo EX60 EV, Rolepad job tracker with company reviews, and Yak voice typing tool"
-sources_count: 5
+sources_count: 6
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -52,4 +53,5 @@ The launch of the Volvo EX60, Rolepad, and Yak is a reflection of the broader tr
 
 ## Updates
 
+- **2026-12-22** — iPhone Air 2 is coming, here’s everything we know so far ([source](https://9to5mac.com/2026/12/22/iphone-air-2-is-coming-heres-everything-we-know-so-far/))
 - **2026-10-05** — Wing and Walmart are bringing drone deliveries to Denver and Seattle in 2027 ([source](https://www.engadget.com/2277395/wing-and-walmart-are-bringing-drone-deliveries-to-denver-and-seattle-in-2027/))

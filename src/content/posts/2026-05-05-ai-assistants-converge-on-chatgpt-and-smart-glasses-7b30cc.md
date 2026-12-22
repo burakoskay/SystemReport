@@ -1,16 +1,17 @@
 ---
 title: "AI Assistants Converge on ChatGPT and Smart Glasses"
 date: 2026-05-05T17:33:06.426Z
-modified_date: 2026-11-12T22:03:57.366Z
+modified_date: 2026-12-22T18:43:37.744Z
 tags: ["AI Assistants","ChatGPT","Smart Glasses","Conversational Commerce"]
 hero_image: "/hero/2026-05-05-ai-assistants-converge-on-chatgpt-and-smart-glasses-7b30cc.jpg"
 hero_image_credit_name: "Krewr Studio"
 hero_image_credit_url: "https://www.pexels.com/@tezshekhawat"
 visual_keyword: "smart glasses"
 description: "Etsy and Meta integrate AI assistants into shopping and smart glasses, while Amazon enhances code development tools."
-sources_count: 10
+sources_count: 11
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -64,6 +65,7 @@ The increasing adoption of AI assistants will have significant implications for 
 
 ## Updates
 
+- **2026-12-22** — Things 3.26 lets ChatGPT and Claude manage your to-dos on Mac ([source](https://9to5mac.com/2026/12/22/things-3-26-chatgpt-claude-mcp/))
 - **2026-11-12** — Pixel Watch and Fitbit Air will be able to control Android XR glasses with gestures ([source](https://9to5google.com/2026/11/12/android-xr-will-support-piel-watch-and-fitbit-air-control/))
 - **2026-08-26** — XCancel and Nitter are receiving C&D letters from XCorp ([source](https://news.ycombinator.com/item?id=49446210))
 - **2026-06-02** — Thermacell&#8217;s latest smart mosquito system is bigger and more expensive ([source](https://www.theverge.com/tech/941146/liv-2-dot-0-smart-mosquito-repellent-system-thermacell))

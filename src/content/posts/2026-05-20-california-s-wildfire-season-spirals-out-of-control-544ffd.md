@@ -1,16 +1,17 @@
 ---
 title: "California's Wildfire Season Spirals Out of Control"
 date: 2026-05-20T04:03:30.147Z
-modified_date: 2026-10-31T07:52:58.889Z
+modified_date: 2026-12-22T18:39:37.161Z
 tags: ["California","Wildfires","Climate Change"]
 hero_image: "/hero/2026-05-20-california-s-wildfire-season-spirals-out-of-control-544ffd.jpg"
 hero_image_credit_name: "Jure Širić"
 hero_image_credit_url: "https://www.pexels.com/@juresiric"
 visual_keyword: "wildfire"
 description: "California's wildfire season is off to a devastating start, with major fires threatening homes and ecologically sensitive areas following a hot, dry winter."
-sources_count: 12
+sources_count: 13
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -62,6 +63,7 @@ California's wildfire season is a serious issue that requires immediate attentio
 
 ## Updates
 
+- **2026-12-22** — Workplaces Are Cracking Down on Jerks Who Hog the EV Chargers ([source](https://www.wired.com/story/workplaces-are-cracking-down-on-jerks-who-hog-the-ev-chargers/))
 - **2026-10-31** — Pile-ins, payouts, and pacing pressure: the investors behind the VCs open up ([source](https://techcrunch.com/2026/10/30/pile-ins-payouts-and-pacing-pressure-the-investors-behind-the-vcs-open-up/))
 - **2026-09-20** — AI and the Destruction of the Creative Commons ([source](https://www.chesterwisniewski.com/post/2026-09-13-ai-is-destroying-the-creative-commons/))
 - **2026-09-09** — macOS 27 RC now available, here’s how to install it ([source](https://9to5mac.com/2026/09/09/macos-27-rc-now-available-heres-how-to-install-it/))

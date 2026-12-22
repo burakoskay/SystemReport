@@ -1,18 +1,20 @@
 ---
 title: "Gaming's Double Shift: Mobile Ports, Legacy Revivals"
 date: 2026-10-13T08:58:04.208Z
+modified_date: 2026-12-22T18:39:47.467Z
 tags: ["gaming","industry","ai","journalism","mobile"]
 hero_image: "/hero/2026-10-13-gaming-s-double-shift-mobile-ports-legacy-revivals-400908.jpg"
 hero_image_credit_name: "Jonas  Svidras"
 hero_image_credit_url: "https://www.pexels.com/@jonas-svidras"
 visual_keyword: "a hand holding a smartphone displaying a galaxy background"
 description: "iOS No Man's Sky, PC P.T., Polygon layoffs, and an AI bot hijacking Hacker News—what the moves mean for developers and readers."
-sources_count: 6
-author: "sam-whitfield"
+sources_count: 7
 audio_path: "/audio/2026-10-13-gaming-s-double-shift-mobile-ports-legacy-revivals-400908.mp3"
 audio_bytes: 596472
+author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Mobile Universe: No Man's Sky on iPhone and iPad
 
@@ -53,3 +55,7 @@ The episode highlights a new attack surface for community‑driven news aggregat
 ## What to Watch
 
 The iOS *No Man’s Sky* launch will reveal whether massive procedural worlds can thrive on mobile hardware. The PC *P.T.* port will test how legacy demos survive when officially released. Polygon’s editorial vacuum will force readers to seek alternative deep‑dive sources, while Valnet’s handling of the site will become a case study in scaling niche journalism. Finally, the Vertigo experiment suggests that AI‑driven submission bots could start shaping front‑page news on Hacker News and similar platforms. Track the next round of submissions from Vertigo’s subdomain and watch for any policy changes from the Hacker News moderators.
+
+## Updates
+
+- **2026-12-22** — The USAID Files Are Turning Into a Debacle for the Trump Administration ([source](https://www.wired.com/story/the-usaid-files-are-turning-into-a-debacle-for-the-trump-administration/))

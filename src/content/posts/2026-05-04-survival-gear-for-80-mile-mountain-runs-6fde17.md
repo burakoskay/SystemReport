@@ -1,19 +1,20 @@
 ---
 title: "Survival Gear for 80-Mile Mountain Runs"
 date: 2026-05-04T14:15:18.305Z
-modified_date: 2026-12-17T20:16:22.524Z
+modified_date: 2026-12-22T18:40:18.483Z
 tags: ["endurance sports","environmental sustainability","human interaction"]
 hero_image: "/hero/2026-05-04-survival-gear-for-80-mile-mountain-runs-6fde17.jpg"
 hero_image_credit_name: "VANNGO Ng"
 hero_image_credit_url: "https://www.pexels.com/@vanngo-ng-105653827"
 visual_keyword: "mountain run"
 description: "A 10-lb pack for running 80 miles across mountains. Essential gear for survival."
-sources_count: 22
+sources_count: 23
 audio_path: "/audio/2026-05-04-survival-gear-for-80-mile-mountain-runs-6fde17.mp3"
 audio_bytes: 576201
 author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -89,6 +90,7 @@ For example, advances in technology could lead to new and innovative products fo
 
 ## Updates
 
+- **2026-12-22** — Steam’s Winter Sale is a great chance to grab some of our favorite games of 2026 ([source](https://www.theverge.com/gadgets/1060604/steam-winter-sale-2026-pc-game-deals-shark-chillpill-fan-sale))
 - **2026-12-17** — Deals: All-time lows hit Google Fitbit Air and Fitbit Edge, Belkin 25W Pixel/Galaxy UltraCharge Dock $43, new Kindle, more ([source](https://9to5google.com/2026/12/17/deals-google-fitbit-air-fitbit-edge-belkin-dock-kindle/))
 - **2026-11-30** — The best Cyber Monday Apple deals on watches, iPads, and other gear ([source](https://www.theverge.com/gadgets/1046473/apple-cyber-monday-deals-2026))
 - **2026-11-27** — Nothing’s ANC-equipped earbuds are on sale for less than $20 for Black Friday ([source](https://www.theverge.com/gadgets/1041717/nothing-cmf-buds-2a-earbuds-black-friday-2026-deal-sale))

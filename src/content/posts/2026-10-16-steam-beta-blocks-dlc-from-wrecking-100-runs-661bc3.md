@@ -1,18 +1,20 @@
 ---
 title: "Steam beta blocks DLC from wrecking 100% runs"
 date: 2026-10-16T22:28:47.704Z
+modified_date: 2026-12-22T18:42:13.979Z
 tags: ["steam","gaming","legislation","voice"]
 hero_image: "/hero/2026-10-16-steam-beta-blocks-dlc-from-wrecking-100-runs-661bc3.jpg"
 hero_image_credit_name: "Yan Krukau"
 hero_image_credit_url: "https://www.pexels.com/@yankrukov"
 visual_keyword: "steam achievement badge overlay on game screen"
 description: "Steam rolls out Achievement Sets to protect perfect game records, a New York lawmaker pushes FTC rules for game ownership, and a forgotten intern’s work still powers the platform."
-sources_count: 6
-author: "sam-whitfield"
+sources_count: 7
 audio_path: "/audio/2026-10-16-steam-beta-blocks-dlc-from-wrecking-100-runs-661bc3.mp3"
 audio_bytes: 549870
+author: "sam-whitfield"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Steam's Achievement Sets beta aims to lock 100% runs
 Steam launched Achievement Sets in beta on Monday. The feature groups all achievements for a title into a single set that ignores post‑launch DLC. Players who finally hit a perfect run no longer see their record erased when a new expansion adds extra trophies.
@@ -38,3 +40,7 @@ While the app does not claim to be 100 % accurate, early testers say it reduce
 
 ## What to watch
 Steam will expand Achievement Sets beyond the beta in the coming months, and Valve may reveal pricing or API details for developers. Keep an eye on the FTC’s response to Torres’ bill; a ruling could reshape digital‑rights contracts across the industry. Finally, watch community adoption of GG Translator as toxicity‑reduction tools gain traction in competitive scenes. The next patch, regulation, or update could shift how gamers earn achievements, retain ownership, and communicate on‑line.
+
+## Updates
+
+- **2026-12-22** — Ozlo Sleepbuds 2 review: Possibly the most comfortable way to wear headphones at night ([source](https://www.engadget.com/2353180/ozlo-sleepbuds-2-review/))

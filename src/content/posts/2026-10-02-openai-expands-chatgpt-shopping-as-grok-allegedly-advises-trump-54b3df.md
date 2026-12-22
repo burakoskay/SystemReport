@@ -1,18 +1,20 @@
 ---
 title: "OpenAI expands ChatGPT shopping as Grok allegedly advises Trump"
 date: 2026-10-02T10:18:18.081Z
+modified_date: 2026-12-22T18:41:32.479Z
 tags: ["ai","chatgpt","grok","audible","technews"]
 hero_image: "/hero/2026-10-02-openai-expands-chatgpt-shopping-as-grok-allegedly-advises-trump-54b3df.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "AI chatbot interface with political map overlay"
 description: "OpenAI adds virtual try‑on to ChatGPT, while Musk's Grok is tied to a reported Trump request on a Venezuelan invasion; staff firings and Audible's AI stories add to the turbulence."
-sources_count: 11
-author: "maya-chen"
+sources_count: 12
 audio_path: "/audio/2026-10-02-openai-expands-chatgpt-shopping-as-grok-allegedly-advises-trump-54b3df.mp3"
 audio_bytes: 578918
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 President Donald Trump reportedly asked Musk's AI chatbot Grok for an opinion before a planned invasion of Venezuela that would capture President Nicolás Maduro. The claim surfaced in a TechCrunch report and raises immediate concerns about AI influence on high‑stakes geopolitics.
 
@@ -63,3 +65,7 @@ If the format scales, it could open a new revenue stream for audiobooks and podc
 ## What to watch next
 
 Watch for official statements from the White House or the State Department confirming or denying Trump’s consultation with Grok. Track OpenAI’s response to the employee firings and any policy adjustments around internal disclosures. Monitor user adoption metrics for ChatGPT’s virtual try‑on and Audible’s interactive stories, as both services hinge on seamless AI performance. Finally, follow research on Opus 5.5’s lexical bias to see if future versions diversify their word choice.
+
+## Updates
+
+- **2026-12-22** — Congress just made it a lot harder for Trump to keep his trade truce with China ([source](https://arstechnica.com/tech-policy/2026/12/congress-just-made-it-a-lot-harder-for-trump-to-keep-his-trade-truce-with-china/))

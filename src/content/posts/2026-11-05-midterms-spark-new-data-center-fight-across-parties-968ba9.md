@@ -1,19 +1,20 @@
 ---
 title: "Midterms Spark New Data Center Fight Across Parties"
 date: 2026-11-05T02:02:06.225Z
-modified_date: 2026-11-18T18:37:34.409Z
+modified_date: 2026-12-22T18:41:21.945Z
 tags: ["data-centers","politics","ai","space","super-pac"]
 hero_image: "/hero/2026-11-05-midterms-spark-new-data-center-fight-across-parties-968ba9.jpg"
 hero_image_credit_name: "Pixabay"
 hero_image_credit_url: "https://www.pexels.com/@pixabay"
 visual_keyword: "satellite data center array over Earth at dusk"
 description: "Democrats' wins in AI hotspots and a bipartisan backlash reshape the data center debate, while space‑based options and a $100 million AI Super PAC add new twists."
-sources_count: 4
+sources_count: 5
 audio_path: "/audio/2026-11-05-midterms-spark-new-data-center-fight-across-parties-968ba9.mp3"
 audio_bytes: 585395
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 Democrats captured key AI‑infrastructure districts in Tuesday’s midterms, and data‑center opposition rippled across party lines.
@@ -54,4 +55,5 @@ The next battleground will be state‑level utility commissions as they decide w
 
 ## Updates
 
+- **2026-12-22** — The danger in Surprise ([source](https://www.theverge.com/policy/1060194/surprise-arizona-ice-detention-center-warehouse))
 - **2026-11-18** — Fitbit Edge after 30 days: Life in the middle lane [Video] ([source](https://9to5google.com/2026/11/18/fitbit-edge-after-30-days-life-in-the-middle-lane-video/))
