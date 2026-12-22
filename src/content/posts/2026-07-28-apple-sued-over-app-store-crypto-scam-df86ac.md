@@ -1,19 +1,20 @@
 ---
 title: "Apple Sued Over App Store Crypto Scam"
 date: 2026-07-28T08:28:40.935Z
-modified_date: 2026-11-22T04:36:17.492Z
+modified_date: 2026-12-22T03:02:02.598Z
 tags: ["Apple","App Store","Crypto Scam","Lawsuit","Tech Industry"]
 hero_image: "/hero/2026-07-28-apple-sued-over-app-store-crypto-scam-df86ac.jpg"
 hero_image_credit_name: "Athena Sandrini"
 hero_image_credit_url: "https://www.pexels.com/@athena"
 visual_keyword: "Apple logo with a red X marked through it"
 description: "Three users sue Apple for $1.8M in losses due to a fraudulent crypto wallet on the App Store"
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-07-28-apple-sued-over-app-store-crypto-scam-df86ac.mp3"
 audio_bytes: 573067
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -50,6 +51,7 @@ Source material does not provide information about the filing date of the lawsui
 
 ## Updates
 
+- **2026-12-22** — Nvidia scandal propels Congress to crack down on chip exports ([source](https://www.theverge.com/policy/1060680/congress-chip-export-controls-nvidia))
 - **2026-11-22** — Verification files for the Lean proof of the Riemann Hypothesis ([source](https://math.mit.edu/~drew/grh/))
 - **2026-09-29** — The midrange Dell XPS 13 is the one you actually want ([source](https://www.engadget.com/2271030/the-midrange-dell-xps-13-is-the-one-you-actually-want/))
 - **2026-09-11** — The Trump Alien ‘Disclosure Speech’ Rumors Are Reaching a Fever Pitch ([source](https://www.wired.com/story/the-trump-alien-disclosure-speech-rumors-are-reaching-a-fever-pitch/))

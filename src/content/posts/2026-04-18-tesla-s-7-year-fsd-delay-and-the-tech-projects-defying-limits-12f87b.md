@@ -1,16 +1,17 @@
 ---
 title: "Tesla’s 7-Year FSD Delay and the Tech Projects Defying Limits"
 date: 2026-04-18T12:46:34.988Z
-modified_date: 2026-12-04T07:06:24.368Z
+modified_date: 2026-12-22T03:00:33.126Z
 tags: ["interval-arithmetic","privacy-security","virtualization","ai-timelines","hardware-design"]
 hero_image: "/hero/2026-04-18-tesla-s-7-year-fsd-delay-and-the-tech-projects-defying-limits-12f87b.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "disjoint-interval-division"
 description: "From disjoint interval arithmetic to privacy-locked MacBooks, engineers push boundaries while giants lag."
-sources_count: 26
+sources_count: 27
 author: "maya-chen"
 ---
+
 
 
 
@@ -48,6 +49,7 @@ ESA's 2018 study revealed all 12 moonwalkers suffered "lunar hay fever" from dus
 
 ## Updates
 
+- **2026-12-22** — WhatsApp is testing a new way to alert you about incoming messages and calls ([source](https://9to5mac.com/2026/12/21/whatsapp-is-testing-a-new-way-to-alert-you-about-incoming-messages-and-calls/))
 - **2026-12-04** — I quit big tech to build with AI ([source](https://drawsolve.com/blog/building-with-ai))
 - **2026-11-22** — Attention Pixel 9 and 10 owners: is it actually worth upgrading to the Pixel 11? ([source](https://www.engadget.com/2319300/pixel-11-is-it-worth-upgrading-from-9-10/))
 - **2026-10-26** — This AI Radio Host Speaks Spanish and Backs Immigrants. It’s Winning Over Listeners ([source](https://www.wired.com/story/this-ai-radio-hosts-speaks-spanish-and-backs-immigrants-its-winning-over-listeners/))

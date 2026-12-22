@@ -1,16 +1,17 @@
 ---
 title: "Venmo on Google Play"
 date: 2026-08-10T12:56:53.718Z
-modified_date: 2026-12-18T14:37:23.737Z
+modified_date: 2026-12-22T03:00:23.244Z
 tags: ["digital payments","google play","venmo"]
 hero_image: "/hero/2026-08-10-venmo-on-google-play-a21969.jpg"
 hero_image_credit_name: "Ivan S"
 hero_image_credit_url: "https://www.pexels.com/@ivan-s"
 visual_keyword: "mobile payment screen"
 description: "Google Play now accepts Venmo payments, expanding user options for in-app purchases."
-sources_count: 5
+sources_count: 6
 author: "david-okafor"
 ---
+
 
 
 
@@ -42,6 +43,7 @@ Moving forward, it will be interesting to observe how the integration of Venmo w
 
 ## Updates
 
+- **2026-12-22** — Deals: Pixel 11 Pro XL up to $518 off, Fitbit Air, Echo Time $100 off, Legion Go S, more ([source](https://9to5google.com/2026/12/21/deals-pixel-11-pro-fitbit-air-echo-time-legion-go-s/))
 - **2026-12-18** — A Fusion Company Put Its Power Plant Design Through Peer Review ([source](https://www.wired.com/story/fusion-startup-xcimer-energy-uses-lasers-to-create-power/))
 - **2026-11-22** — Want more control over your YouTube homepage? Try using custom feeds ([source](https://www.engadget.com/2319492/try-using-youtube-custom-feeds-control-homepage/))
 - **2026-09-13** — Why do routers have so many antennas? ([source](https://www.engadget.com/2251223/why-routers-have-many-antennas/))

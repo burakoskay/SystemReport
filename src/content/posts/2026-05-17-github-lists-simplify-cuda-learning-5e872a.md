@@ -1,16 +1,17 @@
 ---
 title: "GitHub lists simplify CUDA learning"
 date: 2026-05-17T23:00:27.010Z
-modified_date: 2026-12-11T01:04:03.805Z
+modified_date: 2026-12-22T03:02:32.516Z
 tags: ["cuda","gpgpu","opensource","mlops","deep-learning"]
 hero_image: "/hero/2026-05-17-github-lists-simplify-cuda-learning-5e872a.jpg"
 hero_image_credit_name: "Rashed Paykary"
 hero_image_credit_url: "https://www.pexels.com/@peaky"
 visual_keyword: "developer coding on a GPU terminal with code snippets displayed"
 description: "New GitHub lists, Triton‑based PyTorch layers, and dynamic GPU sharing runtimes are making GPU development faster and more accessible."
-sources_count: 13
+sources_count: 14
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -62,6 +63,7 @@ The next few months will reveal whether these tools gain traction beyond their i
 
 ## Updates
 
+- **2026-12-22** — More Xbox Elite 3 controller leaks reveal customizable faceplates ([source](https://www.theverge.com/tech/1060167/microsoft-xbox-elite-3-controller-gamepad-leak-customizable-faceplate))
 - **2026-12-11** — Does YC still accept non-AI startups since most of the hype is all about AI? ([source](https://news.ycombinator.com/item?id=50840177))
 - **2026-11-01** — HomePod Mini 2 first look: Three things I love and one disappointment ([source](https://www.theverge.com/tech/1024108/homepod-mini-2-hands-on-siri-smart-home-mac-speaker))
 - **2026-10-30** — Pope Leo calls for the disarmament of AI: ‘Machines are tools, not persons’ ([source](https://www.theverge.com/ai-artificial-intelligence/1023188/pope-leo-disarm-ai))

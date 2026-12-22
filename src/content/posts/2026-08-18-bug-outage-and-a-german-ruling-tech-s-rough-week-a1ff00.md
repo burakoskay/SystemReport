@@ -1,15 +1,17 @@
 ---
 title: "Bug, Outage, and a German Ruling: Tech’s Rough Week"
 date: 2026-08-18T03:12:52.374Z
+modified_date: 2026-12-22T03:02:12.596Z
 tags: ["tech","bugs","regulation","iot"]
 hero_image: "/hero/2026-08-18-bug-outage-and-a-german-ruling-tech-s-rough-week-a1ff00.jpg"
 hero_image_credit_name: "Christina Morillo"
 hero_image_credit_url: "https://www.pexels.com/@divinetechygirl"
 visual_keyword: "engineer troubleshooting a server rack with frustrated users nearby"
 description: "Feedly, Petlibro, and Apple face bugs, outages, and regulator pushback, highlighting the gap between hype and reliability."
-sources_count: 5
+sources_count: 6
 author: "ryan-tanaka"
 ---
+
 
 ## Feedly’s weeklong slowdown: a bug, not AI ambition
 
@@ -48,3 +50,7 @@ Historically, similar gaps have emerged. The early 2010s saw cloud‑based produ
 Readers should track three developments over the next quarter. First, Feedly’s post‑bug roadmap—particularly whether the company adds redundancy or rolls back AI features—will signal how seriously it treats reliability. Second, Petlibro’s next firmware release will reveal whether the offline timer receives a verifiable fix or if the company shifts to a cloud‑only model. Finally, Apple’s compliance timeline across EU markets will indicate whether the German ruling becomes a template for broader antitrust action.
 
 Monitoring these moves will show whether tech firms can reconcile ambitious roadmaps with the gritty reality of engineering constraints, or whether user trust will continue to erode in favor of more dependable alternatives.
+
+## Updates
+
+- **2026-12-22** — Linux 7.4 launches with HDMI 2.1 support for AMD graphics cards ([source](https://www.theverge.com/tech/1060564/linux-7-4-amd-hdmi-2-1))

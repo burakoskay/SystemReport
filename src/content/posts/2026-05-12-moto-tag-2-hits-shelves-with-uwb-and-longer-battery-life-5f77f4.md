@@ -1,19 +1,20 @@
 ---
 title: "Moto Tag 2 Hits Shelves with UWB and Longer Battery Life"
 date: 2026-05-12T14:37:14.186Z
-modified_date: 2026-11-26T20:50:34.416Z
+modified_date: 2026-12-22T03:01:32.596Z
 tags: ["Motorola","Moto Tag 2","UWB","Android Find Hub"]
 hero_image: "/hero/2026-05-12-moto-tag-2-hits-shelves-with-uwb-and-longer-battery-life-5f77f4.jpg"
 hero_image_credit_name: "Karl Gerber"
 hero_image_credit_url: "https://www.pexels.com/@grunzibaer"
 visual_keyword: "Moto Tag 2"
 description: "Motorola's Moto Tag 2 is now available with UWB support in Android Find Hub and improved battery life. The device helps users locate their belongings."
-sources_count: 13
+sources_count: 14
 audio_path: "/audio/2026-05-12-moto-tag-2-hits-shelves-with-uwb-and-longer-battery-life-5f77f4.mp3"
 audio_bytes: 617579
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -88,6 +89,7 @@ The Moto Tag 2's impact on the market will also be worth watching. The device's 
 
 ## Updates
 
+- **2026-12-22** — Why the difference between Ethernet cable types and categories matter ([source](https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/))
 - **2026-11-26** — Android app developers will soon have to share their address publicly ([source](https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu))
 - **2026-11-09** — Why your USB device isn't showing up on your MacBook and how you can fix it ([source](https://www.engadget.com/2309279/why-usb-device-not-showing-up-macbook-fixes/))
 - **2026-10-29** — ‘You Are Done’: The letter sent to King by the F.B.I (2014) ([source](https://www.nytimes.com/2014/11/16/magazine/what-an-uncensored-letter-to-mlk-reveals.html))

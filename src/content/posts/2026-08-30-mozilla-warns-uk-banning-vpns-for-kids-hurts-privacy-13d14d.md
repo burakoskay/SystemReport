@@ -1,16 +1,17 @@
 ---
 title: "Mozilla warns UK: Banning VPNs for kids hurts privacy"
 date: 2026-08-30T14:41:28.292Z
-modified_date: 2026-11-03T02:00:09.226Z
+modified_date: 2026-12-22T03:02:22.571Z
 tags: ["privacy","vpn","uk-regulation","security"]
 hero_image: "/hero/2026-08-30-mozilla-warns-uk-banning-vpns-for-kids-hurts-privacy-13d14d.jpg"
 hero_image_credit_name: "Stefan Coders"
 hero_image_credit_url: "https://www.pexels.com/@stefan-coders-1019774"
 visual_keyword: "person using a VPN on a laptop with UK flag overlay"
 description: "Mozilla’s submission to the UK’s digital‑safety consultation argues that age‑gating VPNs undermines security and privacy for all users."
-sources_count: 10
+sources_count: 11
 author: "ryan-tanaka"
 ---
+
 
 
 ## Mozilla pushes back on UK age‑gating plan
@@ -43,4 +44,5 @@ The next round of the UK consultation is slated for early 2027. Stakeholders w
 
 ## Updates
 
+- **2026-12-22** — Coinbase customers’ identity verification data was exposed in a data breach ([source](https://www.theverge.com/tech/1060239/coinbase-data-breach-au10tix))
 - **2026-11-03** — Sneaking into the auditorium for the Windows 2000 launch rehearsal ([source](https://devblogs.microsoft.com/oldnewthing/20261102-00/?p=112818/))

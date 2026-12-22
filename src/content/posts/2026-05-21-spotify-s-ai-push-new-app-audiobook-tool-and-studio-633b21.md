@@ -1,16 +1,17 @@
 ---
 title: "Spotify's AI Push: New App, Audiobook Tool, and Studio"
 date: 2026-05-21T20:04:13.335Z
-modified_date: 2026-12-09T14:10:50.500Z
+modified_date: 2026-12-22T03:00:13.370Z
 tags: ["Spotify","AI","Music Streaming"]
 hero_image: "/hero/2026-05-21-spotify-s-ai-push-new-app-audiobook-tool-and-studio-633b21.jpg"
 hero_image_credit_name: "AS Photography"
 hero_image_credit_url: "https://www.pexels.com/@asphotography"
 visual_keyword: "Spotify"
 description: "Spotify launches a new desktop app, an ElevenLabs-powered audiobook creation tool, and an experimental 'Studio' app that generates podcasts using user data."
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -74,6 +75,7 @@ In conclusion, Spotify's AI push is a significant development in the music strea
 
 ## Updates
 
+- **2026-12-22** — Monday’s Android app deals and freebies: NARUTO, Harvest Moon, Dune, Reigns, more ([source](https://9to5toys.com/2026/12/21/holiday-highlight-google-play-deals/))
 - **2026-12-09** — Today’s Android app deals and freebies: Grand Theft Auto Vice City, Drinking Game, more ([source](https://9to5toys.com/2026/12/08/today-google-play-deals-grand-theft-auto-vice/))
 - **2026-09-26** — Engadget review recap: Apple devices, Sonos' return and more ([source](https://www.engadget.com/2269326/engadget-review-recap-apple-devices-sonos-return-and-more/))
 - **2026-09-06** — The Fairphone 6 Plus is the midrange phone we desperately needed ([source](https://www.theverge.com/tech/990436/fairphone-6-plus-review))

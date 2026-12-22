@@ -1,16 +1,17 @@
 ---
 title: "France Targets Encrypted Messaging, Global Security Patches"
 date: 2026-05-10T03:46:43.377Z
-modified_date: 2026-11-24T11:58:23.429Z
+modified_date: 2026-12-22T02:59:03.986Z
 tags: ["encryption","security","France"]
 hero_image: "/hero/2026-05-10-france-targets-encrypted-messaging-global-security-patches-ff160b.jpg"
 hero_image_credit_name: "Christina & Peter"
 hero_image_credit_url: "https://www.pexels.com/@christina99999"
 visual_keyword: "lock"
 description: "France moves to break encrypted messaging, while tech giants release security patches for major vulnerabilities."
-sources_count: 14
+sources_count: 15
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -105,6 +106,7 @@ The next step in the French government's push for backdoors in encrypted messagi
 
 ## Updates
 
+- **2026-12-22** — Congress Just Took the AI Chip War Against China Into Its Own Hands ([source](https://www.wired.com/story/congress-just-took-the-ai-chip-war-against-china-into-its-own-hands/))
 - **2026-11-24** — Huang's Return Is the Biggest National Security Scandal in U.S. History ([source](https://foreignpolicy.com/2026/11/23/jensen-huang-nvidia-return-ceo-national-security-scandal/))
 - **2026-11-18** — Nvidia says it does not intend to reinstate Jensen Huang as CEO ([source](https://www.theverge.com/report/1035465/nvidia-says-it-will-not-reinstate-jensen-huang-as-ceo))
 - **2026-11-06** — The iPhone Duo has more than 100,000 optimized apps, Apple says ([source](https://www.theverge.com/tech/1028813/apple-iphone-duo-optimized-apps))
