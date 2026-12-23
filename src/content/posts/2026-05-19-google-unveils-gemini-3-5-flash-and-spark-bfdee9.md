@@ -1,16 +1,17 @@
 ---
 title: "Google Unveils Gemini 3.5 Flash and Spark"
 date: 2026-05-19T18:10:45.206Z
-modified_date: 2026-12-12T09:04:39.743Z
+modified_date: 2026-12-23T00:08:20.606Z
 tags: ["Google","Gemini 3.5 Flash","Agentic AI"]
 hero_image: "/hero/2026-05-19-google-unveils-gemini-3-5-flash-and-spark-bfdee9.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "AI"
 description: "Google bets on agentic AI"
-sources_count: 18
+sources_count: 19
 author: "maya-chen"
 ---
+
 
 
 
@@ -43,6 +44,7 @@ The launch of Gemini 3.5 Flash and Spark has significant implications for variou
 
 ## Updates
 
+- **2026-12-23** — Google got Gemini back to the frontier ([source](https://blog.google/innovation-and-ai/models-and-research/google-deepmind/gemini-post-training-qa-melvin-johnson/))
 - **2026-12-12** — Google rolling out Android 17 QPR3 Beta 5.1 for Pixel [U] ([source](https://9to5google.com/2026/12/11/android-17-qpr3-beta-5-1-pixel/))
 - **2026-12-11** — Google rolling out Android 17 QPR3 Beta 5.1 for Pixel ([source](https://9to5google.com/2026/12/10/android-17-qpr3-beta-5-1-pixel/))
 - **2026-12-10** — Pixel Camera 11.3 rolling out ‘Quick access’ slider redesign, Launch mode [U] ([source](https://9to5google.com/2026/12/09/pixel-camera-11-3/))

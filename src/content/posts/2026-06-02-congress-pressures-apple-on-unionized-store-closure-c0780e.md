@@ -1,16 +1,17 @@
 ---
 title: "Congress Pressures Apple on Unionized Store Closure"
 date: 2026-06-02T10:54:30.590Z
-modified_date: 2026-11-03T22:48:19.597Z
+modified_date: 2026-12-23T00:08:30.424Z
 tags: ["Apple","Unionization","Labor Disputes"]
 hero_image: "/hero/2026-06-02-congress-pressures-apple-on-unionized-store-closure-c0780e.jpg"
 hero_image_credit_name: "Mahoney Fotos"
 hero_image_credit_url: "https://www.pexels.com/@mahoneyfotos"
 visual_keyword: "Apple Store"
 description: "Dozens of lawmakers urge Apple to reconsider closing its first Unionized US store in Maryland, citing potential retaliation against workers."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -73,6 +74,7 @@ The technical mechanics of Apple's labor practices will also be closely watched.
 
 ## Updates
 
+- **2026-12-23** — Ask HN: Are you going to stop using Claude at work? ([source](https://news.ycombinator.com/item?id=51010756))
 - **2026-11-03** — Sonos adds new Presets and prepares for the 27voice AI beta ([source](https://www.theverge.com/tech/1025903/sonos-presets-27voice-ai-early-access))
 - **2026-09-23** — YouTube will let you build your own algorithm with AI ([source](https://techcrunch.com/2026/09/23/youtube-will-let-you-build-your-own-algorithm-with-ai/))
 - **2026-09-18** — WebKit blog breaks down what’s new with Safari 27 for developers, including MCP support ([source](https://9to5mac.com/2026/09/17/webkit-blog-breaks-down-whats-new-with-safari-27-for-developers-including-mcp-support/))

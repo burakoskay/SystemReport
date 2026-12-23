@@ -1,19 +1,20 @@
 ---
 title: "Pascal’s Sponge Heat Pump Claims 20% Efficiency Boost"
 date: 2026-10-21T20:01:57.573Z
-modified_date: 2026-11-18T18:36:43.510Z
+modified_date: 2026-12-23T00:07:02.492Z
 tags: ["heat pumps","energy efficiency","startup","hvac"]
 hero_image: "/hero/2026-10-21-pascal-s-sponge-heat-pump-claims-20-efficiency-boost-114f11.jpg"
 hero_image_credit_name: "alpha innotec"
 hero_image_credit_url: "https://www.pexels.com/@alpha-innotec-936418931"
 visual_keyword: "sponge-like heat pump material inside a modern home heating system"
 description: "Pascal unveils a sponge‑based heat pump that could shave 20% off energy use, challenging a 170‑year‑old technology."
-sources_count: 12
+sources_count: 13
 audio_path: "/audio/2026-10-21-pascal-s-sponge-heat-pump-claims-20-efficiency-boost-114f11.mp3"
 audio_bytes: 573692
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 Pascal rolled out a heat‑pump prototype that swaps traditional metal fins for a porous, sponge‑like absorbent. The startup says the material lifts the system’s coefficient of performance by roughly 20%.
@@ -52,4 +53,5 @@ The heat‑pump market is at a point where a modest material breakthrough can re
 
 ## Updates
 
+- **2026-12-23** — SpaceX just seized the "holy grail" of rocketry on the mudflats of South Texas ([source](https://arstechnica.com/space/2026/12/spacex-just-seized-the-holy-grail-of-rocketry-on-the-mudflats-of-south-texas/))
 - **2026-11-18** — GTA 6 launch day: Live updates on the biggest game of the year ([source](https://www.engadget.com/2320788/gta-vi-launch-day-live-blog/))

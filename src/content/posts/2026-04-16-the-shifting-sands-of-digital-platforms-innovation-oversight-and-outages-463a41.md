@@ -1,16 +1,17 @@
 ---
 title: "The Shifting Sands of Digital Platforms"
 date: 2026-04-16T05:30:50.766Z
-modified_date: 2026-12-20T14:01:44.758Z
+modified_date: 2026-12-23T00:07:12.247Z
 tags: ["tech innovation","digital platforms","media consumption","streaming","app development"]
 hero_image: "/hero/2026-04-16-the-shifting-sands-of-digital-platforms-innovation-oversight-and-outages-463a41.jpg"
 hero_image_credit_name: "U.Lucas Dubé-Cantin"
 hero_image_credit_url: "https://www.pexels.com/@lucasdc"
 visual_keyword: "Interconnected digital world"
 description: "From frustrating live streaming failures to groundbreaking media integration and content controversies, the digital landscape is in constant flux, demanding both innovation and vigilance from tech giants."
-sources_count: 28
+sources_count: 29
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -48,6 +49,7 @@ From the seamless integration of Page Match to the unexpected disappearance of a
 
 ## Updates
 
+- **2026-12-23** — Unusual helpers: Helicopter tree trimmers and railway robots with chainsaws ([source](https://arstechnica.com/gadgets/2026/12/unusual-helpers-helicopter-tree-trimmers-and-railway-robots-with-chainsaws/))
 - **2026-12-20** — Mateo Flórez, 90-year-old inventor creating paintings with X-ray and a scalpel ([source](https://en.ara.cat/sunday/mateo-florez-the-ninety-year-old-inventor-who-has-gone-viral-with-an-x-ray-and-scalpel_130_5935510.html))
 - **2026-11-05** — AI PACs spent millions trying to shape Congress — here’s how they fared ([source](https://techcrunch.com/2026/11/04/ai-pacs-spent-millions-trying-to-shape-congress-heres-how-they-fared/))
 - **2026-10-10** — A grief-stricken road trip, The Traitors on the go and other new indie games worth checking out ([source](https://www.engadget.com/2282667/a-grief-stricken-road-trip-the-traitors-on-the-go-and-other-new-indie-games-worth-checking-out/))
