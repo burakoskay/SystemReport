@@ -1,16 +1,17 @@
 ---
 title: "Instagram Map Rollout Sparks Privacy Outcry as Meta Defends"
 date: 2026-10-06T08:48:18.722Z
-modified_date: 2026-11-26T01:29:36.160Z
+modified_date: 2026-12-23T08:12:05.599Z
 tags: ["instagram","privacy","meta","lawsuits"]
 hero_image: "/hero/2026-10-06-instagram-map-rollout-sparks-privacy-outcry-as-meta-defends-f726b3.jpg"
 hero_image_credit_name: "Marina Leonova"
 hero_image_credit_url: "https://www.pexels.com/@marina-zasorina"
 visual_keyword: "Instagram map interface showing user locations on a stylized globe"
 description: "Instagram's new map feature and read‑only Plus mode trigger user backlash and raise questions amid ongoing lawsuits over teen safety."
-sources_count: 7
+sources_count: 8
 author: "maya-chen"
 ---
+
 
 
 ## Instagram pushes map feature and read‑only Plus mode
@@ -52,6 +53,7 @@ If Meta adjusts the map or introduces clearer warnings, the change will set a pr
 
 ## Updates
 
+- **2026-12-23** — VioletOS: Smartphone operating system built on the seL4 microkernel ([source](https://tellviolet.com/))
 - **2026-11-26** — WhatsApp is finally offering scheduled messages ([source](https://www.engadget.com/2328242/whatsapp-is-finally-offering-scheduled-messages/))
 
 [^1]: [engadget.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQGd6CKcW5zloioeGdWX63OGTh8ptZfS_PwpLFEhiKnexV052R2WA2p9a1GRiBpd7NZvrn8kjwJ1l6Tbw1aLms9HJcZYoWOJsCdChLYHG-I-JjrOepUwzMQN_8itVtxuPh8o3GiA2L3yn5cZ0H4bV8SFLutXRPx7J-yQl6diVjbz-0D-mTSSraCKG9ILPJrBoMcXJCoDHOQKuFDPbA==)

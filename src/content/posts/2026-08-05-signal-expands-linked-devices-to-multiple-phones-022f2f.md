@@ -1,19 +1,20 @@
 ---
 title: "Signal Expands Linked Devices to Multiple Phones"
 date: 2026-08-05T01:57:20.782Z
-modified_date: 2026-08-13T16:52:10.366Z
+modified_date: 2026-12-23T08:12:12.148Z
 tags: ["Signal","Linked Devices","End-to-End Encryption"]
 hero_image: "/hero/2026-08-05-signal-expands-linked-devices-to-multiple-phones-022f2f.jpg"
 hero_image_credit_name: "Somnusalis Somnusalis"
 hero_image_credit_url: "https://www.pexels.com/@somnusalis"
 visual_keyword: "Signal"
 description: "Securely link multiple phones to one Signal account"
-sources_count: 2
+sources_count: 3
 audio_path: "/audio/2026-08-05-signal-expands-linked-devices-to-multiple-phones-022f2f.mp3"
 audio_bytes: 629700
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Introduction to Linked Devices
@@ -35,4 +36,5 @@ The update to Signal's linked devices feature is part of a broader trend towards
 
 ## Updates
 
+- **2026-12-23** — AI is worse for the climate than previously known ([source](https://skepticalscience.com/ai-worse-for-climate.html))
 - **2026-08-13** — The largest battery-electric plane ever made has flown for the first time ([source](https://www.engadget.com/2236248/the-largest-battery-electric-plane-ever-made-has-flown-for-the-first-time/))
