@@ -1,16 +1,17 @@
 ---
 title: "Tech Giants Face Heat"
 date: 2026-05-31T17:13:01.679Z
-modified_date: 2026-09-27T18:02:01.163Z
+modified_date: 2026-12-23T17:00:28.639Z
 tags: ["tech giants","competition","innovation"]
 hero_image: "/hero/2026-05-31-tech-giants-face-heat-975038.jpg"
 hero_image_credit_name: "Abhishek  Navlakha"
 hero_image_credit_url: "https://www.pexels.com/@navlakha"
 visual_keyword: "tech giants"
 description: "UK competition rules need update, says expert panel. Tech giants face criticism for lack of competition"
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 
 
@@ -67,4 +68,5 @@ The tech industry is facing significant challenges, from the lack of competition
 
 ## Updates
 
+- **2026-12-23** — Claude is refusing to do a ton of math now ([source](https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now))
 - **2026-09-27** — How the Smithsonian became the latest front in Trump’s culture war ([source](https://arstechnica.com/tech-policy/2026/09/how-the-smithsonian-became-the-latest-front-in-trumps-culture-war/))

@@ -1,15 +1,17 @@
 ---
 title: "AI backlash ripples from social networks to publishing and TV"
 date: 2026-10-09T22:21:53.188Z
+modified_date: 2026-12-23T17:02:00.252Z
 tags: ["ai","publishing","media","social"]
 hero_image: "/hero/2026-10-09-ai-backlash-ripples-from-social-networks-to-publishing-and-tv-50117d.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "a frustrated editor surrounded by AI-generated manuscript pages"
 description: "Orkut’s founder attacks AI content, publishers wrestle with LLMs, and TV dramatizes AI power. The tech sector faces mounting resistance."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 ## Orkut's Comeback Push Targets AI Content
 
@@ -44,3 +46,7 @@ The Netflix push reflects a trend where streaming platforms mine recent tech sca
 ## What to Watch
 
 The next few months will test whether Orkut’s anti‑algorithm stance can attract a sustainable user base. Publishers will likely see more union or employee‑led actions demanding clearer AI policies. Lawmakers may cite the "Law & Order" episode when drafting AI accountability bills. Netflix’s miniseries could spur renewed scrutiny of algorithmic trading practices. Tracking user growth on the revived Orkut, staff turnover at the publishing houses, legislative proposals on AI transparency, and viewership metrics for "The Altruists" will reveal how cultural pushback translates into concrete change.
+
+## Updates
+
+- **2026-12-23** — The Langlands Lab ([source](https://xenaproject.wordpress.com/2026/12/22/the-langlands-lab/))

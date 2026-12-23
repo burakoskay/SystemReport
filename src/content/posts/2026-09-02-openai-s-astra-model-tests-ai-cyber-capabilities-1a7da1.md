@@ -1,15 +1,17 @@
 ---
 title: "OpenAI's Astra Model Tests AI Cyber Capabilities"
 date: 2026-09-02T08:29:56.565Z
+modified_date: 2026-12-23T16:59:53.521Z
 tags: ["openai","ai security","privacy","benchmarks","voice ai"]
 hero_image: "/hero/2026-09-02-openai-s-astra-model-tests-ai-cyber-capabilities-1a7da1.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "abstract AI code intersecting with a cybersecurity shield"
 description: "OpenAI will roll out Astra, its first model with critical cyber abilities, sparking security debates as rivals push privacy‑first and benchmark‑driven AI."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 ## OpenAI rolls out Astra with "critical" cyber abilities
 OpenAI announced that Astra, its first model with what WIRED calls “critical” cyber abilities, will be released to a handful of partners this quarter. Early access gives those partners time to shore up defenses before the model is widely available.
@@ -43,3 +45,7 @@ ThunderPhone’s architecture separates a fast “storm” model from a thinking
 
 ## What to watch next
 Track OpenAI’s partner rollout schedule and any disclosed performance metrics for Astra. Monitor how security teams integrate the model into red‑team exercises and whether regulatory bodies issue guidance on AI‑driven cyber tools. Keep an eye on competing privacy‑preserving stacks like Nosia and Slate, which could attract enterprises wary of cloud‑centric risk. Finally, watch benchmark updates from Discovered Materials and real‑world adoption metrics from ThunderPhone to gauge whether AI’s expanding capabilities translate into reliable, safe products.
+
+## Updates
+
+- **2026-12-23** — Bose Lifestyle Ultra Speaker Review: Modern Makeover ([source](https://www.wired.com/review/bose-lifestyle-ultra-speaker/))

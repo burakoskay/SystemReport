@@ -1,16 +1,17 @@
 ---
 title: "European Governments Operate 3,000+ Tracking Sites With Weak"
 date: 2026-05-13T10:41:07.134Z
-modified_date: 2026-10-30T07:58:37.949Z
+modified_date: 2026-12-23T16:59:39.409Z
 tags: ["cybersecurity","encryption","privacy","uk legislation","government surveillance"]
 hero_image: "/hero/2026-05-13-european-governments-operate-3-000-tracking-sites-with-weak-6c85cd.jpg"
 hero_image_credit_name: "AI25.Studio  Studio"
 hero_image_credit_url: "https://www.pexels.com/@ai25studioai"
 visual_keyword: "dark web network with encrypted data streams and exposed vulnerabilities"
 description: "A new report reveals European governments manage over 3,000 tracking sites with 99% using weak encryption, as global experts warn against weakening end-to-end encryption in UK legislation."
-sources_count: 7
+sources_count: 8
 author: "lena-volkov"
 ---
+
 
 
 
@@ -46,6 +47,7 @@ The UK Parliament’s next scheduled review of the Online Safety Bill in July 20
 
 ## Updates
 
+- **2026-12-23** — The Internet Is Barreling Toward Cyber-Conflict ‘Hell’ ([source](https://www.wired.com/story/expired-tired-wired-clockwork-orange-internet/))
 - **2026-10-30** — A Pig, the State, and War: Porco Rosso (Kurenai No Buta) (2014) ([source](https://journal.animationstudies.org/article/id/66/))
 - **2026-09-22** — The Advisory Group on Mathematics and Artificial Intelligence ([source](https://terrytao.wordpress.com/2026/09/21/advisory-group-on-mathematics-and-artificial-intelligence/))
 - **2026-09-08** — What's going on with OpenAI and the Navier-Stokes controversy? ([source](https://www.engadget.com/2253393/whats-going-on-with-openai-and-the-navier-stokes-controversy/))

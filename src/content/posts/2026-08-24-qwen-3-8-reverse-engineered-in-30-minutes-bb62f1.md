@@ -1,15 +1,17 @@
 ---
 title: "Qwen 3.8 Reverse‑Engineered in 30 Minutes"
 date: 2026-08-24T06:44:59.914Z
+modified_date: 2026-12-23T17:00:00.478Z
 tags: ["llm","reverse-engineering","nanogpt","local-ml","performance"]
 hero_image: "/hero/2026-08-24-qwen-3-8-reverse-engineered-in-30-minutes-bb62f1.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "engineer analyzing code on multiple monitors"
 description: "A 27B Qwen model was reverse‑engineered in half an hour, while a NanoGPT speedrun on Frontier pushes training speed. The piece examines why local LLMs still lag behind cloud services."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 ## Qwen 3.8 27B Reverse‑Engineering Hits 30‑Minute Mark
 
@@ -46,3 +48,7 @@ The tension between accessibility and performance will shape the next wave of to
 ## What to Watch
 
 Track the next release of Qwen’s model family for changes in licensing and distribution. Monitor PrimeIntellect’s follow‑up experiments that may push NanoGPT training times even lower. Finally, watch for benchmark suites that compare locally quantized models against cloud APIs on latency, token quality, and context length. Those data points will reveal whether the current convenience gap narrows or widens.
+
+## Updates
+
+- **2026-12-23** — A Former Student Tricked Me for a New York Times Story About AI. He Missed the Point ([source](https://www.wired.com/story/former-student-tricked-me-for-new-york-times-story-about-ai/))
