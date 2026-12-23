@@ -1,19 +1,20 @@
 ---
 title: "Anthropic's Mythos Bolsters Firefox Cybersecurity"
 date: 2026-05-07T17:54:40.495Z
-modified_date: 2026-10-15T19:39:01.125Z
+modified_date: 2026-12-23T22:30:02.468Z
 tags: ["AI-driven cybersecurity","Anthropic's Mythos","Firefox security"]
 hero_image: "/hero/2026-05-07-anthropic-s-mythos-bolsters-firefox-cybersecurity-43bb3f.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "cybersecurity"
 description: "Anthropic's Mythos helps Mozilla security researchers find high-severity bugs in Firefox. This development showcases advancements in AI-driven cybersecurity."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-05-07-anthropic-s-mythos-bolsters-firefox-cybersecurity-43bb3f.mp3"
 audio_bytes: 629491
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -64,5 +65,6 @@ The integration of AI-driven tools like Mythos into the cybersecurity workflow h
 
 ## Updates
 
+- **2026-12-23** — Lawnchair, the Pixel Launcher for everyone, gets major update with M3E, tablet & foldable support, more ([source](https://9to5google.com/2026/12/23/lawnchair-16-launcher-update/))
 - **2026-10-15** — Friends don&#8217;t let friends feed their data to AI agents ([source](https://www.theverge.com/tech/1011938/muse-ai-data-friends-consent))
 - **2026-08-05** — I am retiring from fulltime writing (& pseudonymity) to launch Guardian Angel ([source](https://twitter.com/gwern/status/2084739205071343837))

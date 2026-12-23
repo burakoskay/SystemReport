@@ -1,19 +1,20 @@
 ---
 title: "Apple's App Store Battles Heat Up on Multiple Fronts"
 date: 2026-06-05T04:12:52.935Z
-modified_date: 2026-12-12T09:03:58.817Z
+modified_date: 2026-12-23T22:31:31.316Z
 tags: ["Apple","App Store","antitrust"]
 hero_image: "/hero/2026-06-05-apple-s-app-store-battles-heat-up-on-multiple-fronts-940e8b.jpg"
 hero_image_credit_name: "Andréa Devillier"
 hero_image_credit_url: "https://www.pexels.com/@maisonlighthouse"
 visual_keyword: "Apple"
 description: "Epic Games asks US Supreme Court to deny Apple's petition in App Store case, as Apple faces antitrust actions in the US and EU."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-06-05-apple-s-app-store-battles-heat-up-on-multiple-fronts-940e8b.mp3"
 audio_bytes: 561991
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -81,6 +82,7 @@ Additionally, the company's performance in China will be closely watched, as it 
 
 ## Updates
 
+- **2026-12-23** — Which Android streaming box is the most similar to the Apple TV 4K? ([source](https://www.engadget.com/2348551/android-streaming-box-similar-to-apple-tv-4k/))
 - **2026-12-12** — The AirPods Custom EQ is simple. Apple says that's exactly what users wanted ([source](https://www.engadget.com/2343836/apple-airpods-custom-eq-development/))
 - **2026-11-06** — Deals: M5 MacBook Air $250 off, Apple Watch Ultra $250 off, HomePod mini 2, HomeView, AirPods $100 off, more ([source](https://9to5mac.com/2026/11/06/deals-macbook-air-apple-watch-ultra-homeview-airpods/))
 - **2026-10-02** — Apple’s reportedly developing a smart home camera that doesn’t record video ([source](https://www.theverge.com/tech/1003877/apple-security-camera-no-video))

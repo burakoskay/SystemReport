@@ -1,16 +1,17 @@
 ---
 title: "Ghostty Bids Adieu to GitHub"
 date: 2026-04-28T20:21:56.046Z
-modified_date: 2026-12-17T20:15:50.136Z
+modified_date: 2026-12-23T22:30:12.332Z
 tags: ["ghostty","github","terminal emulator","tech news"]
 hero_image: "/hero/2026-04-28-ghostty-bids-adieu-to-github-ddf349.jpg"
 hero_image_credit_name: "Bibek ghosh"
 hero_image_credit_url: "https://www.pexels.com/@bibekghosh"
 visual_keyword: "terminal emulator screenshot"
 description: "Popular terminal emulator Ghostty is leaving GitHub, citing reasons yet to be disclosed. The move comes after a series of innovative features and integrations."
-sources_count: 18
+sources_count: 19
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -66,6 +67,7 @@ The terminal emulator landscape is poised for continued innovation and growth. A
 
 ## Updates
 
+- **2026-12-23** — Oppo Find N7 reportedly launches globally in early 2027 with wide Fold 8 and iPhone Duo shape ([source](https://9to5google.com/2026/12/23/oppo-find-n7-launch-date-wide-shape-report/))
 - **2026-12-17** — Nintendo’s Switch 2 Sports Resort bundle is $50 off for the holidays ([source](https://www.theverge.com/gadgets/1051710/nintendo-switch-2-sports-resort-bundle-holiday-game-sale-2026))
 - **2026-12-06** — What your old Android phone is actually worth (and where to sell it) ([source](https://www.engadget.com/2333701/android-phone-how-much-its-worth-where-to-sell/))
 - **2026-11-14** — Apple details HomeView facial recognition, repair options, and more in new support guides ([source](https://9to5mac.com/2026/11/13/apple-details-homeview-facial-recognition-repair-options-and-more-in-new-support-guides/))

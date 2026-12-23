@@ -1,16 +1,17 @@
 ---
 title: "Japan’s hay‑fever surge, Railway outage, FiveThirtyEight archive"
 date: 2026-05-20T11:11:10.367Z
-modified_date: 2026-10-23T02:58:37.638Z
+modified_date: 2026-12-23T22:30:42.015Z
 tags: ["japan","allergy","cloud","outage","archiving"]
 hero_image: "/hero/2026-05-20-japan-s-hay-fever-surge-railway-outage-fivethirtyeight-archive-fadb1c.jpg"
 hero_image_credit_name: "Francesco Albanese"
 hero_image_credit_url: "https://www.pexels.com/@francesco-albanese-2150950215"
 visual_keyword: "Japanese city under pollen haze with cloud data center"
 description: "A 1950s Japanese project fuels a hay‑fever wave, Railway’s Google Cloud outage exposes platform risk, and FiveThirtyEight secures its archive."
-sources_count: 13
+sources_count: 14
 author: "priya-raman"
 ---
+
 
 
 
@@ -67,6 +68,7 @@ Japan’s allergy crisis will likely spur policy revisions on urban forestry, wi
 
 ## Updates
 
+- **2026-12-23** — The UK Web Archive: continuing our work behind the scenes ([source](https://www.bl.uk/stories/blogs/posts/the-uk-web-archive-continuing-our-work-behind-the-scenes))
 - **2026-10-23** — Retro game emulator Delta looks great on the iPhone Duo ([source](https://9to5mac.com/2026/10/22/retro-game-emulator-delta-looks-great-on-the-iphone-duo/))
 - **2026-10-14** — Halo&#8217;s co-creator wrote a novel about AI taking over the world ([source](https://www.theverge.com/entertainment/1010433/jason-jones-ai-novel-halo-destiny))
 - **2026-10-09** — Anthropic’s AI gave Philadelphia police a fake tip about an unsolved homicide ([source](https://www.theverge.com/ai-artificial-intelligence/1009090/anthropic-fake-homicide-information-philadelphia-pd-tip))

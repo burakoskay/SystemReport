@@ -1,19 +1,20 @@
 ---
 title: "Apple Weather App Outage: Users Report Widespread Issues"
 date: 2026-04-28T17:58:50.244Z
-modified_date: 2026-12-13T01:47:18.501Z
+modified_date: 2026-12-23T22:31:11.613Z
 tags: ["apple","weather","ios","outage","app"]
 hero_image: "/hero/2026-04-28-apple-weather-app-outage-users-report-widespread-issues-25fa09.jpg"
 hero_image_credit_name: "JÉSHOOTS"
 hero_image_credit_url: "https://www.pexels.com/@jeshoots"
 visual_keyword: "iPhone user looking at a frozen Weather app screen"
 description: "Apple's Weather app is down for iOS and macOS users, with intermittent outages reported across regions."
-sources_count: 19
+sources_count: 20
 audio_path: "/audio/2026-04-28-apple-weather-app-outage-users-report-widespread-issues-25fa09.mp3"
 audio_bytes: 603160
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -62,6 +63,7 @@ What to watch: The next major iOS update, likely in September, could include a f
 
 ## Updates
 
+- **2026-12-23** — Apple Home has two new products launching next year, here’s what’s coming ([source](https://9to5mac.com/2026/12/23/apple-home-has-two-new-products-launching-next-year-heres-whats-coming/))
 - **2026-12-13** — Apple @ Work: AI is coming to Apple device management the same way it came to everything else ([source](https://9to5mac.com/2026/12/12/ai-is-coming-to-apple-device-management-the-same-way-it-came-to-everything-else/))
 - **2026-11-26** — Can you play GTA 6 from an external hard drive on PS5 or Xbox Series X/S? ([source](https://www.engadget.com/2328792/can-you-play-gta-6-from-external-hard-drive/))
 - **2026-11-09** — The disadvantages of buying tech from other countries ([source](https://www.engadget.com/2309284/disadvantages-buying-tech-from-other-countries/))

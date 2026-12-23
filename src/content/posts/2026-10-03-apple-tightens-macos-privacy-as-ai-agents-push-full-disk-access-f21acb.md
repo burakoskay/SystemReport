@@ -1,18 +1,20 @@
 ---
 title: "Apple tightens macOS privacy as AI agents push Full Disk Access"
 date: 2026-10-03T12:59:45.374Z
+modified_date: 2026-12-23T22:31:01.725Z
 tags: ["apple","privacy","ai","macos","ios"]
 hero_image: "/hero/2026-10-03-apple-tightens-macos-privacy-as-ai-agents-push-full-disk-access-f21acb.jpg"
 hero_image_credit_name: "Guilherme  Pedrosa"
 hero_image_credit_url: "https://www.pexels.com/@guilherme-pedrosa-2156844062"
 visual_keyword: "macOS privacy settings screen with Full Disk Access toggle"
 description: "Apple updates macOS permissions to curb AI agents' Full Disk Access requests, while Siri gets a notable AI upgrade and HomeOS looms on the horizon."
-sources_count: 7
-author: "ryan-tanaka"
+sources_count: 8
 audio_path: "/audio/2026-10-03-apple-tightens-macos-privacy-as-ai-agents-push-full-disk-access-f21acb.mp3"
 audio_bytes: 565543
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Apple clamps down on AI agents with Full Disk Access changes
 Apple is overhauling macOS’s Full Disk Access controls to stop AI agents from sweeping user data. The move follows a surge in third‑party tools asking for "extraordinary" permission to read every file on a Mac.
@@ -50,3 +52,7 @@ The success of Siri’s local processing in iOS 27 will also be a barometer for 
 Finally, developers will watch how Pass Designer integrates with Apple’s broader developer portal. Adoption rates could indicate whether the self‑service model satisfies the needs of smaller creators without opening new privacy loopholes.
 
 Stakeholders across the privacy, AI, and hardware arenas will gauge Apple’s ability to balance convenience with control. The October announcements will likely set the tone for the company’s next year of product and policy decisions.
+
+## Updates
+
+- **2026-12-23** — Apple details age assurance requirements for California, Alabama rollout paused ([source](https://9to5mac.com/2026/12/23/apple-details-age-assurance-requirements-for-california-alabama-rollout-paused/))

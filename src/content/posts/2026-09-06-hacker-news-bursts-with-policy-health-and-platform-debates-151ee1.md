@@ -1,19 +1,20 @@
 ---
 title: "Hacker News bursts with policy, health, and platform debates"
 date: 2026-09-06T16:47:00.979Z
-modified_date: 2026-11-07T16:02:09.974Z
+modified_date: 2026-12-23T22:29:22.826Z
 tags: ["hackernews","techpolicy","onlineculture","licensing","privacy"]
 hero_image: "/hero/2026-09-06-hacker-news-bursts-with-policy-health-and-platform-debates-151ee1.jpg"
 hero_image_credit_name: "Lisa Fotios"
 hero_image_credit_url: "https://www.pexels.com/@fotios-photos"
 visual_keyword: "Hacker News front page with discussion threads"
 description: "Recent Hacker News threads on open IP, doomscrolling, water rights, and Chrome policy reveal where the tech community's focus lies."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-09-06-hacker-news-bursts-with-policy-health-and-platform-debates-151ee1.mp3"
 audio_bytes: 702634
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 A flurry of high‑scoring posts on Hacker News this week put legal risk, mental‑health fallout, and browser policy under the microscope. The community’s reaction signals where engineers and founders see real pressure points.
@@ -50,4 +51,5 @@ Engineers and investors should monitor three emerging signals. First, any follow
 
 ## Updates
 
+- **2026-12-23** — SpaceX says it deliberately slowed Starlink in Ukraine ‘to prevent misuse’ ([source](https://www.theverge.com/news/1062395/spacex-starlink-ukraine-slowdown))
 - **2026-11-07** — The Fridge-Hacking Spree Is an Internet-of-Things Wake-Up Call ([source](https://www.wired.com/story/kernel-panic-refrigeration-hacks-internet-of-things/))
