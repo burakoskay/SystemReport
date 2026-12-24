@@ -1,19 +1,20 @@
 ---
 title: "Apple Wallet's Digital ID Expands to Age Verification"
 date: 2026-04-27T03:36:39.716Z
-modified_date: 2026-12-24T19:46:11.534Z
+modified_date: 2026-12-24T23:52:23.716Z
 tags: ["Apple","Digital ID","Financial Inclusion"]
 hero_image: "/hero/2026-04-27-apple-wallet-s-digital-id-expands-to-age-verification-4f5733.jpg"
 hero_image_credit_name: "Emil Kalibradov"
 hero_image_credit_url: "https://www.pexels.com/@emil-kalibradov-3013808"
 visual_keyword: "Apple Wallet"
 description: "Apple Wallet's Digital ID feature now supports age verification on iPhone, expanding its use beyond identification."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-04-27-apple-wallet-s-digital-id-expands-to-age-verification-4f5733.mp3"
 audio_bytes: 608802
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -81,6 +82,7 @@ In conclusion, the expansion of Apple's Digital ID feature to include age verifi
 
 ## Updates
 
+- **2026-12-24** — These affordable Matter smart plugs are the Apple Home accessory I keep buying ([source](https://9to5mac.com/2026/12/24/these-affordable-matter-smart-plugs-are-the-apple-home-accessory-i-keep-buying/))
 - **2026-12-24** — Aqara’s feature-rich smart thermostat is 25 percent off for today only ([source](https://www.theverge.com/gadgets/1062381/aqara-thermostat-hub-w200-lego-plum-blossom-deal-sale))
 - **2026-12-17** — My AI Agents Are Starting to Anticipate My Needs, and I’m Scared ([source](https://www.wired.com/story/my-ai-agents-are-anticipating-my-needs-help/))
 - **2026-10-20** — Otter.ai raises $320 million from General Catalyst’s growth fund for its meeting tool ([source](https://techcrunch.com/2026/10/20/otter-ai-raises-320-million-from-general-catalysts-growth-fund-for-its-meeting-tool/))
