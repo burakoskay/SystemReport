@@ -1,16 +1,18 @@
 ---
 title: "Bezos, Airbnb, Jamf: Tax, Hotels, AI Leadership"
 date: 2026-05-20T18:29:07.065Z
-modified_date: 2026-12-15T21:08:24.297Z
+modified_date: 2026-12-24T19:46:32.458Z
 tags: ["taxes","airbnb","jamf","ai","leadership"]
 hero_image: "/hero/2026-05-20-bezos-airbnb-jamf-tax-hotels-ai-leadership-b3c8a0.jpg"
 hero_image_credit_name: "Harun  UZ"
 hero_image_credit_url: "https://www.pexels.com/@harunuzphotography"
 visual_keyword: "modern cityscape with hotel and AI symbols"
 description: "Bezos critiques middle‑class taxes, Airbnb adds hotels and grocery delivery, and Jamf appoints its first female CEO to steer an AI push."
-sources_count: 17
+sources_count: 19
 author: "maya-chen"
 ---
+
+
 
 
 
@@ -57,6 +59,8 @@ Jamf's AI focus puts it in direct competition with larger device‑management ve
 
 ## Updates
 
+- **2026-12-24** — An Arm Hackintosh with a Metal driver for AMD RDNA3 GPUs ([source](https://www.jeffgeerling.com/blog/2026/thelio-astra-hackintosh-with-amd-gpu/))
+- **2026-12-24** — Smart glasses backlash continues, with ban ahead of Apple Glasses launch ([source](https://9to5mac.com/2026/12/24/smart-glasses-backlash-continues-with-ban-ahead-of-apple-glasses-launch/))
 - **2026-12-15** — Apple Home gets upgraded in two ways with iOS 27.3 ([source](https://9to5mac.com/2026/12/15/apple-home-gets-upgraded-in-two-ways-with-ios-27-3/))
 - **2026-11-06** — iOS 27.2 adds Apple Photos invisible watermark feature, here’s how it works ([source](https://9to5mac.com/2026/11/06/ios-27-2-adds-apple-photos-invisible-watermark-feature-heres-how-it-works/))
 - **2026-10-21** — iPhone Duo will add Reachability feature ‘later this year’ ([source](https://9to5mac.com/2026/10/21/iphone-duo-will-add-reachability-feature-later-this-year/))

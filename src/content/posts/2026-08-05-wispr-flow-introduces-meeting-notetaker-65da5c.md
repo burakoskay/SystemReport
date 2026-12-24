@@ -1,18 +1,20 @@
 ---
 title: "Wispr Flow Introduces Meeting Notetaker"
 date: 2026-08-05T08:27:33.836Z
+modified_date: 2026-12-24T19:46:39.492Z
 tags: ["Wispr Flow","Meeting Notetaker","Natural Language Processing"]
 hero_image: "/hero/2026-08-05-wispr-flow-introduces-meeting-notetaker-65da5c.jpg"
 hero_image_credit_name: "Startup Stock Photos"
 hero_image_credit_url: "https://www.pexels.com/@startup-stock-photos"
 visual_keyword: "Notetaker"
 description: "Wispr Flow launches a Granola-styled meeting notetaker"
-sources_count: 1
-author: "ryan-tanaka"
+sources_count: 2
 audio_path: "/audio/2026-08-05-wispr-flow-introduces-meeting-notetaker-65da5c.mp3"
 audio_bytes: 553840
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Introduction to Wispr Flow's Notetaker
 Wispr Flow has launched a notetaker that generates meeting summaries and action items. This is according to the company's updated terms of service.
@@ -28,3 +30,7 @@ The technical details of Wispr Flow's notetaker are not publicly available, but 
 The introduction of Wispr Flow's meeting notetaker has significant implications for the company's users. With the ability to automatically generate meeting summaries and action items, users can expect to save time and improve their overall meeting experience. However, the lack of information on pricing and availability may cause uncertainty among potential users. As the company continues to develop and refine its notetaker, users can expect to see further updates and announcements regarding its availability and functionality. The impact of Wispr Flow's notetaker on the broader market will depend on its adoption and reception by users, as well as the company's ability to differentiate its feature from those of its competitors.
 ## What to Expect
 Wispr Flow's notetaker is a new feature with no announced rollout date or pricing. The company has not provided quotes or statements about the feature. As the company continues to develop and refine its notetaker, users can expect to see further updates and announcements regarding its availability and functionality. The company's decision to introduce a meeting notetaker suggests that it is committed to expanding its offerings and improving the user experience, and users can expect to see continued innovation and development in this area.
+
+## Updates
+
+- **2026-12-24** — Show HN: I rebuilt 5.3 km of the Berlin Wall in 3D, with its 1984 graffiti ([source](https://mackgrenfell.com/berlin-wall))
