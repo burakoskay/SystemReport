@@ -1,16 +1,17 @@
 ---
 title: "AI Powers Product Search"
 date: 2026-05-22T23:06:58.182Z
-modified_date: 2026-08-24T20:23:24.771Z
+modified_date: 2026-12-24T04:32:26.546Z
 tags: ["AI-powered product search","Lumigo","PerfectRec","e-commerce"]
 hero_image: "/hero/2026-05-22-ai-powers-product-search-b1dee6.jpg"
 hero_image_credit_name: "Caio"
 hero_image_credit_url: "https://www.pexels.com/@caio"
 visual_keyword: "AI-powered product search engine"
 description: "New AI-powered product search engines emerge, changing how we discover products. Lumigo and PerfectRec lead the way."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -52,4 +53,5 @@ In the end, the success of AI-powered product search engines will depend on thei
 
 ## Updates
 
+- **2026-12-24** — Ask HN: Books where one page holds what took you years to learn? ([source](https://news.ycombinator.com/item?id=51028704))
 - **2026-08-24** — The only GameCube that could play CDs and DVDs is rarely found below $1,000 today ([source](https://www.engadget.com/2241156/only-gamecube-could-play-cds-dvds-rarely-found-below-1000-dollars-panasonic-q/))
