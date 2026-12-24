@@ -1,19 +1,20 @@
 ---
 title: "SJY Zeph headphones flip the script on open‑back sound"
 date: 2026-07-31T10:34:56.775Z
-modified_date: 2026-12-22T18:40:49.799Z
+modified_date: 2026-12-24T13:05:12.381Z
 tags: ["headphones","audio","review"]
 hero_image: "/hero/2026-07-31-sjy-zeph-headphones-flip-the-script-on-open-back-sound-e9066b.jpg"
 hero_image_credit_name: "Sogi ."
 hero_image_credit_url: "https://www.pexels.com/@sogi-495844134"
 visual_keyword: "a pair of sleek open-back headphones with flippable earcups on a minimalist desk"
 description: "SJY’s Zeph pair wired open‑back design with flippable earcups, challenging $200‑plus competitors on tone and usability."
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-07-31-sjy-zeph-headphones-flip-the-script-on-open-back-sound-e9066b.mp3"
 audio_bytes: 580799
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -62,6 +63,7 @@ The Zeph’s unique mechanical dual‑mode may spur other manufacturers to explo
 
 ## Updates
 
+- **2026-12-24** — The night sky is not your server farm ([source](https://www.theverge.com/science/1058124/spacex-orbital-data-centers-starmind-astronomy-night-sky))
 - **2026-12-22** — Hyrule comes to life in the first Legend of Zelda movie trailer ([source](https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer))
 - **2026-10-08** — Teenage Engineering’s CEO says it’ll stop making synths ([source](https://www.theverge.com/gadgets/1007489/teengage-engineering-stop-making-synths))
 - **2026-10-03** — A Decade-Long Experiment Is Unlocking the Mysteries of the Ocean’s ‘Deep Reefs’ ([source](https://www.wired.com/story/inside-decade-long-experiment-to-understand-oceans-mysterious-deep-reefs/))

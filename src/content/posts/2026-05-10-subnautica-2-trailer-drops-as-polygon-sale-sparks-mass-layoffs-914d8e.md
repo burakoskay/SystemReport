@@ -1,19 +1,20 @@
 ---
 title: "Subnautica 2 Trailer Drops as Polygon Sale Sparks Mass Layoffs"
 date: 2026-05-10T20:58:47.036Z
-modified_date: 2026-12-18T14:38:52.408Z
+modified_date: 2026-12-24T13:06:21.951Z
 tags: ["gaming","media","industry","indie"]
 hero_image: "/hero/2026-05-10-subnautica-2-trailer-drops-as-polygon-sale-sparks-mass-layoffs-914d8e.jpg"
 hero_image_credit_name: "Tom Fisk"
 hero_image_credit_url: "https://www.pexels.com/@tomfisk"
 visual_keyword: "underwater alien landscape with diver beside chaotic newsroom"
 description: "A new Subnautica 2 trailer arrives just before early access, while Polygon's sale to Valnet triggers a wave of veteran journalist cuts."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-05-10-subnautica-2-trailer-drops-as-polygon-sale-sparks-mass-layoffs-914d8e.mp3"
 audio_bytes: 556766
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ The next weeks will reveal whether Subnautica 2’s Early Access can sustain p
 
 ## Updates
 
+- **2026-12-24** — Meta Glasses Banned in the Netherlands ([source](https://uitspraken.rechtspraak.nl/details?id=ECLI:NL:RBAMS:2026:12602))
 - **2026-12-18** — Π1: Expanding the Horizon of Physical Autonomy ([source](https://www.pi.website/blog/pi1))
 - **2026-09-18** — Sex, AI, and the Apocalypse ([source](https://www.iankduncan.com/personal/2026-09-16-sex-ai-and-the-apocalypse/))
 - **2026-08-04** — The Saudi-led $55 billion takeover of EA has closed ([source](https://www.engadget.com/2230492/the-saudi-led-55-billion-takeover-of-ea-has-closed/))

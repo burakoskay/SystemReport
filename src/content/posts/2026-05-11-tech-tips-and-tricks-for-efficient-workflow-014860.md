@@ -1,16 +1,17 @@
 ---
 title: "Tech Tips and Tricks for Efficient Workflow"
 date: 2026-05-11T11:36:30.208Z
-modified_date: 2026-12-23T08:11:53.364Z
+modified_date: 2026-12-24T13:04:52.684Z
 tags: ["productivity","workflow","tech tips"]
 hero_image: "/hero/2026-05-11-tech-tips-and-tricks-for-efficient-workflow-014860.jpg"
 hero_image_credit_name: "Jolo Diaz"
 hero_image_credit_url: "https://www.pexels.com/@jolodiazr"
 visual_keyword: "keyboard shortcuts"
 description: "Discover practical tech tips and tricks for efficient workflow, from keyboard shortcuts to handy tools and strategies."
-sources_count: 25
+sources_count: 26
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -104,6 +105,7 @@ In conclusion, tech tips and tricks are essential for efficient workflow and pro
 
 ## Updates
 
+- **2026-12-24** — Here are 25 thoughtful digital gifts you can still pick up before Christmas ([source](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026))
 - **2026-12-23** — This free Mac app lets you fling snow off your Dock and windows ([source](https://9to5mac.com/2026/12/22/snowy-for-mac-christmas-sweaters/))
 - **2026-12-17** — Mid-week Android app deals and freebies: Buster Carrot Town, Seabeard, Frame Agent, more ([source](https://9to5toys.com/2026/12/16/todays-highlight-google-play-deals-62/))
 - **2026-12-15** — Three Garmin watches are now under $200 for a limited time (and several more are just $250) ([source](https://9to5google.com/2026/12/15/three-garmin-watches-are-now-under-200-for-a-limited-time-and-several-more-are-just-250/))

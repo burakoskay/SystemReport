@@ -1,16 +1,17 @@
 ---
 title: "Twitch clamps viewbotters and opens a dev‑focused category"
 date: 2026-05-08T03:46:32.507Z
-modified_date: 2026-05-22T04:04:17.508Z
+modified_date: 2026-12-24T13:05:22.180Z
 tags: ["twitch","streaming","viewbotting","game-development"]
 hero_image: "/hero/2026-05-08-twitch-clamps-viewbotters-and-opens-a-dev-focused-category-c893ca.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "Twitch streamer monitoring live chat with view count overlay"
 description: "Twitch introduces view caps for repeat viewbotters and launches a Software & Game Development category, reshaping creator incentives amid rising competition."
-sources_count: 6
+sources_count: 7
 author: "sam-whitfield"
 ---
+
 
 
 ## New penalties hit repeat viewbotters
@@ -47,4 +48,5 @@ The next few weeks will reveal whether the view‑cap enforcement actually reduc
 
 ## Updates
 
+- **2026-12-24** — OpenAI resumes testing model that wrote poetry and held a wedding ([source](https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident))
 - **2026-05-22** — How Elon Musk will increase his power through the SpaceX IPO ([source](https://techcrunch.com/2026/05/21/how-elon-musk-will-increase-his-power-through-the-spacex-ipo/))

@@ -1,18 +1,20 @@
 ---
 title: "Why Your Wi‑Fi 7 Router May Be Slowing You Down"
 date: 2026-10-20T13:21:14.931Z
+modified_date: 2026-12-24T13:04:32.915Z
 tags: ["wifi7","routers","networking","hardware"]
 hero_image: "/hero/2026-10-20-why-your-wi-fi-7-router-may-be-slowing-you-down-3f7016.jpg"
 hero_image_credit_name: "Brett Sayles"
 hero_image_credit_url: "https://www.pexels.com/@brett-sayles"
 visual_keyword: "Wi-Fi 7 router on a desk with visible antennas and cables"
 description: "Even pricey Wi‑Fi 7 gear can underperform if placed poorly, misconfigured, or left unmodified."
-sources_count: 6
-author: "ryan-tanaka"
+sources_count: 7
 audio_path: "/audio/2026-10-20-why-your-wi-fi-7-router-may-be-slowing-you-down-3f7016.mp3"
 audio_bytes: 604622
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Placement matters more than specs
 
@@ -43,3 +45,7 @@ All four RJ45 ports and the WAN port support 1 Gbps. The board also offers 13 
 The next firmware releases for both the Gemtek W1700K and the Banana Pi R4 will expose more of the MT7996 and Filogic 880 radios. Watch for vendor updates that enable MLO by default and expose raw IQ streams. A stable open‑source driver could turn high‑end routers into cheap spectrum analyzers. If manufacturers lock down those features, the community will likely fork the firmware again. The real test will be whether end users can translate raw bandwidth into reliable home‑network performance.
 
 ---
+
+## Updates
+
+- **2026-12-24** — Silicon Valley Is Having a Spiritual Reckoning. It Starts With the Pope ([source](https://www.wired.com/story/expired-tired-wired-ai-religion/))

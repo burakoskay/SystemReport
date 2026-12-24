@@ -1,16 +1,17 @@
 ---
 title: "Tech Updates"
 date: 2026-05-02T06:12:14.610Z
-modified_date: 2026-12-18T01:11:40.130Z
+modified_date: 2026-12-24T13:04:42.840Z
 tags: ["tech news","iOS 26","broadband network"]
 hero_image: "/hero/2026-05-02-tech-updates-71fe1e.jpg"
 hero_image_credit_name: "Avinash Kumar"
 hero_image_credit_url: "https://www.pexels.com/@avinash-kumar-299518778"
 visual_keyword: "iPhone"
 description: "Recent tech news and updates"
-sources_count: 16
+sources_count: 17
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -72,6 +73,7 @@ The development of focus-friendly apps is also driven by advancements in technol
 
 ## Updates
 
+- **2026-12-24** — Pebble Index 01 Review: The Smart Ring for Voice Notes ([source](https://www.wired.com/review/pebble-index-01/))
 - **2026-12-18** — iOS 27.4 changes, Vision Pro stock dwindles, Apple Home Collection hands-on ([source](https://9to5mac.com/2026/12/17/happy-hour-621/))
 - **2026-12-04** — AI video can now reframe reality, making it harder than ever to tell what’s real ([source](https://www.theverge.com/tech/1050110/what-is-a-video-world-labs-atlas-higgsfield-seedance-the-reids-gaussian-splat))
 - **2026-12-04** — Motorola Razr Flex renders leak, leaving us with our best look yet at the wide foldable ([source](https://9to5google.com/2026/12/03/motorola-razr-flex-best-renders-leak/))

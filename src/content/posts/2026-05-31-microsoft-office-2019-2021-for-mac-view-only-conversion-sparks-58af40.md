@@ -1,15 +1,17 @@
 ---
 title: "Microsoft Office 2019/2021 for Mac View-Only Conversion Sparks"
 date: 2026-05-31T04:22:46.810Z
+modified_date: 2026-12-24T13:06:31.916Z
 tags: ["Microsoft","Office","Subscription models"]
 hero_image: "/hero/2026-05-31-microsoft-office-2019-2021-for-mac-view-only-conversion-sparks-58af40.jpg"
 hero_image_credit_name: "Christina Morillo"
 hero_image_credit_url: "https://www.pexels.com/@divinetechygirl"
 visual_keyword: "Microsoft Office"
 description: "Microsoft altered Office 2019 and 2021 for Mac to limit files to view-only conversion, sparking backlash among perpetual-license customers."
-sources_count: 4
+sources_count: 5
 author: "maya-chen"
 ---
+
 
 
 ## Office 2019/2021 for Mac now view-only
@@ -68,3 +70,6 @@ Microsoft has not yet responded to the backlash over the Office for Mac view-onl
 
 In the past, Microsoft has made changes to its licensing agreements and product offerings in response to user feedback. It remains to be seen whether the company will take a similar approach in this case.
 
+## Updates
+
+- **2026-12-24** — Warn HN: Vultr server down for 3 days, support unreachable ([source](https://news.ycombinator.com/item?id=51031812))
