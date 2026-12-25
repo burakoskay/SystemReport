@@ -1,16 +1,17 @@
 ---
 title: "The Digital Crucible: How AI & Shifting Tides Reshape Political"
 date: 2026-04-16T05:30:04.105Z
-modified_date: 2026-12-22T03:01:52.544Z
+modified_date: 2026-12-25T04:11:48.194Z
 tags: ["ai in politics","political shifts","trump","digital propaganda","maga movement"]
 hero_image: "/hero/2026-04-16-the-digital-crucible-how-ai-shifting-tides-reshape-political-loyalty-f359e5.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI generated political art with a digital landscape overlay"
 description: "As Donald Trump faces growing criticism from former allies, his campaign's embrace of AI-generated art signals a new era in political messaging. We explore how technology is transforming allegiances."
-sources_count: 21
+sources_count: 22
 author: "maya-chen"
 ---
+
 
 
 
@@ -39,6 +40,7 @@ Concurrently, Trump's digital outreach has embraced the cutting edge, albeit con
 
 ## Updates
 
+- **2026-12-25** — What new Google Messages features are rolling out [December 2026] ([source](https://9to5google.com/2026/12/24/new-google-messages-features/))
 - **2026-12-22** — How much does a refurbished PlayStation 5 typically cost? ([source](https://www.engadget.com/2346276/how-much-refurbished-ps5-costs/))
 - **2026-11-16** — What is an NFC tag and how does one work? ([source](https://www.engadget.com/2314180/what-is-an-nfc-tag/))
 - **2026-11-11** — What is the 'Dead Internet Theory' and should humanity be worried? ([source](https://www.engadget.com/2307790/what-is-dead-internet-theory/))

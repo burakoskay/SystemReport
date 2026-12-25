@@ -1,19 +1,20 @@
 ---
 title: "Iran Shock Sped Asia-Europe Energy Shift"
 date: 2026-06-05T10:08:57.642Z
-modified_date: 2026-10-30T20:19:09.229Z
+modified_date: 2026-12-25T04:11:58.769Z
 tags: ["energy","ai","policy","environment"]
 hero_image: "/hero/2026-06-05-iran-shock-sped-asia-europe-energy-shift-c4fa62.jpg"
 hero_image_credit_name: "Tom Fisk"
 hero_image_credit_url: "https://www.pexels.com/@tomfisk"
 visual_keyword: "oil refinery juxtaposed with wind turbines"
 description: "Iran's latest conflict has forced Asian and European leaders to rush renewable policies while U.S. energy education and AI tools reshape the sustainability narrative."
-sources_count: 9
+sources_count: 10
 audio_path: "/audio/2026-06-05-iran-shock-sped-asia-europe-energy-shift-c4fa62.mp3"
 audio_bytes: 590203
 author: "elena-marchetti"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -46,6 +47,7 @@ What to watch: the European Commission’s upcoming “Renewables Acceleration P
 
 ## Updates
 
+- **2026-12-25** — iPhone 20 Pro leak offers a closer look at rumored quad-curved glass ([source](https://9to5mac.com/2026/12/24/iphone-20-pro-quad-curved-leak/))
 - **2026-10-30** — Google&#8217;s satellite AI server transmits its first response to Earth ([source](https://www.theverge.com/tech/1023528/google-project-suncatcher-ai-satellite-transmission))
 - **2026-10-15** — The UK may expand the BBC license fee, charging residents to watch streaming services ([source](https://www.engadget.com/2288294/the-uk-may-expand-the-bbc-license-fee-charging-residents-to-watch-streaming-services/))
 - **2026-10-12** — Google Fitbit Edge: Specs, Features, Price, Release Date ([source](https://www.wired.com/story/googles-fitbit-edge-debuts-a-replaceable-battery-and-brings-back-the-screen/))
