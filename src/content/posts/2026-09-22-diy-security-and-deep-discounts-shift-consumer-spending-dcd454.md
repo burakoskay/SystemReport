@@ -1,16 +1,17 @@
 ---
 title: "DIY Security and Deep Discounts Shift Consumer Spending"
 date: 2026-09-22T13:06:46.673Z
-modified_date: 2026-11-28T22:22:27.569Z
+modified_date: 2026-12-25T12:56:42.149Z
 tags: ["home security","discounts","consumer tech","subscriptions"]
 hero_image: "/hero/2026-09-22-diy-security-and-deep-discounts-shift-consumer-spending-dcd454.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "home security camera with DIY setup and discount coupon overlay"
 description: "Home security DIY, earplug coupons, rug promos, and laptop deals show shoppers favor one‑off savings over recurring fees."
-sources_count: 5
+sources_count: 6
 author: "priya-raman"
 ---
+
 
 
 Home security subscriptions are losing steam as shoppers pivot to DIY setups and aggressive discount codes.
@@ -47,4 +48,5 @@ Analysts will monitor whether major security vendors announce tiered plans that 
 
 ## Updates
 
+- **2026-12-25** — Volkswagen is the canary in China’s automotive coal mine ([source](https://www.theverge.com/transportation/1058612/vw-china-ev-crisis-western-automakers-warning))
 - **2026-11-28** — 6 emergency gadgets you should keep in your car this winter ([source](https://www.engadget.com/2326043/emergency-car-gadgets-winter-essentials/))
