@@ -1,15 +1,17 @@
 ---
 title: "Gene-Editing Drug Cuts Bad Cholesterol 62% in Small Trial"
 date: 2026-05-28T16:24:41.123Z
+modified_date: 2026-12-25T19:31:23.422Z
 tags: ["gene editing","cholesterol","cardiovascular disease"]
 hero_image: "/hero/2026-05-28-gene-editing-drug-cuts-bad-cholesterol-62-in-small-trial-ed72fe.jpg"
 hero_image_credit_name: "Satheesh Sankaran"
 hero_image_credit_url: "https://www.pexels.com/@satheeshsankaran"
 visual_keyword: "gene editing"
 description: "Single dose of gene-editing drug reduces bad cholesterol by 62% in 35-person trial"
-sources_count: 2
+sources_count: 3
 author: "ryan-tanaka"
 ---
+
 
 
 ## Gene-Editing Drug Shows Promise
@@ -53,3 +55,7 @@ The development of precision gene editing medicine also raises significant quest
 Further research is needed to confirm the efficacy and safety of gene-editing therapies, and to determine their potential for widespread use. This research should focus on several key areas, including the long-term effects of gene editing, the potential for off-target effects, and the development of more precise and safer gene editing technologies.
 
 The development of gene-editing therapies also raises significant questions about the future of medicine. Gene editing has the potential to revolutionize the treatment of a range of diseases, but it also raises significant regulatory and safety concerns. It will be essential to carefully consider these concerns as the technology continues to evolve, and to ensure that gene editing therapies are used in a responsible and equitable manner.
+
+## Updates
+
+- **2026-12-25** — I tried Adam Mosseri’s $300 Negroni and unfortunately it’s very good ([source](https://www.theverge.com/tech/1060515/meta-instagram-adam-mosseri-negroni))

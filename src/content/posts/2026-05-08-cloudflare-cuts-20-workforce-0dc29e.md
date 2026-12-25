@@ -1,16 +1,17 @@
 ---
 title: "Cloudflare Cuts 20% Workforce"
 date: 2026-05-08T06:10:30.929Z
-modified_date: 2026-12-18T14:37:56.001Z
+modified_date: 2026-12-25T19:31:29.456Z
 tags: ["Cloudflare","Layoffs","Tech Industry"]
 hero_image: "/hero/2026-05-08-cloudflare-cuts-20-workforce-0dc29e.jpg"
 hero_image_credit_name: "zhiyue Huang"
 hero_image_credit_url: "https://www.pexels.com/@zyuee"
 visual_keyword: "Cloudflare"
 description: "Cloudflare lays off 20% of workforce, details unclear."
-sources_count: 5
+sources_count: 6
 author: "priya-raman"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ In conclusion, Cloudflare's decision to cut 20% of its workforce reflects a broa
 
 ## Updates
 
+- **2026-12-25** — Google shares wallpapers showing off the insides of every Pixel to date [Gallery] ([source](https://9to5google.com/2026/12/25/google-pixel-internal-wallpapers/))
 - **2026-12-18** — Rivian thinks it can shrink Tesla’s self-driving lead — here’s how ([source](https://www.theverge.com/transportation/1057518/rivian-tesla-autonomous-driving-lidar-uber-d2-robotaxi-ai-day))
 - **2026-12-11** — Google’s new Gemini transcription models are built right into the app ([source](https://www.theverge.com/news/1053977/google-gemini-transcribe-live-1-ai-audio-model))
 - **2026-11-15** — Vulcan rocket fails, destroying 40 Amazon Leo satellites ([source](https://www.theverge.com/science/1034006/vulcan-rocket-fails-destroying-40-amazon-leo-satellites))

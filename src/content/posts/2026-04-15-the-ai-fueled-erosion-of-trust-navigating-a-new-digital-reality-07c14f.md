@@ -1,16 +1,17 @@
 ---
 title: "The AI-Fueled Erosion of Trust: Navigating a New Digital Reality"
 date: 2026-04-15T19:48:08.092Z
-modified_date: 2026-12-17T01:15:36.314Z
+modified_date: 2026-12-25T19:31:35.418Z
 tags: ["artificial intelligence","deepfakes","misinformation","digital privacy","media accountability"]
 hero_image: "/hero/2026-04-15-the-ai-fueled-erosion-of-trust-navigating-a-new-digital-reality-07c14f.jpg"
 hero_image_credit_name: "Zulfugar Karimov"
 hero_image_credit_url: "https://www.pexels.com/@zulfugarkarimov"
 visual_keyword: "Eroding digital trust"
 description: "AI's pervasive spread fuels a crisis of authenticity, from deepfake nudes to AI-judged journalism and legal privacy concerns, demanding vigilance."
-sources_count: 33
+sources_count: 34
 author: "lena-volkov"
 ---
+
 
 
 
@@ -52,6 +53,7 @@ As AI's capabilities advance, so too does its capacity for crafting convincing i
 
 ## Updates
 
+- **2026-12-25** — What’s new with the Carv digital ski coach and how it’s making me better ([source](https://9to5mac.com/2026/12/25/whats-new-with-the-carv-digital-ski-coach-and-how-its-making-me-better/))
 - **2026-12-17** — Muse can now create and edit longer videos ([source](https://www.engadget.com/2348799/muse-can-now-create-and-edit-longer-videos/))
 - **2026-12-10** — The best CarPlay tips and tricks ([source](https://9to5mac.com/2026/12/09/best-carplay-features-tips/))
 - **2026-11-21** — Watching as a giant star swallowed its neighbor and exploded ([source](https://arstechnica.com/science/2026/11/astronomers-watched-a-star-spiral-to-its-death-inside-a-giant-companion/))
