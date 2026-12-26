@@ -1,16 +1,17 @@
 ---
 title: "Europe ditches US software for sovereign tech"
 date: 2026-04-28T03:45:22.840Z
-modified_date: 2026-12-18T20:17:28.417Z
+modified_date: 2026-12-26T12:16:09.533Z
 tags: ["European tech","sovereign tech","US tech providers"]
 hero_image: "/hero/2026-04-28-europe-ditches-us-software-for-sovereign-tech-94c8f0.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "European tech"
 description: "European governments seek to reduce dependence on American tech providers"
-sources_count: 13
+sources_count: 14
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -65,6 +66,7 @@ As European governments continue to invest in sovereign tech, they will need to 
 
 ## Updates
 
+- **2026-12-26** — Google Gemini AI Gems Are Becoming Skills—and They’re Free for Everyone to Use ([source](https://www.wired.com/story/google-gemini-ai-gems-are-becoming-skills-and-theyre-free-for-everyone-to-use/))
 - **2026-12-18** — Foxfire is the key to this wooden necklace's green glow ([source](https://arstechnica.com/science/2026/12/this-green-glowing-necklace-is-made-from-bioluminescent-wood/))
 - **2026-11-08** — Consumer brain wave headsets threaten privacy ([source](https://www.science.org/content/article/wearable-device-makers-are-harvesting-brain-data-train-ai-without-telling-users?referrer=https%3A%2F%2Fwww.google.com%2F))
 - **2026-10-21** — INMO GO3 smart glasses pack a display and Gemini integration with clever camera privacy ([source](https://9to5google.com/2026/10/21/inmo-go3-smart-glasses-pack-a-display-and-gemini-integration-with-clever-camera-privacy/))
