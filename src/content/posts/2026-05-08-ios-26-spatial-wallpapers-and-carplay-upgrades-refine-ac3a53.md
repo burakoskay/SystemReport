@@ -1,16 +1,17 @@
 ---
 title: "iOS 26 spatial wallpapers and CarPlay upgrades refine"
 date: 2026-05-08T21:11:06.571Z
-modified_date: 2026-12-05T19:46:18.903Z
+modified_date: 2026-12-26T04:09:35.355Z
 tags: ["iOS 26","CarPlay","spatial wallpapers","personalization","Apple"]
 hero_image: "/hero/2026-05-08-ios-26-spatial-wallpapers-and-carplay-upgrades-refine-ac3a53.jpg"
 hero_image_credit_name: "Ale Conchillos"
 hero_image_credit_url: "https://www.pexels.com/@slendyalex"
 visual_keyword: "iOS 26, CarPlay, spatial wallpapers"
 description: "iOS 26 adds 3D spatial wallpapers and two new CarPlay features, further blurring the line between iPhone and in-car experience."
-sources_count: 13
+sources_count: 14
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -96,6 +97,7 @@ Spatial wallpapers rely on a combination of Core Animation layers and motion-sen
 
 ## Updates
 
+- **2026-12-26** — Ask HN: What fiction books have you been reading in 2026? ([source](https://news.ycombinator.com/item?id=51053147))
 - **2026-12-05** — Solitaire is having a moment ([source](https://www.theverge.com/entertainment/1050453/solitaire-games-2026))
 - **2026-10-17** — Anbernic's RG DDS is almost double the price of the original Nintendo 3DS ([source](https://www.engadget.com/2289602/anbernics-rg-dds-is-almost-double-the-price-of-the-original-nintendo-3ds/))
 - **2026-09-25** — 9to5Mac Overtime 083: iPod Shuffle vibes ([source](https://9to5mac.com/2026/09/25/9to5mac-overtime-083-ipod-shuffle-vibes/))
