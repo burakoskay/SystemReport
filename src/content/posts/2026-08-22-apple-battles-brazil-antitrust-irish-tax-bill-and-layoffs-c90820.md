@@ -1,16 +1,17 @@
 ---
 title: "Apple battles Brazil antitrust, Irish tax bill, and layoffs"
 date: 2026-08-22T02:53:59.760Z
-modified_date: 2026-09-24T19:44:39.932Z
+modified_date: 2026-12-26T18:36:54.563Z
 tags: ["apple","antitrust","tax","layoffs","watch"]
 hero_image: "/hero/2026-08-22-apple-battles-brazil-antitrust-irish-tax-bill-and-layoffs-c90820.jpg"
 hero_image_credit_name: "Deise Elen"
 hero_image_credit_url: "https://www.pexels.com/@deise-elen-2149983761"
 visual_keyword: "Apple headquarters with legal documents and a smartwatch"
 description: "Apple confronts a new Brazilian antitrust suit, a $17 billion Irish tax payment, and 200+ job cuts while rolling out a refreshed Watch and new TV content."
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 ## Brazil antitrust showdown
@@ -45,4 +46,5 @@ The next week will reveal Brazil’s regulator decision on Epic’s complaint, a
 
 ## Updates
 
+- **2026-12-26** — Apple finally made a touchscreen MacBook: Here’s when the rest of the lineup may follow ([source](https://9to5mac.com/2026/12/26/apple-macbook-heres-when-the-rest-of-the-lineup-will-switch-to-touch/))
 - **2026-09-24** — It took MapQuest until 2026 to add public transit directions ([source](https://www.engadget.com/2267895/it-took-mapquest-until-2026-to-add-public-transit-directions/))

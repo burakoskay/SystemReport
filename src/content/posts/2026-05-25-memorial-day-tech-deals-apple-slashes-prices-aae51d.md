@@ -1,15 +1,17 @@
 ---
 title: "Memorial Day tech deals: Apple slashes prices"
 date: 2026-05-25T15:24:07.175Z
+modified_date: 2026-12-26T18:37:04.362Z
 tags: ["Apple","Memorial Day","tech deals"]
 hero_image: "/hero/2026-05-25-memorial-day-tech-deals-apple-slashes-prices-aae51d.jpg"
 hero_image_credit_name: "Efrem  Efre"
 hero_image_credit_url: "https://www.pexels.com/@efrem-efre-2786187"
 visual_keyword: "MacBook Air"
 description: "Apple cuts prices on MacBook Air, iPad Air, and MacBook Pro for Memorial Day. Anker also offers deals."
-sources_count: 3
+sources_count: 4
 author: "ryan-tanaka"
 ---
+
 
 
 ## Apple leads Memorial Day tech deals with steep discounts
@@ -40,3 +42,6 @@ As the retail landscape continues to evolve, it's clear that major holidays like
 
 In the end, the success of the Memorial Day sales event will depend on a variety of factors, including the depth of the discounts, the effectiveness of the marketing campaigns, and the overall consumer sentiment. As retailers look to the future, it's clear that they will need to be agile and responsive to changing market conditions in order to remain competitive.
 
+## Updates
+
+- **2026-12-26** — Apple @ Work: The password you type twice a week is the weakest security link on your Mac ([source](https://9to5mac.com/2026/12/26/the-password-you-type-twice-a-week-is-the-weakest-link-on-your-mac/))

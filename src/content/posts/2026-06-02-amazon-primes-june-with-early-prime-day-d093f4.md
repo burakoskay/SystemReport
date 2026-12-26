@@ -1,16 +1,17 @@
 ---
 title: "Amazon primes June with early Prime Day"
 date: 2026-06-02T10:51:41.265Z
-modified_date: 2026-10-20T13:14:14.150Z
+modified_date: 2026-12-26T18:36:25.264Z
 tags: ["Amazon","Prime Day","e-commerce","Whoop"]
 hero_image: "/hero/2026-06-02-amazon-primes-june-with-early-prime-day-d093f4.jpg"
 hero_image_credit_name: "Erik Mclean"
 hero_image_credit_url: "https://www.pexels.com/@introspectivedsgn"
 visual_keyword: "Amazon Prime Day"
 description: "Amazon shifts Prime Day to June 23-26, while Whoop offers 20% off memberships"
-sources_count: 9
+sources_count: 10
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ The e-commerce landscape is expected to continue growing, with more consumers tu
 
 ## Updates
 
+- **2026-12-26** — Does the color of your HDMI cable really matter? ([source](https://www.engadget.com/2352604/does-color-hdmi-cable-really-matter/))
 - **2026-10-20** — How to See the Orionid Meteor Shower and Other Upcoming Astronomical Events ([source](https://www.wired.com/story/how-to-see-the-orionid-meteor-shower-and-other-upcoming-astronomical-events/))
 - **2026-08-18** — The Amazon Tax ([source](https://seths.blog/2026/08/the-amazon-tax/))
 - **2026-08-16** — Nintendo GameCube discs were small for a reason ([source](https://www.engadget.com/2234243/nintendo-gamecube-small-discs-reason/))
