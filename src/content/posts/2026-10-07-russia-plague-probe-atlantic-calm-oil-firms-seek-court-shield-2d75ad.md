@@ -1,19 +1,20 @@
 ---
 title: "Russia plague probe, Atlantic calm, Oil firms seek court shield"
 date: 2026-10-07T10:53:02.166Z
-modified_date: 2026-12-22T18:40:08.070Z
+modified_date: 2026-12-26T23:18:49.640Z
 tags: ["plague","hurricane-season","climate-litigation"]
 hero_image: "/hero/2026-10-07-russia-plague-probe-atlantic-calm-oil-firms-seek-court-shield-2d75ad.jpg"
 hero_image_credit_name: "Matt Stone"
 hero_image_credit_url: "https://www.pexels.com/@matt-stone-277045395"
 visual_keyword: "laboratory safety gear, storm clouds over ocean, Supreme Court building"
 description: "Russia probes a lab worker death for plague, Atlantic hurricane season stays quiet, and oil majors ask the Supreme Court to block climate suits."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-10-07-russia-plague-probe-atlantic-calm-oil-firms-seek-court-shield-2d75ad.mp3"
 audio_bytes: 613400
 author: "lena-volkov"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ The next weeks will reveal whether Russian labs confirm plague involvement and w
 
 ## Updates
 
+- **2026-12-26** — The bitter lesson of biology: Compute doesn’t always win ([source](https://aaronfeller.substack.com/p/the-bitter-lesson-of-biology))
 - **2026-12-22** — MAGA Is Dead. The Battle for ‘America First’ Has Begun ([source](https://www.wired.com/story/expired-tired-wired-far-right-2027/))
 - **2026-12-06** — Clear cache vs. clear storage on Android: What's the difference? ([source](https://www.engadget.com/2332531/clear-cache-vs-clear-storage-android/))
 

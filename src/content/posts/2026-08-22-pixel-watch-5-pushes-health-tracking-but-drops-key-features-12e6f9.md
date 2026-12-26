@@ -1,16 +1,17 @@
 ---
 title: "Pixel Watch 5 pushes health tracking but drops key features"
 date: 2026-08-22T02:51:22.996Z
-modified_date: 2026-10-09T16:48:00.485Z
+modified_date: 2026-12-26T23:18:38.287Z
 tags: ["google","wearables","healthtech","smartwatch"]
 hero_image: "/hero/2026-08-22-pixel-watch-5-pushes-health-tracking-but-drops-key-features-12e6f9.jpg"
 hero_image_credit_name: "AlphaTradeZone"
 hero_image_credit_url: "https://www.pexels.com/@alphatradezone"
 visual_keyword: "close‑up of a Pixel Watch 5 on a wrist with health data overlay"
 description: "Google's Pixel Watch 5 adds AI‑driven health tools and faster performance, yet omits several expected features at launch."
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 ## A faster watch with a health‑first agenda
@@ -50,4 +51,5 @@ The Pixel Watch 5 sets a new bar for AI‑driven health on the wrist, but its su
 
 ## Updates
 
+- **2026-12-26** — Google Store sets final Pixel 11 & Pixel Watch 5 holiday sale [Ends Sunday] ([source](https://9to5google.com/2026/12/26/google-store-pixel-11-holiday/))
 - **2026-10-09** — Pixel Watch 4 update adds Google’s AI watch face generator, more ([source](https://9to5google.com/2026/10/09/pixel-watch-4-update-adds-ai-face-generator/))

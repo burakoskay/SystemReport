@@ -1,16 +1,17 @@
 ---
 title: "Chrome ships a 4 GB Gemini model and new mute controls"
 date: 2026-05-07T23:10:47.802Z
-modified_date: 2026-09-21T16:10:16.746Z
+modified_date: 2026-12-26T23:18:21.275Z
 tags: ["chrome","ai","privacy","extensions"]
 hero_image: "/hero/2026-05-07-chrome-ships-a-4-gb-gemini-model-and-new-mute-controls-cc4e0e.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "browser settings window showing AI model toggle and mute site option"
 description: "Google embeds a 4‑GB Gemini AI in Chrome, offers a way to uninstall it, and rolls out mute and link‑blocking features in version 64."
-sources_count: 11
+sources_count: 12
 author: "maya-chen"
 ---
+
 
 
 
@@ -56,6 +57,7 @@ Chrome users should track the adoption rate of the Gemini uninstall toggle and t
 
 ## Updates
 
+- **2026-12-26** — What is the most powerful handheld PC in 2026? ([source](https://www.engadget.com/2352876/handheld-gaming-pc-most-powerful-2026/))
 - **2026-09-21** — The Search for Silicon Valley’s Most Powerful Woman ([source](https://www.wired.com/story/searching-for-powerful-women-silicon-valley/))
 - **2026-09-10** — The black iPhone Pro returns ([source](https://www.theverge.com/tech/993048/iphone-18-pro-black-color))
 - **2026-09-08** — How Tim Cook shaped Apple’s foldable iPhone, and what it may cost ([source](https://9to5mac.com/2026/09/08/how-tim-cook-shaped-apples-foldable-iphone-and-what-it-may-cost/))
