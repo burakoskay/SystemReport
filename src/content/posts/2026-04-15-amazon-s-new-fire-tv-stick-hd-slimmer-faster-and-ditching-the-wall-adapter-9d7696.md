@@ -1,16 +1,17 @@
 ---
 title: "Amazon's New Fire TV Stick HD: Slimmer, Faster"
 date: 2026-04-15T19:46:06.589Z
-modified_date: 2026-12-05T10:03:36.472Z
+modified_date: 2026-12-27T10:54:44.084Z
 tags: ["amazon","fire tv","streaming","gadgets","smart home"]
 hero_image: "/hero/2026-04-15-amazon-s-new-fire-tv-stick-hd-slimmer-faster-and-ditching-the-wall-adapter-9d7696.jpg"
 hero_image_credit_name: "www.kaboompics.com"
 hero_image_credit_url: "https://www.pexels.com/@karola-g"
 visual_keyword: "Fire TV Stick HD hidden TV USB power"
 description: "Amazon unveils its new $35 Fire TV Stick HD, featuring a slimmer design, Wi-Fi 6, and direct power from a TV's USB port, eliminating bulky wall adapters."
-sources_count: 33
+sources_count: 34
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ Shipping begins April 29 in multiple regions including the US, UK, and Canada, t
 
 ## Updates
 
+- **2026-12-27** — Apple brings blind boxes to Japan’s New Year sale with six AirTag cases ([source](https://9to5mac.com/2026/12/26/daruma-airtag-case-japan-blind-box/))
 - **2026-12-05** — iOS 27.3: New features, release date, more ([source](https://9to5mac.com/2026/12/04/ios-27-3-new-features-release-date-more/))
 - **2026-11-24** — Hands-on: Baseus’ new PicoGo Pro USB-C charger is clever, cute, and on sale ([source](https://9to5google.com/2026/11/23/baseus-picogo-pro-usb-c-hands-on/))
 - **2026-11-20** — Frostbite: A new CPU architecture discovered, designed and verified by AI ([source](https://architectlabs.com/blog/frostbite))

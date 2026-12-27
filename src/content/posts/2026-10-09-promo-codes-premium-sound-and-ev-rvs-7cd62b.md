@@ -1,16 +1,17 @@
 ---
 title: "Promo Codes, Premium Sound, and EV RVs"
 date: 2026-10-09T22:14:05.927Z
-modified_date: 2026-10-31T14:12:50.347Z
+modified_date: 2026-12-27T10:54:38.342Z
 tags: ["promo-codes","consumer-tech","audio","ev-rv"]
 hero_image: "/hero/2026-10-09-promo-codes-premium-sound-and-ev-rvs-7cd62b.jpg"
 hero_image_credit_name: "Sami  Abdullah"
 hero_image_credit_url: "https://www.pexels.com/@onbab"
 visual_keyword: "modern living room with sleek soundbar and electric RV parked outside"
 description: "Instacart, Lowe’s, Bose, and Pebble Flow roll out deals and products that push everyday tech into the spotlight."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -52,6 +53,7 @@ The next quarter will reveal whether Instacart’s $15 coupon and Lowe’s appli
 
 ## Updates
 
+- **2026-12-27** — AT&T vs. Verizon: Strengths and Weaknesses of the Best Plans ([source](https://www.wired.com/story/att-vs-verizon/))
 - **2026-10-31** — Seabirds racing home over the ocean can get jet-lagged ([source](https://arstechnica.com/science/2026/10/seabirds-racing-home-over-the-ocean-can-get-jet-lagged/))
 - **2026-10-11** — I would like the value of my home to rise, while my property taxes fall ([source](https://conversableeconomist.com/2026/09/28/i-would-like-the-value-of-my-home-to-rise-while-my-property-taxes-fall/))
 
