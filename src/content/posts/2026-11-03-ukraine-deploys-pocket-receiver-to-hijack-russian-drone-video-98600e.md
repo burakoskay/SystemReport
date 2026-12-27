@@ -1,19 +1,20 @@
 ---
 title: "Ukraine Deploys Pocket Receiver to Hijack Russian Drone Video"
 date: 2026-11-03T02:05:25.470Z
-modified_date: 2026-12-11T00:58:50.647Z
+modified_date: 2026-12-27T21:48:32.397Z
 tags: ["ukraine","drones","military-tech","cyberwarfare"]
 hero_image: "/hero/2026-11-03-ukraine-deploys-pocket-receiver-to-hijack-russian-drone-video-98600e.jpg"
 hero_image_credit_name: "Wendy Wei"
 hero_image_credit_url: "https://www.pexels.com/@wendywei"
 visual_keyword: "Ukrainian soldier holding a small handheld device while a drone flies overhead"
 description: "A Kyiv startup's 10‑ounce device lets troops view Russian drone feeds, but signal‑less AI drones threaten its battlefield edge."
-sources_count: 7
+sources_count: 8
 audio_path: "/audio/2026-11-03-ukraine-deploys-pocket-receiver-to-hijack-russian-drone-video-98600e.mp3"
 audio_bytes: 576409
 author: "lena-volkov"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## Immediate Impact
@@ -52,4 +53,5 @@ The next weeks will reveal how widely Ukrainian units adopt the receiver and whe
 
 ## Updates
 
+- **2026-12-27** — Which Android phones are most similar to the Nothing Phone 4a Pro? ([source](https://www.engadget.com/2354109/android-phones-most-similar-nothing-phone-4a-pro/))
 - **2026-12-11** — Jensen Huang’s Classified Testimony Enrages Members of House Intel Committee ([source](https://www.wired.com/story/jensen-huangs-classified-testimony-enrages-members-of-house-intel-committee/))

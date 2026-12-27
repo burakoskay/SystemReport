@@ -1,15 +1,17 @@
 ---
 title: "Pentagon Blames AI Overreliance for Iran School Strike Amid"
 date: 2026-09-23T03:15:21.032Z
+modified_date: 2026-12-27T21:48:16.282Z
 tags: ["ai","security","software","hardware","policy"]
 hero_image: "/hero/2026-09-23-pentagon-blames-ai-overreliance-for-iran-school-strike-amid-00a14a.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "collage of missile silhouette, AI code, vintage computer chip, privacy shield"
 description: "Pentagon admits AI misuse contributed to a deadly strike. Hacker News highlights security flaws, new AI models, and hardware forecasts."
-sources_count: 9
+sources_count: 10
 author: "maya-chen"
 ---
+
 
 The Pentagon confirmed that overreliance on artificial‑intelligence tools helped steer a missile strike that hit an Iranian school. The admission follows a Hacker News thread that amassed 470 points and 242 comments.[^1][^2][^3][^4][^5][^6]
 
@@ -43,6 +45,9 @@ The discussion highlights how legacy hardware continues to inform contemporary d
 
 Watch for the Pentagon’s next policy brief on AI‑assisted targeting, which may redefine rules of engagement for autonomous weapons. Track Discord’s rollout of the age‑verification flow for any unintended data collection patterns. Monitor GrapheneOS’s partnership announcements for concrete device launches before 2027. Finally, keep an eye on the performance gap between Claude Opus 5.5 and emerging open‑source agents, as pricing pressure could shift enterprise adoption.
 
+## Updates
+
+- **2026-12-27** — How long can you expect your EV charger to actually last? ([source](https://www.engadget.com/2354111/how-long-ev-charger-lasts-lifespan/))
 
 [^1]: [gizmodo.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFMuHRCYKBlV_CHWCTOIIlkDJf5jXU3T1CPqw0nIG-kfmQHf-N2RsElx9qt2e9dhB_fhmn0_Of6vaazsHA1aiHPVnnNFgfHN3-GCa6bsXj-vEb5W2zcbTmOWsKFZbSjB8_DVQN7D1uogn7gryMwsl6Va-9pZMvxduGRjGaS80yBFZ3FjulVxillLZIIhd7NNLc0bTO2dLTUkmk-WcmgqSpzhpmUP_ZuzhJyQJx5xyrUi1glFwPipUoW3o3JTPsfbipA9P-N1-enbmN7NBPwvjRY_w==)
 [^2]: [unusualwhales.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFkBdF7AzSBsc82oTeoWJkBeV7gAReLFA9ncdxgugtHpiF9uk972cvQGrQ_cemVxXmBdPuelKWaADT2-NnAPwMuRAArM_NBXrF9e5rPQct7u0tXV5VPSjgY6WVW-B-Hu7rG-E6oyrD0nZERxp-XXQsGrZENii5QwtSc6LbTaewo5FFBc4SJ7L5kJ9o=)

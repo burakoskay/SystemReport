@@ -1,18 +1,20 @@
 ---
 title: "Apple trims AirPods Pro 3 price as Mac Mini sale hits $779"
 date: 2026-11-15T16:50:03.868Z
+modified_date: 2026-12-27T21:48:40.440Z
 tags: ["apple","mac mini","airpods","black friday","tech pricing"]
 hero_image: "/hero/2026-11-15-apple-trims-airpods-pro-3-price-as-mac-mini-sale-hits-779-533931.jpg"
 hero_image_credit_name: "shyam mishra"
 hero_image_credit_url: "https://www.pexels.com/@shyam-mishra-203327"
 visual_keyword: "close-up of sleek wireless earbuds beside a compact desktop computer"
 description: "Apple's AirPods Pro 3 drop to $179 and the M6 Mac Mini sells for $779, signaling aggressive Black Friday pricing across flagship hardware."
-sources_count: 12
-author: "david-okafor"
+sources_count: 13
 audio_path: "/audio/2026-11-15-apple-trims-airpods-pro-3-price-as-mac-mini-sale-hits-779-533931.mp3"
 audio_bytes: 681944
+author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 Apple cut the list price of its third‑generation AirPods Pro to $179, while the M6 Mac Mini now sells for $779. The moves arrive as retailers roll out early Black Friday deals for 2026.
 
@@ -45,3 +47,7 @@ Apple’s aggressive pricing also responds to competition from Android OEMs that
 ## What to watch
 
 Track the official Black Friday weekend pricing for the AirPods Pro 3 and the M6 Mac Mini; retailers often deepen discounts as the holiday rush peaks. Also watch for any follow‑up announcements from Logitech on Yeti 2 pricing and from Google on further Hilight integrations, especially with other third‑party messaging apps. Those data points will clarify whether the early cuts are isolated promotions or part of a larger shift in premium‑hardware pricing strategy.
+
+## Updates
+
+- **2026-12-27** — How to use your PlayStation 5 controller on a PC (and keep the haptics) ([source](https://www.engadget.com/2354105/how-to-use-playstation-5-controller-pc-with-haptics/))

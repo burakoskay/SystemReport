@@ -1,16 +1,17 @@
 ---
 title: "FCC Waiver Delay and Hidden Water Costs in AI"
 date: 2026-05-12T03:49:34.346Z
-modified_date: 2026-12-19T01:00:42.230Z
+modified_date: 2026-12-27T21:48:48.570Z
 tags: ["fcc","ai-infrastructure","water-usage","cybersecurity","regulation"]
 hero_image: "/hero/2026-05-12-fcc-waiver-delay-and-hidden-water-costs-in-ai-ded625.jpg"
 hero_image_credit_name: "Elena Blessing"
 hero_image_credit_url: "https://www.pexels.com/@elena-blessing-355784"
 visual_keyword: "data center cooling towers under desert sky with power lines"
 description: "FCC delays foreign router bans until 2029; data centers guzzle water undetected. The infrastructure stakes."
-sources_count: 9
+sources_count: 10
 author: "elena-marchetti"
 ---
+
 
 
 
@@ -44,6 +45,7 @@ The parallels to the 2008 financial crisis are striking: opaque systems, delayed
 
 ## Updates
 
+- **2026-12-27** — The important ChatGPT security settings you should be using ([source](https://www.engadget.com/2354318/important-chatgpt-security-settings-should-be-using/))
 - **2026-12-19** — ChatGPT’s Skydive voice control is now on Windows ([source](https://www.theverge.com/ai-artificial-intelligence/1059712/openai-chatgpt-skydive-windows-voice-control))
 - **2026-12-10** — ChatGPT promised Tumbler Ridge shooter notoriety for mass killing in a disturbing novella ([source](https://www.engadget.com/2341471/chatgpt-promised-tumbler-ridge-shooter-notoriety-for-mass-killing-in-a-disturbing-novella/))
 - **2026-09-22** — Apple TV: ‘The Sisters Grimm’ gets season 2 trailer ahead of October premiere ([source](https://9to5mac.com/2026/09/22/apple-tv-the-sisters-grimm-gets-season-2-trailer-ahead-of-october-premiere/))
