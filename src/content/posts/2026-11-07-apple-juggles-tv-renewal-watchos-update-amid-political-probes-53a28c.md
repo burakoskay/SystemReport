@@ -1,19 +1,20 @@
 ---
 title: "Apple juggles TV renewal, watchOS update amid political probes"
 date: 2026-11-07T01:35:46.425Z
-modified_date: 2026-11-19T01:37:59.683Z
+modified_date: 2026-12-27T17:43:54.456Z
 tags: ["apple","antitrust","watchos","tv","politics"]
 hero_image: "/hero/2026-11-07-apple-juggles-tv-renewal-watchos-update-amid-political-probes-53a28c.jpg"
 hero_image_credit_name: "Najman Husaini"
 hero_image_credit_url: "https://www.pexels.com/@manglemix"
 visual_keyword: "Apple Watch screen displaying Siri Recap feature"
 description: "Apple renews its culinary series, rolls out Siri Recap in watchOS 27.3 beta, and confronts congressional and DOJ investigations."
-sources_count: 12
+sources_count: 13
 audio_path: "/audio/2026-11-07-apple-juggles-tv-renewal-watchos-update-amid-political-probes-53a28c.mp3"
 audio_bytes: 554884
 author: "lena-volkov"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -57,5 +58,6 @@ Stakeholders should monitor three near‑term signals: the first‑look trailer 
 
 ## Updates
 
+- **2026-12-27** — YouTube's new messaging feature can doxx you if you don't change this one setting ([source](https://www.engadget.com/2353644/youtube-messaging-feature-doxxing-risk-change-channel-visibility-setting/))
 - **2026-11-19** — Does Nvidia Got This? Interim CEO Colette Kress Says It’s Got This ([source](https://www.wired.com/story/guys-really-we-got-this/))
 - **2026-11-17** — Apple’s leadership overhaul continues with new Apple Pay and Wallet chief ([source](https://9to5mac.com/2026/11/16/apples-leadership-overhaul-continues-with-new-apple-pay-and-wallet-chief/))

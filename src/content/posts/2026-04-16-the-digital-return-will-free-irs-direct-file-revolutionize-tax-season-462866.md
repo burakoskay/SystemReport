@@ -1,16 +1,17 @@
 ---
 title: "The Digital Return: Will Free IRS Direct File Revolutionize Tax"
 date: 2026-04-16T05:28:39.623Z
-modified_date: 2026-12-12T09:03:42.354Z
+modified_date: 2026-12-27T17:44:10.557Z
 tags: ["irs","direct file","tax reform","senate vote","financial technology"]
 hero_image: "/hero/2026-04-16-the-digital-return-will-free-irs-direct-file-revolutionize-tax-season-462866.jpg"
 hero_image_credit_name: "Leeloo The First"
 hero_image_credit_url: "https://www.pexels.com/@leeloothefirst"
 visual_keyword: "IRS Direct File portal, modern, free, user-friendly, digital tax forms"
 description: "The Senate is poised to vote on the Direct File Act, potentially resurrecting a free, direct tax filing service that promised to simplify taxes for millions."
-sources_count: 22
+sources_count: 23
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -44,6 +45,7 @@ The potential return of IRS Direct File isn't just about saving a few dollars on
 
 ## Updates
 
+- **2026-12-27** — 5 iOS 27 upgrades for older iPhones that make updating worth it ([source](https://www.engadget.com/2353403/ios-27-upgrades-for-older-iphones/))
 - **2026-12-12** — Discord is ditching Electron for a new Rust-based client ([source](https://arstechnica.com/gadgets/2026/12/discord-is-ditching-electron-for-a-new-rust-based-client/))
 - **2026-12-11** — AI Startups Are Racing to Build a ‘Harness’ for Your Creative Apps ([source](https://www.wired.com/story/flora-ai-ivy-agent/))
 - **2026-11-28** — Govee’s smart outdoor lights are 30 percent off just in time for the holidays ([source](https://www.theverge.com/gadgets/1044073/govee-permanent-outdoor-lights-2-black-friday-2026-deal-sale))

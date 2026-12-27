@@ -1,15 +1,17 @@
 ---
 title: "AI Security Challenges Amidst Rebranding"
 date: 2026-05-24T23:02:12.776Z
+modified_date: 2026-12-27T17:44:02.496Z
 tags: ["AI","Security","Rebranding"]
 hero_image: "/hero/2026-05-24-ai-security-challenges-amidst-rebranding-107e93.jpg"
 hero_image_credit_name: "www.kaboompics.com"
 hero_image_credit_url: "https://www.pexels.com/@karola-g"
 visual_keyword: "AI Washing"
 description: "Firms face real-time security risks as they adopt AI-centric branding"
-sources_count: 3
+sources_count: 4
 author: "maya-chen"
 ---
+
 
 The Guardian reported that companies across sectors are adopting AI-centric branding, a practice labeled 'AI washing.' This trend involves replacing legacy product names with AI buzzwords without changing underlying pipelines. 
 ## AI Washing 
@@ -32,3 +34,7 @@ The Guardian reported that companies across sectors are adopting AI-centric bran
  One of the primary technical challenges associated with AI washing is the lack of standardization in AI development. Different companies are using different AI frameworks, making it difficult to integrate AI into existing systems. This lack of standardization can lead to security risks, as companies may not have the necessary expertise to secure their AI systems. 
 ## Regulatory Response 
  Regulators are beginning to take notice of the AI washing trend, and are starting to crack down on companies that are engaging in deceptive practices. The Federal Trade Commission (FTC) has issued guidance on the use of AI in marketing, and has warned companies against making false or misleading claims about their AI capabilities.
+
+## Updates
+
+- **2026-12-27** — The electronics you can (and can't) clean with isopropyl alcohol ([source](https://www.engadget.com/2352443/which-electronics-to-clean-with-isopropyl-alcohol/))

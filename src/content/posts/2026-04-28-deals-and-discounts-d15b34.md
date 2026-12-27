@@ -1,16 +1,17 @@
 ---
 title: "Deals and Discounts"
 date: 2026-04-28T06:34:10.367Z
-modified_date: 2026-12-19T18:00:43.539Z
+modified_date: 2026-12-27T17:44:18.674Z
 tags: ["deals","discounts","tech"]
 hero_image: "/hero/2026-04-28-deals-and-discounts-d15b34.jpg"
 hero_image_credit_name: "Adriana Beckova"
 hero_image_credit_url: "https://www.pexels.com/@adriana-beckova-1584864721"
 visual_keyword: "deals"
 description: "Find the latest deals on tech and more, plus a new rewards app that tracks your every move"
-sources_count: 38
+sources_count: 39
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -76,6 +77,7 @@ The Miles rewards app and other deals and discounts platforms have significant d
 
 ## Updates
 
+- **2026-12-27** — What is NAS used for and is it worth having in your home? ([source](https://www.engadget.com/2353363/what-nas-used-for-worth-having-home-explained/))
 - **2026-12-19** — The Verge’s 2026 holiday gift guide for kids ([source](https://www.theverge.com/gadgets/1056926/best-gifts-for-kids-2026))
 - **2026-12-17** — Apple Arcade keeps getting better with these games for iPhone, iPad, Mac, and more ([source](https://9to5mac.com/2026/12/16/apple-arcade-games-iphone-ipad-mac/))
 - **2026-11-24** — 9to5Mac Daily: November 23, 2026 – Apple agentic AI, spring product rumors ([source](https://9to5mac.com/2026/11/23/daily-november-23-2026/))

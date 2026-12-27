@@ -1,16 +1,17 @@
 ---
 title: "Office gear gets subtle upgrades, from chairs to Kindle"
 date: 2026-04-29T10:17:32.062Z
-modified_date: 2026-11-10T20:45:08.240Z
+modified_date: 2026-12-27T17:44:34.972Z
 tags: ["office","hardware","tech","updates"]
 hero_image: "/hero/2026-04-29-office-gear-gets-subtle-upgrades-from-chairs-to-kindle-f16cbc.jpg"
 hero_image_credit_name: "Alpha En"
 hero_image_credit_url: "https://www.pexels.com/@alphaen"
 visual_keyword: "modern office setup with ergonomic chair, earbuds, smart lighting, and e-reader"
 description: "New Vari Align chair, Galaxy Buds 4 stability patch, Philips Hue SpatialAware lighting, and Kindle dark mode roll out, reshaping the office tech mix."
-sources_count: 13
+sources_count: 14
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ Watch how quickly the Galaxy Buds stability patch expands beyond the initial reg
 
 ## Updates
 
+- **2026-12-27** — Why your phone's camera picks up the flicker of LED lights ([source](https://www.engadget.com/2353356/why-phone-camera-sees-led-flicker/))
 - **2026-11-10** — What is the difference between rest mode and shutdown for your PlayStation 5? ([source](https://www.engadget.com/2307774/playstation-5-shutdown-vs-rest-mode-differences/))
 - **2026-10-29** — Google determines the names for bodies of water in Google Earth (2008) ([source](https://publicpolicy.googleblog.com/2008/04/how-google-determines-names-for-bodies.html))
 - **2026-09-17** — Hister: A private search engine for the pages you visit and the files you keep ([source](https://github.com/asciimoo/hister))

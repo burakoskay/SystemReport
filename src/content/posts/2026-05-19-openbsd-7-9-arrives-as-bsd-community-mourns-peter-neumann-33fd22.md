@@ -1,16 +1,17 @@
 ---
 title: "OpenBSD 7.9 Arrives as BSD Community Mourns Peter Neumann"
 date: 2026-05-19T15:47:16.900Z
-modified_date: 2026-12-04T16:37:13.225Z
+modified_date: 2026-12-27T17:44:26.869Z
 tags: ["openbsd","security","graphics"]
 hero_image: "/hero/2026-05-19-openbsd-7-9-arrives-as-bsd-community-mourns-peter-neumann-33fd22.jpg"
 hero_image_credit_name: "Markus Spiske"
 hero_image_credit_url: "https://www.pexels.com/@markusspiske"
 visual_keyword: "openbsd terminal with code overlay"
 description: "OpenBSD 7.9 ships with fresh updates while the BSD world reflects on Peter Neumann's legacy and the rise of novel graphics demos."
-sources_count: 12
+sources_count: 13
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -43,6 +44,7 @@ OpenBSD 7.9 will be the baseline for the next round of security audits, and the 
 
 ## Updates
 
+- **2026-12-27** — Should you update your PC's BIOS? Here's when it's worth the risk ([source](https://www.engadget.com/2353357/bios-pc-update-should-you-do-it-worth-the-risk/))
 - **2026-12-04** — Uncrustables Is the Nvidia of Snacks ([source](https://www.wired.com/story/uncrustables-is-the-nvidia-of-snacks/))
 - **2026-11-03** — Net worth for people aged 30–33 in the U.S. ([source](https://www.keepingup.com/benchmarks/net-worth/age-30-33))
 - **2026-10-22** — YouTube says it isn’t testing hiding the dislike button ([source](https://www.theverge.com/streaming/1016206/youtube-dislike-button-videos))
