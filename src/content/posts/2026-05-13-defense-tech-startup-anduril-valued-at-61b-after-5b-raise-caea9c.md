@@ -1,19 +1,20 @@
 ---
 title: "Defense Tech Startup Anduril Valued at $61B After $5B Raise"
 date: 2026-05-13T21:33:17.730Z
-modified_date: 2026-12-14T06:01:34.501Z
+modified_date: 2026-12-27T03:52:32.169Z
 tags: ["Defense Tech","Startup","Funding"]
 hero_image: "/hero/2026-05-13-defense-tech-startup-anduril-valued-at-61b-after-5b-raise-caea9c.jpg"
 hero_image_credit_name: "Osman Özavcı"
 hero_image_credit_url: "https://www.pexels.com/@osman"
 visual_keyword: "Defense Tech"
 description: "Anduril, a defense tech startup, raises $5B, doubling its valuation to $61B with $2.2B in revenue in 2025."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-05-13-defense-tech-startup-anduril-valued-at-61b-after-5b-raise-caea9c.mp3"
 audio_bytes: 626774
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -73,6 +74,7 @@ In conclusion, Anduril's latest raise is a significant milestone in the defense 
 
 ## Updates
 
+- **2026-12-27** — Proxmox VE flaw lets container console users run commands as root on the host ([source](https://www.stepsecurity.io/blog/proxmox-cve-2026-157312-spiceterm-console-root))
 - **2026-12-14** — Ask HN: What are you working on? (December 2026) ([source](https://news.ycombinator.com/item?id=50880426))
 - **2026-10-12** — Passkeys are a trap ([source](https://nonfunctional.substack.com/p/passkeys-are-a-trap-do-not-use-them))
 - **2026-10-03** — GrapheneOS has fixed the Android 17 QPR1 kernel performance regression ([source](https://discuss.grapheneos.org/d/42511-grapheneos-has-fixed-the-massive-android-17-qpr1-kernel-performance-regression))

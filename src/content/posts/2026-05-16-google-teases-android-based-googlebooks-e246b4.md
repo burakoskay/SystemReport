@@ -1,16 +1,17 @@
 ---
 title: "Google Teases Android-Based Googlebooks"
 date: 2026-05-16T06:26:13.235Z
-modified_date: 2026-11-05T23:12:25.965Z
+modified_date: 2026-12-27T03:52:11.868Z
 tags: ["Google","Android","Googlebooks","Google I/O"]
 hero_image: "/hero/2026-05-16-google-teases-android-based-googlebooks-e246b4.jpg"
 hero_image_credit_name: "Perfecto Capucine"
 hero_image_credit_url: "https://www.pexels.com/@perfecto-capucine-515848"
 visual_keyword: "Googlebooks"
 description: "Google hints at a new product, potentially an Android-based Googlebooks"
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -46,6 +47,7 @@ The introduction of Googlebooks could be a significant development in the tech i
 
 ## Updates
 
+- **2026-12-27** — Is it safe to leave LED lights on 24/7? ([source](https://www.engadget.com/2353087/is-it-safe-leave-led-lights-on-24-7/))
 - **2026-11-05** — macOS 27.3 Golden Gate public beta 1 now available, here’s everything new ([source](https://9to5mac.com/2026/11/05/macos-27-3-golden-gate-public-beta-1-now-available-heres-everything-new/))
 - **2026-08-20** — Camera Looks on the Pixel 11 delivers what I’ve wanted from Google’s photos for years ([source](https://9to5google.com/2026/08/20/google-pixel-11-camera-looks-thoughts-impressions-results/))
 - **2026-05-19** — Google announces Wear OS 7 ([source](https://www.engadget.com/2177050/google-announces-wear-os-7/))
