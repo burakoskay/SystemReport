@@ -1,16 +1,17 @@
 ---
 title: "YouTube Unleashes the 'Off Switch' for Shorts"
 date: 2026-04-16T05:28:17.434Z
-modified_date: 2026-12-27T17:43:05.734Z
+modified_date: 2026-12-28T09:21:05.157Z
 tags: ["youtube shorts","digital wellness","screen time","user control","tech update"]
 hero_image: "/hero/2026-04-16-youtube-unleashes-the-off-switch-for-shorts-a-win-for-digital-wellness-a41b04.jpg"
 hero_image_credit_name: "Egor Komarov"
 hero_image_credit_url: "https://www.pexels.com/@egorkomarov"
 visual_keyword: "digital wellbeing control"
 description: "YouTube is rolling out a zero-minute time limit for Shorts, allowing users to effectively turn off the short-form video feed and reclaim digital wellness."
-sources_count: 17
+sources_count: 18
 author: "sam-whitfield"
 ---
+
 
 
 
@@ -37,6 +38,7 @@ Ultimately, the rollout of a zero-minute Shorts limit represents a significant w
 
 ## Updates
 
+- **2026-12-28** — US Launches Strike on Cuba ([source](https://www.cnn.com/2026/12/28/politics/live-news/us-cuba-trump-strike-intl-hnk))
 - **2026-12-27** — The Dream of Cold Fusion Is Trying to Rise From the Dead ([source](https://www.wired.com/story/can-the-dream-of-cold-fusion-return-from-the-dead/))
 - **2026-10-30** — The Apple Pencil turned the Duo into my new favorite notebook ([source](https://www.theverge.com/tech/1022894/iphone-duo-apple-pencil-hands-on))
 - **2026-10-26** — Uh-oh, it sounds like the iPhone Duo keeps cracking and users aren’t happy about it ([source](https://techcrunch.com/2026/10/26/uh-oh-it-sounds-like-the-iphone-duo-keeps-cracking-and-users-arent-happy-about-it/))

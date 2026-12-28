@@ -1,16 +1,17 @@
 ---
 title: "House Revolt Kills Warrantless Surveillance Push"
 date: 2026-04-18T12:45:11.756Z
-modified_date: 2026-12-05T10:03:00.206Z
+modified_date: 2026-12-28T09:21:29.515Z
 tags: ["surveillance","Section 702","House revolt"]
 hero_image: "/hero/2026-04-18-house-revolt-kills-warrantless-surveillance-push-4c9e26.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "surveillance"
 description: "House revolt sinks White House bid to extend Section 702, a spy program criticized for targeting Congress members and protesters."
-sources_count: 9
+sources_count: 10
 author: "lena-volkov"
 ---
+
 
 
 
@@ -37,6 +38,7 @@ The expiration of Section 702 raises critical questions about US surveillance an
 
 ## Updates
 
+- **2026-12-28** — M4 Max on Linux: up to 2.8× the battery life ([source](https://axxzywastaken.github.io/aurora-feed/))
 - **2026-12-05** — Google Health 5.14 update rolling out with search function, ‘Today’ updates ([source](https://9to5google.com/2026/12/04/google-health-5-14-update-search-today/))
 - **2026-11-25** — Microsoft declares ‘Code Red’ after huge Outlook outage ([source](https://www.theverge.com/news/1042025/microsoft-code-red-outlook-outage))
 - **2026-10-25** — We should be more ambitious with the software we build ([source](https://danluu.com/ambitious/))

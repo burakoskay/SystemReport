@@ -1,18 +1,19 @@
 ---
 title: "The Militarization of Compute"
 date: 2026-04-20T08:00:00.000Z
-modified_date: 2026-12-04T07:04:35.648Z
+modified_date: 2026-12-28T09:20:49.057Z
 tags: ["editorial","geopolitics","ai infrastructure","data centers","hormuz","middle east"]
 hero_image: "/hero/2026-04-20-the-militarization-of-compute-a1f2e7.jpg"
 hero_image_credit_name: "Robert So"
 hero_image_credit_url: "https://www.pexels.com/@robertkso"
 visual_keyword: "container ship silhouette crossing a narrow strait at dusk, distant refinery flares and data-center roofs on the horizon, cinematic"
 description: "Drone-struck AWS data centers and a closed strait end the era of treating hyperscale compute as benign real estate. The compute-state has replaced the petro-state."
-sources_count: 88
+sources_count: 89
 dek: "How the ceasefire collapse in the Strait of Hormuz upends global AI infrastructure."
 author: "elena-marchetti"
 format: "editorial"
 ---
+
 
 
 
@@ -209,6 +210,7 @@ The technology industry must formally abandon the illusion of geopolitical neutr
 
 ## Updates
 
+- **2026-12-28** — The purpose of the four colored dots button on your Samsung remote ([source](https://www.engadget.com/2353332/samsung-remote-four-colored-dots-button-purpose/))
 - **2026-12-04** — Tesla shareholders lavish praise on Elon Musk and his robots — and avoid SpaceX merger talks ([source](https://www.theverge.com/transportation/1049833/tesla-shareholder-meeting-spacex-merger-silence))
 - **2026-11-13** — Inside the 42-Year Journey to Bring ‘Neuromancer’ to the Screen ([source](https://www.wired.com/story/exclusive-apple-tv-neuromancer-creator-interviews/))
 - **2026-10-01** — The Real Threat to the Midterms Is Regular Americans Thinking Violence Is the Answer ([source](https://www.wired.com/story/the-real-threat-to-the-midterms-is-regular-americans-thinking-violence-is-the-answer/))
