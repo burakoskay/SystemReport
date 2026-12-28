@@ -1,16 +1,17 @@
 ---
 title: "Starship's final test flight clears the way for bigger rockets"
 date: 2026-08-20T01:15:18.539Z
-modified_date: 2026-11-28T22:21:09.285Z
+modified_date: 2026-12-28T20:35:35.610Z
 tags: ["space","starship","nasa","satellite-junk","spaceflight"]
 hero_image: "/hero/2026-08-20-starship-s-final-test-flight-clears-the-way-for-bigger-rockets-b72f04.jpg"
 hero_image_credit_name: "SpaceX"
 hero_image_credit_url: "https://www.pexels.com/@spacex"
 visual_keyword: "SpaceX Starship rocket launching against a sunset sky at Starbase Texas"
 description: "SpaceX’s Oct 13 Starship test ends Version 2, NASA rescues stranded ISS crew, and researchers warn megaconstellations could thin Earth’s magnetosphere."
-sources_count: 5
+sources_count: 6
 author: "sam-whitfield"
 ---
+
 
 
 ## Starship’s swan song
@@ -43,4 +44,5 @@ SpaceX plans to fly the larger Version 3 Starship in 2025, with a full orbital
 
 ## Updates
 
+- **2026-12-28** — MagSafe Monday: The HiWe wallet is my new everyday carry thanks to room for cash, 9 cards, and Find My ([source](https://9to5mac.com/2026/12/28/the-hiwe-wallet-is-my-everyday-carry-thanks-to-room-for-cash-9-cards-and-find-my/))
 - **2026-11-28** — People are pissed about Shrek 5’s new look ([source](https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look))

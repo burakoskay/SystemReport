@@ -1,19 +1,20 @@
 ---
 title: "Apple Ramps A18 Pro Chip Production"
 date: 2026-05-07T14:33:24.980Z
-modified_date: 2026-11-27T22:28:36.495Z
+modified_date: 2026-12-28T20:33:54.979Z
 tags: ["Apple","TSMC","Samsung","MacBook Neo"]
 hero_image: "/hero/2026-05-07-apple-ramps-a18-pro-chip-production-8b7664.jpg"
 hero_image_credit_name: "Mateusz Taciak"
 hero_image_credit_url: "https://www.pexels.com/@mateusz-taciak-41036954"
 visual_keyword: "Apple MacBook Neo"
 description: "Apple increases A18 Pro chip production for MacBook Neo, citing strong demand. The move impacts TSMC and potentially Samsung."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-05-07-apple-ramps-a18-pro-chip-production-8b7664.mp3"
 audio_bytes: 577873
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -72,6 +73,7 @@ The A18 Pro chip is a key component of the MacBook Neo, providing high-performan
 
 ## Updates
 
+- **2026-12-28** — Springer Nature’s websites have been offline for days after a cyberattack ([source](https://www.theverge.com/tech/1062898/springer-nature-outage-cyberattack))
 - **2026-11-27** — Allstate has been suffering an outage since Monday ([source](https://www.theverge.com/tech/1044612/allstate-has-been-suffering-an-outage-since-monday))
 - **2026-10-25** — 8BitDo's latest button-only arcade controller is now up for pre-order ([source](https://www.engadget.com/2296362/8bitdos-latest-button-only-arcade-controller-is-now-up-for-preorder/))
 - **2026-06-06** — iFixit tears down fake Apple Watch Ultra 3, AirPods Max 2, and AirPods Pro 3 ([source](https://9to5mac.com/2026/06/05/ifixit-tears-down-fake-apple-watch-ultra-3-airpods-max-2-and-airpods-pro-3/))

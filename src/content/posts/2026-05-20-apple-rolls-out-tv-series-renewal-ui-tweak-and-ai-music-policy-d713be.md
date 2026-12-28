@@ -1,16 +1,17 @@
 ---
 title: "Apple rolls out TV series renewal, UI tweak, and AI music policy"
 date: 2026-05-20T22:16:47.575Z
-modified_date: 2026-12-21T03:35:01.078Z
+modified_date: 2026-12-28T20:36:42.934Z
 tags: ["apple","tvos","music","ai","streaming"]
 hero_image: "/hero/2026-05-20-apple-rolls-out-tv-series-renewal-ui-tweak-and-ai-music-policy-d713be.jpg"
 hero_image_credit_name: "Jakub Zerdzicki"
 hero_image_credit_url: "https://www.pexels.com/@jakubzerdzicki"
 visual_keyword: "Apple TV interface with larger text overlay on a living room screen"
 description: "Apple TV renews Knife Edge, tvOS 27 adds Larger Text, and Apple Music outlines AI fairness steps."
-sources_count: 32
+sources_count: 33
 author: "maya-chen"
 ---
+
 
 
 
@@ -79,6 +80,7 @@ Track the October rollout of tvOS 27 for user feedback on Larger Text. Watch for
 
 ## Updates
 
+- **2026-12-28** — Nothing Phone (4c) goes official with just 4GB of RAM, headphone jack for $250 ([source](https://9to5google.com/2026/12/28/nothing-phone-4c-specs-price/))
 - **2026-12-21** — This website sells Apple products you can't buy from Apple itself ([source](https://www.engadget.com/2345214/apple-unsold-products/))
 - **2026-12-09** — Apple says EU stretched antitrust law ‘beyond breaking point’ in $2B Spotify case ([source](https://9to5mac.com/2026/12/09/apple-says-eu-stretched-antitrust-law-beyond-breaking-point-in-2b-spotify-case/))
 - **2026-12-08** — The Verge’s favorite holiday gifts that cost $50 or less ([source](https://www.theverge.com/gadgets/1023471/best-gifts-under-50-2026))

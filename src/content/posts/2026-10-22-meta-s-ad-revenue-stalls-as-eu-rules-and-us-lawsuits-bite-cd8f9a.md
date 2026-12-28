@@ -1,18 +1,20 @@
 ---
 title: "Meta's ad revenue stalls as EU rules and US lawsuits bite"
 date: 2026-10-22T23:00:26.546Z
+modified_date: 2026-12-28T20:35:02.295Z
 tags: ["meta","advertising","regulation","europe","us"]
 hero_image: "/hero/2026-10-22-meta-s-ad-revenue-stalls-as-eu-rules-and-us-lawsuits-bite-cd8f9a.jpg"
 hero_image_credit_name: "Jan van der Wolf"
 hero_image_credit_url: "https://www.pexels.com/@jan-van-der-wolf-11680885"
 visual_keyword: "Meta office building under cloudy sky with digital ad icons fading"
 description: "Meta sees ad revenue slow after EU's less‑personalized ads rule, faces a $25 billion fine and a state lawsuit over scam ads."
-sources_count: 6
-author: "ryan-tanaka"
+sources_count: 7
 audio_path: "/audio/2026-10-22-meta-s-ad-revenue-stalls-as-eu-rules-and-us-lawsuits-bite-cd8f9a.mp3"
 audio_bytes: 605457
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 Meta's ad revenue slowed this quarter, and the dip lines up with two regulatory fronts tightening around the company.
 
@@ -45,3 +47,7 @@ Historically, Meta has relied on a “walled garden” model where user data fue
 ## What to watch next
 
 The next earnings call will reveal whether Meta can stabilize ad revenue without the granular data it once wielded. Courts in New Mexico and Rhode Island will issue rulings on the fine and the scam‑ad lawsuit, respectively, within the next six months. Finally, the European Commission is expected to publish guidance on how the Less‑Personalized Ads model should be implemented, a document that could tighten or relax the current constraints. Tracking these decisions will show whether Meta can adapt its ad engine or whether the regulatory tide will force a more fundamental redesign of its business model.
+
+## Updates
+
+- **2026-12-28** — How to stop the endless spinning wheel on your MacBook Pro ([source](https://www.engadget.com/2354284/how-stop-endless-spinning-wheel-macbook-pro/))
