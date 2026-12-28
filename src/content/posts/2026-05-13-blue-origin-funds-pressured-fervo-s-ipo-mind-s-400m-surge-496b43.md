@@ -1,16 +1,17 @@
 ---
 title: "Blue Origin Funds Pressured; Fervo's IPO, Mind's $400M Surge"
 date: 2026-05-13T18:13:30.867Z
-modified_date: 2026-10-02T17:17:27.690Z
+modified_date: 2026-12-28T01:54:45.454Z
 tags: ["blue-origin","fervo-energy","mind-robotics","funding-trends","geothermal-energy"]
 hero_image: "/hero/2026-05-13-blue-origin-funds-pressured-fervo-s-ipo-mind-s-400m-surge-496b43.jpg"
 hero_image_credit_name: "SpaceX"
 hero_image_credit_url: "https://www.pexels.com/@spacex"
 visual_keyword: "space rocket and geothermal power plant with robotic arm in the background"
 description: "Blue Origin faces funding pressure as geothermal startup Fervo Energy and Mind Robotics secure major investments."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 
 Blue Origin may need outside investors to meet its rocket launch targets. The company's founder, Jeff Bezos, hasn't been able to fund its ambitions alone, according to reports. Meanwhile, geothermal startup Fervo Energy saw its stock jump 33% on its IPO debut, and Mind Robotics just raised another $400 million.
@@ -41,4 +42,5 @@ Blue Origin's funding situation will crystallize in the next six months. If the 
 
 ## Updates
 
+- **2026-12-28** — What is a SATA drive and how long do they typically last? ([source](https://www.engadget.com/2353073/sata-hard-drive-what-is-why-outdated/))
 - **2026-10-02** — AT&T claims iOS 27.0.1 fixes iPhone 18 Pro Max cellular issues, but users disagree ([source](https://9to5mac.com/2026/10/02/att-claims-ios-27-0-1-fixes-iphone-18-pro-max-cellular-issues-but-users-disagree/))
