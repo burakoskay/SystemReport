@@ -1,16 +1,17 @@
 ---
 title: "Google Photos Adds AI-Powered Wardrobe on Motorola Razr 2026"
 date: 2026-04-29T17:43:51.430Z
-modified_date: 2026-12-17T01:15:29.091Z
+modified_date: 2026-12-29T22:00:33.128Z
 tags: ["Google Photos","AI-Powered Wardrobe","Motorola Razr 2026","Fashion Industry"]
 hero_image: "/hero/2026-04-29-google-photos-adds-ai-powered-wardrobe-on-motorola-razr-2026-ebf67b.jpg"
 hero_image_credit_name: "Jonas Thomann"
 hero_image_credit_url: "https://www.pexels.com/@jonast"
 visual_keyword: "Google Photos Wardrobe"
 description: "Google Photos adds Wardrobe tool to digitize closets and suggest outfits"
-sources_count: 16
+sources_count: 17
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -43,6 +44,7 @@ The launch of Wardrobe also has implications for the broader tech industry. For 
 
 ## Updates
 
+- **2026-12-29** — What is the difference between a serial port and a parallel port? ([source](https://www.engadget.com/2354740/serial-port-vs-parallel-port-differences/))
 - **2026-12-17** — Alexa is coming to the Amazon Photos app ([source](https://www.theverge.com/tech/1057600/amazon-alexa-smart-assistant-photos-mobile-app-search))
 - **2026-12-15** — Skylight’s latest smart calendars have returned to their best price of the year ([source](https://www.theverge.com/gadgets/1056431/skylight-digital-calendar-15-inch-max-holiday-2026-sale-deal))
 - **2026-11-26** — WhatsApp’s new scheduled messages let you choose the right time to send ([source](https://www.theverge.com/tech/1042532/whatsapp-scheduled-messages))

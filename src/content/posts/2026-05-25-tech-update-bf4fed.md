@@ -1,16 +1,17 @@
 ---
 title: "Tech Update"
 date: 2026-05-25T17:48:41.236Z
-modified_date: 2026-07-26T17:10:25.283Z
+modified_date: 2026-12-29T22:00:47.683Z
 tags: ["AI","automation","tech industry"]
 hero_image: "/hero/2026-05-25-tech-update-bf4fed.jpg"
 hero_image_credit_name: "Kindel Media"
 hero_image_credit_url: "https://www.pexels.com/@kindelmedia"
 visual_keyword: "AI"
 description: "Recent tech news and updates, including ClickUp's mass layoff and Nvidia's ChatRTX update"
-sources_count: 7
+sources_count: 8
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -49,4 +50,5 @@ In conclusion, the tech industry is undergoing significant changes, driven by in
 
 ## Updates
 
+- **2026-12-29** — Should you back up your security camera to an external drive? ([source](https://www.engadget.com/2354618/should-you-back-up-security-camera-external-drive/))
 - **2026-07-26** — The Best Subscription-Free Home Security Cameras I’ve Tried ([source](https://www.wired.com/story/best-subscription-free-security-cameras/))

@@ -1,18 +1,20 @@
 ---
 title: "Millions Skip GLP‑1 Prescriptions as Cost Battles Policy Promises"
 date: 2026-11-15T22:30:26.825Z
+modified_date: 2026-12-29T22:00:40.319Z
 tags: ["glp-1","drug pricing","health policy"]
 hero_image: "/hero/2026-11-15-millions-skip-glp-1-prescriptions-as-cost-battles-policy-promises-5b27b5.jpg"
 hero_image_credit_name: "Kampus Production"
 hero_image_credit_url: "https://www.pexels.com/@kampus"
 visual_keyword: "patient holding prescription pen with price tag overlay"
 description: "Cost barriers force millions of Americans to abandon GLP‑1 drugs, clashing with Democratic vows to curb prescription prices."
-sources_count: 4
-author: "ryan-tanaka"
+sources_count: 5
 audio_path: "/audio/2026-11-15-millions-skip-glp-1-prescriptions-as-cost-battles-policy-promises-5b27b5.mp3"
 audio_bytes: 579753
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Non‑adherence spikes as patients grapple with cost
 Millions of Americans are not taking their GLP‑1 drugs as prescribed. The gap between clinical benefit and real‑world use is widening, and the fallout is already visible in pharmacies and clinics.
@@ -43,6 +45,9 @@ Even if Congress passes pricing legislation, the rollout will be slow. Manufactu
 ## What to watch
 Watch the House health‑care subcommittee as it drafts any pricing bill. The language around “price negotiation” and “reference pricing” will signal how aggressive the approach will be. Also monitor the FDA’s stance on imported or compounded GLP‑1 products, as tighter regulation could either protect patients or further restrict access. The next election cycle will test whether the Democratic promise translates into measurable reductions in out‑of‑pocket costs for GLP‑1 users.
 
+## Updates
+
+- **2026-12-29** — Google says a hacker stole code from two of its Gemini AI models ([source](https://www.engadget.com/2358887/google-says-a-hacker-stole-code-from-two-of-its-gemini-ai-models/))
 
 [^1]: [corconinternational.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFRmTx7T7a4zCZVXRkVbS-rK95Z170Q61Hx4UTs5zdeVbdRTHAcbpCXPFX3CG5n2J9wDqGvSxPbGdDrSygO9xqk3pvDGgb2eIjAycJbj5rOUmtpXu7On0tXX5wzlUoa2WsQzzlXwdeQmm_RHipqmO_krMWQlXevIEl2M4ICBviACrsp7oQ=)
 [^2]: [drugdiscoverynews.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQHLQa5ykIDRlZk3Z-kWLCBVdxZmuesVmb_ELCkZxyXfMNBmMkmCeKaedWVrqWPii4uwPW6bo0mEA0fDbssJV5WWyBQ5-yT6k0YIknQJpTeyo7F4LdVLNy3TGTegtE9DujFsAOtUHF9_OEsEbds6KXP7C4dCsx9EkextqTKsZnU4zh_D3Qw_cZ0Qtnf9sIz-suqcyFWhFM4iNvbrs_sO35BAn3ygBCJp4dUYH-s=)

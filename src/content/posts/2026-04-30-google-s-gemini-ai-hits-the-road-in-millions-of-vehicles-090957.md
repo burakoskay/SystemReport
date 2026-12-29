@@ -1,16 +1,17 @@
 ---
 title: "Google's Gemini AI Hits the Road in Millions of Vehicles"
 date: 2026-04-30T19:44:27.553Z
-modified_date: 2026-12-27T21:48:24.355Z
+modified_date: 2026-12-29T22:00:18.606Z
 tags: ["Google","Gemini AI","Artificial Intelligence","Automotive"]
 hero_image: "/hero/2026-04-30-google-s-gemini-ai-hits-the-road-in-millions-of-vehicles-090957.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "Google Gemini AI"
 description: "Google's Gemini AI assistant is rolling out to millions of vehicles, bringing conversational AI to the driving experience."
-sources_count: 16
+sources_count: 17
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -63,6 +64,7 @@ The rollout of Google's Gemini AI assistant to millions of vehicles marks a sign
 
 ## Updates
 
+- **2026-12-29** — The meaning behind the little arrow icons on your Android phone ([source](https://www.engadget.com/2355523/little-arrow-icons-meaning-android-phone/))
 - **2026-12-27** — 6 of the biggest issues with buying digital-only PS5 and Xbox consoles ([source](https://www.engadget.com/2354321/biggest-issues-buying-digital-ps5-xbox-consoles/))
 - **2026-12-03** — Roblox is now playable through Google Chrome in beta with no installs needed ([source](https://9to5google.com/2026/12/02/roblox-web-google-chrome-public-beta/))
 - **2026-09-18** — Meta’s Muse hits Mac, letting the AI take actions on your computer ([source](https://techcrunch.com/2026/09/18/metas-muse-hits-mac-letting-the-ai-take-actions-on-your-computer/))

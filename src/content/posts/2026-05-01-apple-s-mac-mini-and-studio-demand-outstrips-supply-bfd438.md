@@ -1,19 +1,20 @@
 ---
 title: "Apple's Mac Mini and Studio Demand Outstrips Supply"
 date: 2026-05-01T17:03:45.538Z
-modified_date: 2026-11-27T13:25:26.822Z
+modified_date: 2026-12-29T22:01:09.216Z
 tags: ["Apple","Mac Mini","Studio","Chip Shortage","AI"]
 hero_image: "/hero/2026-05-01-apple-s-mac-mini-and-studio-demand-outstrips-supply-bfd438.jpg"
 hero_image_credit_name: "Tranmautritam"
 hero_image_credit_url: "https://www.pexels.com/@tranmautritam"
 visual_keyword: "Mac Studio"
 description: "Apple faces chip shortages and high demand for Mac mini and Studio, causing delays. The company is working to meet demand."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-05-01-apple-s-mac-mini-and-studio-demand-outstrips-supply-bfd438.mp3"
 audio_bytes: 577664
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -98,6 +99,7 @@ The situation highlights the complexities of the technology industry and the nee
 
 ## Updates
 
+- **2026-12-29** — How to watch the New Year’s Eve ball drop for free on Apple TV, iPhone, and iPad ([source](https://9to5mac.com/2026/12/29/watch-new-years-eve-ball-drop-free-apple-tv-iphone-ipad/))
 - **2026-11-27** — Some of our favorite Sony, LG, and TCL TVs are over 50 percent off for Black Friday ([source](https://www.theverge.com/gadgets/1042744/best-black-friday-tv-deals-2026))
 - **2026-11-26** — Google’s patent for custom AI video feeds paints a bleak picture of entertainment’s future ([source](https://www.theverge.com/entertainment/1042221/google-my-channel-ai-video-patent))
 - **2026-09-22** — Stolen passwords are exposing America’s water providers to hackers ([source](https://techcrunch.com/2026/09/22/stolen-passwords-are-exposing-americas-water-providers-to-hackers/))

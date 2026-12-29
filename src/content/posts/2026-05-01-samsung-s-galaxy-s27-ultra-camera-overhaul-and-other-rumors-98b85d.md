@@ -1,19 +1,20 @@
 ---
 title: "Samsung's Galaxy S27 Ultra Camera Overhaul and Other Rumors"
 date: 2026-05-01T09:52:32.145Z
-modified_date: 2026-12-04T07:05:55.840Z
+modified_date: 2026-12-29T22:01:52.664Z
 tags: ["samsung","galaxy s27 ultra","galaxy book","galaxy a27"]
 hero_image: "/hero/2026-05-01-samsung-s-galaxy-s27-ultra-camera-overhaul-and-other-rumors-98b85d.jpg"
 hero_image_credit_name: "Themba Mtegha"
 hero_image_credit_url: "https://www.pexels.com/@thembaforfun"
 visual_keyword: "Samsung Galaxy S27 Ultra camera"
 description: "Samsung's upcoming Galaxy S27 Ultra may feature a camera overhaul, ditching its 3x telephoto lens. Other rumors include new Galaxy Book laptops running Android and details on the Galaxy A27 and Z Flip 8."
-sources_count: 22
+sources_count: 23
 audio_path: "/audio/2026-05-01-samsung-s-galaxy-s27-ultra-camera-overhaul-and-other-rumors-98b85d.mp3"
 audio_bytes: 671705
 author: "david-okafor"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -70,6 +71,7 @@ The next few months will be crucial for Samsung as it unveils its new products a
 
 ## Updates
 
+- **2026-12-29** — Samsung’s latest Galaxy Buds Pro update introduces hearing aid support ([source](https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/))
 - **2026-12-04** — Tecno’s new camera concepts could make future phones lighter, thinner, and more powerful ([source](https://9to5google.com/2026/12/03/tecnos-new-camera-concepts-could-make-future-phones-lighter-thinner-and-more-powerful/))
 - **2026-11-18** — Satya Nadella says he’s AGI-pilled now ([source](https://www.theverge.com/tech/1036111/satya-nadella-says-hes-agi-pilled-now))
 - **2026-10-26** — Samsung reportedly slashes production plans for millions of Galaxy phones ([source](https://9to5google.com/2026/10/26/samsung-report-production-cuts-mid-range-galaxy-phones/))

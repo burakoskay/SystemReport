@@ -1,19 +1,20 @@
 ---
 title: "Musk Sues OpenAI"
 date: 2026-04-30T03:37:44.124Z
-modified_date: 2026-10-07T18:19:47.281Z
+modified_date: 2026-12-29T22:00:03.851Z
 tags: ["AI","Elon Musk","OpenAI"]
 hero_image: "/hero/2026-04-30-musk-sues-openai-6427d9.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "AI"
 description: "Elon Musk's lawsuit against OpenAI alleges breach of contract, seeking $134bn in damages"
-sources_count: 10
+sources_count: 11
 audio_path: "/audio/2026-04-30-musk-sues-openai-6427d9.mp3"
 audio_bytes: 660420
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -65,6 +66,7 @@ The outcome of the lawsuit will have significant implications for the future of 
 
 ## Updates
 
+- **2026-12-29** — Wooting’s 100HE is its next full-size keyboard, coming in 2027 ([source](https://www.theverge.com/tech/1063259/wooting-100he-gaming-keyboard))
 - **2026-10-07** — Tony Fadell on why the first wave of AI gadgets failed — and what comes next ([source](https://techcrunch.com/2026/10/07/tony-fadell-on-why-the-first-wave-of-ai-gadgets-failed-and-what-comes-next/))
 - **2026-07-31** — Show HN: Distilling DeepSeek into GPT-OSS doesn't transfer censorship. Try it ([source](https://www.ctgt.ai/research/distillation-censorship-transfer))
 - **2026-05-21** — Who gets to own the Luigi Mangione story? ([source](https://www.theverge.com/news/935598/luigi-mangione-new-york-case-press-credentials-supporters))
