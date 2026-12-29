@@ -1,19 +1,20 @@
 ---
 title: "Psyche Spacecraft"
 date: 2026-05-24T04:03:35.952Z
-modified_date: 2026-11-03T17:36:34.428Z
+modified_date: 2026-12-29T14:23:39.202Z
 tags: ["NASA","Psyche Spacecraft","Asteroid Exploration"]
 hero_image: "/hero/2026-05-24-psyche-spacecraft-8df8a8.jpg"
 hero_image_credit_name: "Paul Seling"
 hero_image_credit_url: "https://www.pexels.com/@paulseling"
 visual_keyword: "Psyche Spacecraft"
 description: "NASA's Psyche spacecraft is on a mission to explore a metal-rich asteroid, testing new technologies and expanding our understanding of the universe."
-sources_count: 11
+sources_count: 12
 audio_path: "/audio/2026-05-24-psyche-spacecraft-8df8a8.mp3"
 audio_bytes: 596890
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -59,6 +60,7 @@ The successful test of the DSOC system on the Psyche spacecraft has significant 
 
 ## Updates
 
+- **2026-12-29** — The Aeon Pro is an elite controller for the gamer who has everything else ([source](https://www.theverge.com/tech/1059344/steelseries-aeon-pro-xbox-pc-controller-review))
 - **2026-11-03** — The Elder Scrolls VI officially has a name: Sentinel ([source](https://www.theverge.com/news/1025273/the-elder-scrolls-vi-sentinel-name-announcement))
 - **2026-09-27** — OpenAI agents tried to ‘bruteforce’ a UN website ([source](https://www.theverge.com/ai-artificial-intelligence/1001178/openai-agents-bruteforce-un-website))
 - **2026-09-12** — iPhone Duo can add fake bezel to the outside screen for better case compatibility ([source](https://9to5mac.com/2026/09/12/iphone-duo-fake-bezel-case-compatibility/))

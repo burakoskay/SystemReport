@@ -1,16 +1,17 @@
 ---
 title: "macOS VM Benchmarks and Open-Source Burnout Reports"
 date: 2026-05-02T15:01:15.209Z
-modified_date: 2026-12-15T21:05:43.036Z
+modified_date: 2026-12-29T14:25:30.982Z
 tags: ["macos","virtualization","open-source","burnout","environment-variables"]
 hero_image: "/hero/2026-05-02-macos-vm-benchmarks-and-open-source-burnout-reports-ed4e70.jpg"
 hero_image_credit_name: "Lukas Blazek"
 hero_image_credit_url: "https://www.pexels.com/@goumbik"
 visual_keyword: "macos virtual machine benchmark charts with 15% performance gap overlay"
 description: "macOS virtualization benchmarks reveal 15% native performance gap while open-source burnout survey highlights systemic strain."
-sources_count: 24
+sources_count: 25
 author: "maya-chen"
 ---
+
 
 
 
@@ -61,6 +62,7 @@ For environment variable conflicts[^3] [2], Microsoft's 2024 Windows 11 update i
 
 ## Updates
 
+- **2026-12-29** — OpenRouter for Uncensored Models ([source](https://openuncensored.com))
 - **2026-12-15** — Neanderthals used ocher to work reindeer hides during the last Ice Age ([source](https://arstechnica.com/science/2026/12/neanderthals-used-ocher-to-work-reindeer-hides-during-the-last-ice-age/))
 - **2026-12-05** — Measuring model capabilities for pacing the frontier ([source](https://www.anthropic.com/research/measuring-capabilities-pacing-frontier))
 - **2026-11-28** — Audible removes download option for purchased audiobooks ([source](https://consumerrights.wiki/w/Audible_removes_download_option_for_purchased_audiobooks))

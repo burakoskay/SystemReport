@@ -1,19 +1,20 @@
 ---
 title: "Scapia Secures $63M Funding"
 date: 2026-05-21T09:52:21.783Z
-modified_date: 2026-11-04T13:38:40.163Z
+modified_date: 2026-12-29T14:25:03.566Z
 tags: ["Travel Payments","Indian Market","Digital Payments"]
 hero_image: "/hero/2026-05-21-scapia-secures-63m-funding-1dd046.jpg"
 hero_image_credit_name: "Rodolfo Clix"
 hero_image_credit_url: "https://www.pexels.com/@rodolfoclix"
 visual_keyword: "Scapia"
 description: "Scapia raises $63M, doubles valuation"
-sources_count: 6
+sources_count: 7
 audio_path: "/audio/2026-05-21-scapia-secures-63m-funding-1dd046.mp3"
 audio_bytes: 599816
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -46,6 +47,7 @@ The Indian travel payments market has undergone significant changes in recent ye
 
 ## Updates
 
+- **2026-12-29** — Those times the US military tried to shoot down the planet Venus ([source](https://news.txst.edu/research-and-innovation/2026/us-military-tried-to-shoot-down-the-planet-venus.html))
 - **2026-11-04** — I Tried Amazon’s New Kindles. Buy This Accessory Instead (2026) ([source](https://www.wired.com/story/finally-a-kindle-page-turner/))
 - **2026-10-07** — The 13 Amazon Device Deals Actually Worth Snagging This Prime Day (2026) ([source](https://www.wired.com/story/best-amazon-alexa-device-deals-prime-day-10-07-2026/))
 - **2026-10-01** — NYC's click-to-cancel rule is now in effect to save consumers from subscription hell ([source](https://www.engadget.com/2274831/nycs-click-to-cancel-rule-is-now-in-effect-to-save-consumers-from-subscription-hell/))

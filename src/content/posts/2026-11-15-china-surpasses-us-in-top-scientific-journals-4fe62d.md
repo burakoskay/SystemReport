@@ -1,18 +1,20 @@
 ---
 title: "China Surpasses US in Top Scientific Journals"
 date: 2026-11-15T16:52:56.145Z
+modified_date: 2026-12-29T14:24:35.360Z
 tags: ["china","science","research","academic-publishing"]
 hero_image: "/hero/2026-11-15-china-surpasses-us-in-top-scientific-journals-4fe62d.jpg"
 hero_image_credit_name: "Yaroslav Shuraev"
 hero_image_credit_url: "https://www.pexels.com/@yaroslav-shuraev"
 visual_keyword: "scientist reviewing journal articles in a modern lab"
 description: "Chinese institutions now outpublish US peers in Nature and Science journals, raising questions about research quality and geopolitical rivalry."
-sources_count: 5
-author: "elena-marchetti"
+sources_count: 6
 audio_path: "/audio/2026-11-15-china-surpasses-us-in-top-scientific-journals-4fe62d.mp3"
 audio_bytes: 633043
+author: "elena-marchetti"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## A new balance of power in elite science publishing
 Chinese institutions have overtaken US researchers in the number of papers appearing in Nature and Science journals. The shift signals a strategic realignment of global research output that could reshape funding, collaboration, and policy.
@@ -37,6 +39,9 @@ The 1996 Telecom Act deregulated a critical industry, spurring both competition 
 ## What to watch next
 The full Nature Index data for 2022 will be released later this year, offering a clearer picture of whether the April snapshot was an anomaly or a lasting trend.[^1] US policymakers are expected to tighten the China Initiative, potentially increasing the number of dismissed scientists. Meanwhile, Chinese ministries will likely announce further funding boosts in the next five‑year plan. Tracking the volume of retractions, the pace of collaborative papers, and the outcomes of the upcoming data release will indicate whether the surge in quantity can be reconciled with a commitment to quality.
 
+## Updates
+
+- **2026-12-29** — Getting Government Contracts Is the New Government Efficiency ([source](https://www.wired.com/story/expired-tired-wired-government-efficiency-contracts/))
 
 [^1]: [theguardian.com](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQFEY9yo9gRQlDhsHDMH-zWjUKrhCENkslBh_AeLzFz8MzK88qSURbHykfTk1tkZ3hfcZqlkzWyGkP2Gh4eoseDr21L9C-4sV_7LCXe5wFPajKZ6sw5RcgBLHmJOSKwcNt4PFavxjFz_EgX5x3Nnkzxla5vSJEZmBrxihaPS6UnPR6xJZrF7GkWkO-1NPN-QNYMRjj9PQX_QUYPJSM7PgxZFRNyjv_SDIm2ytm4=)
 [^2]: [nigeria-today.ng](https://vertexaisearch.cloud.google.com/grounding-api-redirect/AUZIYQEdqIIG25xegJie3_3YDTEmxzqQeIaHXk2PqyTT0mbKh5UgMf4akXQGLS8Z8IYhJBLTNGhBt1-IglXUt1a7pidMNueHIxqmFtnO0eMP6TZiUVgcjdtCT2G77sJLu-gZvRP6Lq73hbpEtelmHzJ671dGnkBAHygJXRTxQN0_USsWFB6JQJrf9K45N9v0Bs6oGN2AgbT_ccOUMA7W4E5pVv9qtAgl)

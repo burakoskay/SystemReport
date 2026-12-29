@@ -1,19 +1,20 @@
 ---
 title: "AMD Prices Ryzen AI Halo PC at $3,999, Competes with Nvidia"
 date: 2026-05-21T04:11:03.004Z
-modified_date: 2026-12-22T10:57:45.307Z
+modified_date: 2026-12-29T14:24:25.875Z
 tags: ["AI","AMD","Nvidia"]
 hero_image: "/hero/2026-05-21-amd-prices-ryzen-ai-halo-pc-at-3-999-competes-with-nvidia-bc1d12.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "AI"
 description: "AMD launches $3,999 Ryzen AI Halo PC, targets Nvidia's DGX Spark, as Adobe rolls out on-device AI in Photoshop 27.7."
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-05-21-amd-prices-ryzen-ai-halo-pc-at-3-999-competes-with-nvidia-bc1d12.mp3"
 audio_bytes: 663346
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -79,6 +80,7 @@ The downstream implications of the Ryzen AI Halo PC and Adobe's on-device AI fea
 
 ## Updates
 
+- **2026-12-29** — I Wore Arc’teryx’s New Sperro SV Hard Shell for a Month: Here’s What I Learned ([source](https://www.wired.com/story/arcteryx-sperro-sv-system-0/))
 - **2026-12-22** — The Best Multiuse Air Purifier for Home in 2026: BlueAir, Rabbit Air, Dreame ([source](https://www.wired.com/story/best-multi-use-air-purifier/))
 - **2026-12-19** — Extended warranties aren't always the best bang for the buck – do this instead ([source](https://www.engadget.com/2345257/extended-warranty-alternatives-best-value/))
 - **2026-11-09** — Here’s the full text of Jensen Huang’s memo to Nvidia ([source](https://www.theverge.com/ai-artificial-intelligence/1029595/full-text-jensen-huang-affair-memo-nvidia))

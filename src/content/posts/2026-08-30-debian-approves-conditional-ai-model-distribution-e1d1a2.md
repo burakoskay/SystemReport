@@ -1,16 +1,17 @@
 ---
 title: "Debian Approves Conditional AI Model Distribution"
 date: 2026-08-30T03:06:05.259Z
-modified_date: 2026-10-16T22:26:00.849Z
+modified_date: 2026-12-29T14:24:06.989Z
 tags: ["debian","ai","free‑software"]
 hero_image: "/hero/2026-08-30-debian-approves-conditional-ai-model-distribution-e1d1a2.jpg"
 hero_image_credit_name: "Reza Tavakoli"
 hero_image_credit_url: "https://www.pexels.com/@rezatavakoli"
 visual_keyword: "debconf hall with developers debating AI policy"
 description: "Debian members vote to allow AI models that include training data, sparking debate over free‑software compliance and future policy."
-sources_count: 6
+sources_count: 7
 author: "maya-chen"
 ---
+
 
 
 Debian members approved a General Resolution that permits the distribution of generative‑AI models only when the training data is provided alongside the model. The vote marks the first concrete step the distro has taken on the AI question.
@@ -61,4 +62,5 @@ The decision will shape the balance between openness and legal safety in one of 
 
 ## Updates
 
+- **2026-12-29** — The movies we couldn’t stop talking about in 2026 ([source](https://www.theverge.com/entertainment/1055966/2026-movies-best-most-important))
 - **2026-10-16** — Report: Apple’s antitrust negotiations with the DOJ spark concerns of a weak settlement ([source](https://9to5mac.com/2026/10/16/report-apples-antitrust-negotiations-with-the-doj-spark-concerns-of-a-weak-settlement/))

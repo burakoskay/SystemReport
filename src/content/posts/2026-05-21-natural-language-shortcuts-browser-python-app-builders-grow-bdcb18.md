@@ -1,16 +1,17 @@
 ---
 title: "Natural language shortcuts, browser Python, app builders grow"
 date: 2026-05-21T22:14:03.251Z
-modified_date: 2026-12-04T16:38:21.201Z
+modified_date: 2026-12-29T14:23:48.521Z
 tags: ["low-code","apple-shortcuts","python","web-apps","no-code"]
 hero_image: "/hero/2026-05-21-natural-language-shortcuts-browser-python-app-builders-grow-bdcb18.jpg"
 hero_image_credit_name: "Mikhail Nilov"
 hero_image_credit_url: "https://www.pexels.com/@mikhail-nilov"
 visual_keyword: "developer typing on laptop with code and UI blocks displayed on screen"
 description: "Three new tools let users craft Apple shortcuts, run Python scripts, and assemble web apps with plain language or visual blocks, tightening the low‑code feedback loop."
-sources_count: 4
+sources_count: 5
 author: "ryan-tanaka"
 ---
+
 
 
 Shortcuts Playground, a new online Python IDE, and Breadboard all launched this week, each promising to shave minutes off tasks that usually require a full development environment. The promise is simple: let users tell a computer what they want and watch the code appear.
@@ -55,4 +56,5 @@ The next weeks will reveal how quickly these tools gain traction. Track adoption
 
 ## Updates
 
+- **2026-12-29** — Claude’s office suite is a logical step toward workplace slopification ([source](https://www.theverge.com/ai-artificial-intelligence/1058674/claude-docs-slides-office-suite-ai-slop))
 - **2026-12-04** — Valve’s canceled indie showcase has left some developers scrambling ([source](https://www.theverge.com/games/1050113/valve-steam-next-fest-canceled))

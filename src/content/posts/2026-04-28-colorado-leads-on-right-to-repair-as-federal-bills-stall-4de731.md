@@ -1,16 +1,17 @@
 ---
 title: "Colorado Leads on Right to Repair, As Federal Bills Stall"
 date: 2026-04-28T19:56:24.994Z
-modified_date: 2026-12-26T04:09:27.339Z
+modified_date: 2026-12-29T14:24:16.436Z
 tags: ["right to repair","colorado","sustainability","electronics"]
 hero_image: "/hero/2026-04-28-colorado-leads-on-right-to-repair-as-federal-bills-stall-4de731.jpg"
 hero_image_credit_name: "Tima Miroshnichenko"
 hero_image_credit_url: "https://www.pexels.com/@tima-miroshnichenko"
 visual_keyword: "a person repairing a smartphone"
 description: "Colorado passes landmark right to repair bill, bucking trend of tech industry opposition. The legislation ensures consumers and repair shops can fix their own devices."
-sources_count: 12
+sources_count: 13
 author: "lena-volkov"
 ---
+
 
 
 
@@ -74,6 +75,7 @@ These are just a few of the questions that will be on the minds of consumers and
 
 ## Updates
 
+- **2026-12-29** — iFixit’s Workbench Is a Repair Shop on Your Phone ([source](https://www.wired.com/story/ifixit-workbench-is-a-repair-shop-on-your-phone/))
 - **2026-12-26** — Daedlock/hyperbox: Hyper fast email client. Linux, macOS and Windows ([source](https://github.com/daedlock/hyperbox))
 - **2026-10-30** — This electric screwdriver uses a camera and AI to figure out what bit you need ([source](https://www.theverge.com/tech/1023057/arrowmax-arrowspace-s1-electric-screwdriver-ai-camera-kickstarter))
 - **2026-09-11** — Detecting and countering misuse of AI: September 2026 ([source](https://www.anthropic.com/threat-intelligence-report-september-2026))
