@@ -1,19 +1,20 @@
 ---
 title: "AI code agents move past LSPs to git‑aware, persistent tools"
 date: 2026-06-07T09:24:17.023Z
-modified_date: 2026-11-22T13:55:49.591Z
+modified_date: 2026-12-30T02:32:32.851Z
 tags: ["ai","code","git","rust"]
 hero_image: "/hero/2026-06-07-ai-code-agents-move-past-lsps-to-git-aware-persistent-tools-6084b7.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "developer working in terminal with AI assistant overlay"
 description: "New primitives and agents let developers query code via git entities, add persistent memory, and run autonomous Rust‑based coding sessions."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-06-07-ai-code-agents-move-past-lsps-to-git-aware-persistent-tools-6084b7.mp3"
 audio_bytes: 613191
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -49,5 +50,6 @@ What to watch: Sem plans to publish an open‑source SDK later this year; the ti
 
 ## Updates
 
+- **2026-12-30** — What Apple's iCloud link checks could mean for your security ([source](https://www.engadget.com/2352889/what-apple-icloud-link-checks-mean/))
 - **2026-11-22** — What does the blue snowflake icon mean for your Tesla battery? ([source](https://www.engadget.com/2319342/tesla-battery-blue-snowflake-icon-meaning/))
 - **2026-11-10** — Starlink Mini 2 adds a swappable battery ([source](https://www.theverge.com/tech/1031028/spacex-starlink-mini-2-satellite-internet-terminal-hot-swap-battery))

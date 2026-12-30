@@ -1,16 +1,17 @@
 ---
 title: "Vinyl Revival and AI-Powered Concert Archives"
 date: 2026-04-18T12:45:04.524Z
-modified_date: 2026-12-21T03:36:04.451Z
+modified_date: 2026-12-30T02:32:47.299Z
 tags: ["vinyl","AI","music archives","streaming"]
 hero_image: "/hero/2026-04-18-vinyl-revival-and-ai-powered-concert-archives-e60ced.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "vinyl record"
 description: "Clean vinyl records and turn concert memories into digital archives"
-sources_count: 23
+sources_count: 24
 author: "maya-chen"
 ---
+
 
 
 
@@ -51,6 +52,7 @@ As technology advances, more innovative solutions emerge in music preservation a
 
 ## Updates
 
+- **2026-12-30** — Troomi: “Military-grade security” for kids, zero-grade security in practice ([source](https://pentester.ca/blog/troomi))
 - **2026-12-21** — Hacks went exponential in 2026 – CVEs hit a 32x pace ([source](https://www.petervijeh.com/projects/hacks-and-outages))
 - **2026-11-30** — How to set up a dedicated email address for your Muse ([source](https://www.engadget.com/2327920/how-to-set-up-a-dedicated-email-address-for-your-muse/))
 - **2026-11-25** — Serving Qwen via AWS Lambdas for fun and 80x negative profit ([source](https://noahbuilt.it/writing/qwen-on-5600-lambdas))

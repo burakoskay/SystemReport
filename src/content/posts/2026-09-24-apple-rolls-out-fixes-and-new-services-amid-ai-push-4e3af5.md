@@ -1,16 +1,17 @@
 ---
 title: "Apple rolls out fixes and new services amid AI push"
 date: 2026-09-24T09:02:31.905Z
-modified_date: 2026-11-05T17:52:12.054Z
+modified_date: 2026-12-30T02:32:40.147Z
 tags: ["apple","ios","podcasts","ai"]
 hero_image: "/hero/2026-09-24-apple-rolls-out-fixes-and-new-services-amid-ai-push-4e3af5.jpg"
 hero_image_credit_name: "Google DeepMind"
 hero_image_credit_url: "https://www.pexels.com/@googledeepmind"
 visual_keyword: "Apple HomePod with AI wave overlay"
 description: "Apple patches iPhone 18 Pro reboot bug, adds video to Podcasts Subscriptions, and hints at Siri AI on HomePod, signaling a broader AI rollout."
-sources_count: 10
+sources_count: 11
 author: "maya-chen"
 ---
+
 
 
 
@@ -69,6 +70,7 @@ Track the iOS update rollout timeline and any follow‑up bug reports to gauge A
 
 ## Updates
 
+- **2026-12-30** — Apple rolls out age confirmation for new Apple Accounts in California ([source](https://9to5mac.com/2026/12/29/apple-account-age-requirement-california/))
 - **2026-11-05** — Apple Creator Studio gets powerful new AI features using OpenAI models [U: Now available] ([source](https://9to5mac.com/2026/11/05/apple-creator-studio-gets-powerful-new-ai-features-using-openai-models/))
 - **2026-10-24** — Roku developer repositories moved from GitHub to GitLab ([source](https://blog.roku.com/developer/gitlab-move))
 - **2026-10-15** — Meta and Apple team up to make Muse AI models run better on Macs ([source](https://www.theverge.com/news/1012293/meta-apple-muse-spark-open-ai-model-mlx))
