@@ -1,16 +1,17 @@
 ---
 title: "Health-Tech Districts Face Regulatory and Public Health"
 date: 2026-05-16T15:06:05.841Z
-modified_date: 2026-11-23T13:59:10.717Z
+modified_date: 2026-12-30T11:30:43.421Z
 tags: ["health-tech","regulation","public health","innovation"]
 hero_image: "/hero/2026-05-16-health-tech-districts-face-regulatory-and-public-health-c40017.jpg"
 hero_image_credit_name: "Tara Winstead"
 hero_image_credit_url: "https://www.pexels.com/@tara-winstead"
 visual_keyword: "health-tech collaboration hub with wireless devices and medical equipment"
 description: "Saint John’s health-tech district tackles regulatory hurdles and public health concerns"
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -45,6 +46,7 @@ The next six months will determine whether Saint John’s district becomes a mod
 
 ## Updates
 
+- **2026-12-30** — Google pulls yet another Pixel AI feature that it hyped at launch ([source](https://www.theverge.com/tech/1063485/google-pixel-ai-removes-camera-coach-feature))
 - **2026-11-23** — GLM-5.4: Toward Generalized Coding with Our First Loop Transformer ([source](https://z.ai/blog/glm-5.4))
 - **2026-11-09** — Too many men suffering in silence, national health report finds (Canada) ([source](https://www.westcentralonline.com/articles/too-many-men-suffering-in-silence-national-health-report-finds))
 - **2026-10-19** — TP-Link moves to assemble routers in the US following an import ban ([source](https://www.engadget.com/2290313/tp-link-moves-to-assemble-routers-in-the-us-following-an-import-ban/))

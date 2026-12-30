@@ -1,16 +1,17 @@
 ---
 title: "Accenture buys Downdetector, Speedtest for $1.2B"
 date: 2026-05-30T19:27:48.659Z
-modified_date: 2026-10-07T03:47:38.690Z
+modified_date: 2026-12-30T11:30:36.399Z
 tags: ["Accenture","OpenRouter","Downdetector","Speedtest"]
 hero_image: "/hero/2026-05-30-accenture-buys-downdetector-speedtest-for-1-2b-b988be.jpg"
 hero_image_credit_name: "MART  PRODUCTION"
 hero_image_credit_url: "https://www.pexels.com/@mart-production"
 visual_keyword: "network"
 description: "Accenture buys Downdetector and Speedtest for $1.2B, OpenRouter secures $113M Series B, and Playstack is acquired by Integrated Media Company."
-sources_count: 6
+sources_count: 7
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ In conclusion, the acquisitions of Downdetector and Speedtest by Accenture, and 
 
 ## Updates
 
+- **2026-12-30** — This Google Earth Alternative for the Mac Is Totally Free to Use ([source](https://www.wired.com/story/kugelblitz-google-earth-alternative-for-the-mac-is-totally-free-to-use/))
 - **2026-10-07** — Google Photos vs. Gallery app: What's the difference and which should you use? ([source](https://www.engadget.com/2273767/google-photos-vs-gallery-app-differences-explained/))
 - **2026-09-03** — These new robot lawnmowers trim your edges ([source](https://www.theverge.com/tech/988172/anker-mammotion-robot-mowers-edgers-ifa-2026))
 - **2026-08-17** — What are your retro game consoles worth? ([source](https://www.engadget.com/2237553/what-are-retro-game-consoles-worth/))

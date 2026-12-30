@@ -1,16 +1,17 @@
 ---
 title: "Google rolls Snapseed to Android as Android Auto glitches linger"
 date: 2026-05-08T19:42:41.097Z
-modified_date: 2026-10-17T16:48:43.992Z
+modified_date: 2026-12-30T11:30:22.477Z
 tags: ["google","android","snapseed"]
 hero_image: "/hero/2026-05-08-google-rolls-snapseed-to-android-as-android-auto-glitches-linger-0fcde7.jpg"
 hero_image_credit_name: "Mike Bird"
 hero_image_credit_url: "https://www.pexels.com/@mikebirdy"
 visual_keyword: "a smartphone screen displaying the Snapseed app alongside a car dashboard showing the Android Auto interface"
 description: "Snapseed 4.0 arrives on Android after iOS exclusivity ends, while Android Auto users report connectivity failures that Google has yet to fix."
-sources_count: 9
+sources_count: 10
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -36,5 +37,6 @@ What to watch next: the Android Auto 5.9 release in late 2025, which should reve
 
 ## Updates
 
+- **2026-12-30** — AI Agents Are Destroying Online Privacy in Entirely New Ways ([source](https://www.wired.com/story/expired-tired-wired-ai-agents-privacy/))
 - **2026-10-17** — EE announces iPhone Handoff pricing details for UK customers ([source](https://9to5mac.com/2026/10/17/iphone-handoff-pricing-details-ee-uk/))
 - **2026-08-12** — ICE wants to give agents electrified gloves that shock people into compliance ([source](https://www.theverge.com/policy/979010/ice-agents-electric-shock-gloves))
