@@ -1,18 +1,20 @@
 ---
 title: "AI Advances"
 date: 2026-06-01T11:45:26.842Z
+modified_date: 2026-12-30T18:58:10.758Z
 tags: ["AI","Machine Learning","NVIDIA"]
 hero_image: "/hero/2026-06-01-ai-advances-9a7dac.jpg"
 hero_image_credit_name: "Kindel Media"
 hero_image_credit_url: "https://www.pexels.com/@kindelmedia"
 visual_keyword: "AI"
 description: "Recent developments in AI"
-sources_count: 5
-author: "maya-chen"
+sources_count: 6
 audio_path: "/audio/2026-06-01-ai-advances-9a7dac.mp3"
 audio_bytes: 606294
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 # Introduction to Recent AI Developments
 OpenAI has solved a famous math problem that stumped humans for 80 years. This development is significant because it demonstrates the capabilities of AI in complex problem-solving.
@@ -48,3 +50,7 @@ The AI industry is rapidly evolving, with new developments and advancements emer
 
 ## What to Watch
 In the coming months, we can expect to see more developments in AI, including new breakthroughs in complex problem-solving and more applications in various fields. One specific development to watch is the launch of NVIDIA's RTX Spark chip, which is expected to have a significant impact on the field of AI computing. Additionally, the development of standardized surgical gesture taxonomy is an area to watch, as it has the potential to enhance AI in surgery and improve patient outcomes.
+
+## Updates
+
+- **2026-12-30** — Fingerprinting the Terminally Online: Lies, Damned Lies, and Term=Xterm-256color [video] ([source](https://media.ccc.de/v/40c3-3767-fingerprinting-the-terminally-online-lies-damned-lies-and-term-xterm-256color))

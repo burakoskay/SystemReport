@@ -1,16 +1,17 @@
 ---
 title: "Samsung's New Galaxy Buds and Tablet Lineup"
 date: 2026-04-20T20:42:51.471Z
-modified_date: 2026-12-27T17:43:21.983Z
+modified_date: 2026-12-30T18:57:58.776Z
 tags: ["samsung","galaxy buds","tablet"]
 hero_image: "/hero/2026-04-20-samsung-s-new-galaxy-buds-and-tablet-lineup-665d33.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "Samsung Galaxy Buds and Tablet"
 description: "Samsung is working on new Galaxy Buds with an open-ear design and a budget-friendly tablet, the Galaxy Tab A11+ Kids Edition."
-sources_count: 28
+sources_count: 29
 author: "priya-raman"
 ---
+
 
 
 
@@ -61,6 +62,7 @@ In the meantime, consumers can look forward to the release of the Galaxy Tab S11
 
 ## Updates
 
+- **2026-12-30** — The Honor 800 and Honor Magic V7 leak, and both are looking nice and wide ([source](https://9to5google.com/2026/12/30/the-honor-800-and-honor-magic-v7-leak-and-both-are-looking-nice-and-wide/))
 - **2026-12-27** — Vibe Printing Is the Future of Manufacturing ([source](https://www.wired.com/story/expired-tired-wired-ai-home-manufacturing/))
 - **2026-12-01** — 3 ways to get your phone ready for a holiday road trip ([source](https://www.engadget.com/2328190/ways-get-your-phone-ready-holiday-road-trip/))
 - **2026-11-27** — Our favorite headphones and earbuds are cheaper than ever for Black Friday ([source](https://www.theverge.com/gadgets/1040292/best-black-friday-headphone-earbud-deals-2026))

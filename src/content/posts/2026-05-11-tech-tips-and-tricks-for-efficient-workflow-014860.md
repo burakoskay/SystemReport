@@ -1,16 +1,17 @@
 ---
 title: "Tech Tips and Tricks for Efficient Workflow"
 date: 2026-05-11T11:36:30.208Z
-modified_date: 2026-12-29T21:59:56.431Z
+modified_date: 2026-12-30T18:58:04.719Z
 tags: ["productivity","workflow","tech tips"]
 hero_image: "/hero/2026-05-11-tech-tips-and-tricks-for-efficient-workflow-014860.jpg"
 hero_image_credit_name: "Jolo Diaz"
 hero_image_credit_url: "https://www.pexels.com/@jolodiazr"
 visual_keyword: "keyboard shortcuts"
 description: "Discover practical tech tips and tricks for efficient workflow, from keyboard shortcuts to handy tools and strategies."
-sources_count: 28
+sources_count: 29
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -107,6 +108,7 @@ In conclusion, tech tips and tricks are essential for efficient workflow and pro
 
 ## Updates
 
+- **2026-12-30** — Three of Garmin’s best budget watches are still $50 off this week ([source](https://9to5google.com/2026/12/30/three-of-garmins-best-budget-watches-are-still-50-off-this-week/))
 - **2026-12-29** — The Beats Powerbeats Pro 2 are $80 off, marking a new low price ([source](https://www.theverge.com/gadgets/1063007/beats-powerbeats-pro-2-google-nest-thermostat-deal-sale))
 - **2026-12-27** — Tinyapps.org: catalog of <1.44MB software for Windows and Mac ([source](https://tinyapps.org/))
 - **2026-12-24** — Here are 25 thoughtful digital gifts you can still pick up before Christmas ([source](https://www.theverge.com/gadgets/1057836/best-digital-gift-ideas-online-cards-subscriptions-2026))

@@ -1,19 +1,20 @@
 ---
 title: "Billionaire Tax Fight"
 date: 2026-08-10T22:32:53.956Z
-modified_date: 2026-12-13T15:22:51.468Z
+modified_date: 2026-12-30T18:57:17.260Z
 tags: ["Billionaire Tax","California Prop 40","Wealth Inequality"]
 hero_image: "/hero/2026-08-10-billionaire-tax-fight-371e4c.jpg"
 hero_image_credit_name: "https://kaboompics.com/"
 hero_image_credit_url: "https://www.pexels.com/@karola-g"
 visual_keyword: "Billionaire Tax"
 description: "Google co-founder Sergey Brin spends $100 million to fight California's billionaire tax proposal"
-sources_count: 3
+sources_count: 4
 audio_path: "/audio/2026-08-10-billionaire-tax-fight-371e4c.mp3"
 audio_bytes: 625102
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -43,6 +44,7 @@ The implications of the tax proposal extend beyond the state of California. If p
 
 ## Updates
 
+- **2026-12-30** — SwitchBot’s new AI Art Frame made me rethink color E Ink ([source](https://www.theverge.com/tech/1056125/switchbot-e-ink-ai-art-frame-2-hands-on))
 - **2026-12-13** — Rocco Essential Fridge Review: Is the New Model Worth It? ([source](https://www.wired.com/review/rocco-essential-fridge/))
 - **2026-11-26** — Investigating degraded experiences across GitHub products ([source](https://www.githubstatus.com/incidents/qn8mfv6q5hlx))
 

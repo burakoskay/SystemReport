@@ -1,16 +1,17 @@
 ---
 title: "Pentagon Releases Declassified UAP Files"
 date: 2026-05-08T19:30:41.524Z
-modified_date: 2026-11-21T09:07:28.442Z
+modified_date: 2026-12-30T18:56:59.548Z
 tags: ["UAP","Pentagon","UFO"]
 hero_image: "/hero/2026-05-08-pentagon-releases-declassified-uap-files-d7eda6.jpg"
 hero_image_credit_name: "Galib Rahman Nadim"
 hero_image_credit_url: "https://www.pexels.com/@capturedbynadim"
 visual_keyword: "UAP"
 description: "Declassified UFO files offer little new evidence"
-sources_count: 11
+sources_count: 12
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -69,6 +70,7 @@ In conclusion, the release of declassified UAP documents and videos by the Penta
 
 ## Updates
 
+- **2026-12-30** — Trump Promised to Release the Alien Files. The Results Have Been ‘Pretty Crappy’ ([source](https://www.wired.com/story/trump-released-alien-files-results-have-been-pretty-crappy/))
 - **2026-11-21** — The stochastic parrots have apparently proved the Riemann Hypothesis ([source](https://scottaaronson.blog/?p=10344))
 - **2026-10-26** — Behind the scenes at the NeXT Computer office ([source](https://exhibits.stanford.edu/menuez/browse/next-computer-inc?per_page=96&sort=pub_year_isi+asc%2C+title_sort+asc&view=masonry))
 - **2026-10-20** — Nscale and Anthropic are reportedly in talks for yet another $45 billion compute deal ([source](https://techcrunch.com/2026/10/19/nscale-and-anthropic-are-reportedly-in-talks-for-yet-another-45-billion-compute-deal/))

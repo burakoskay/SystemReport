@@ -1,15 +1,17 @@
 ---
 title: "Retroid and Atari revive retro handhelds amid a crowded"
 date: 2026-09-07T22:38:58.954Z
+modified_date: 2026-12-30T18:57:23.137Z
 tags: ["retro","handheld","emulation","atari","retroid"]
 hero_image: "/hero/2026-09-07-retroid-and-atari-revive-retro-handhelds-amid-a-crowded-0e5434.jpg"
 hero_image_credit_name: "Stas Knop"
 hero_image_credit_url: "https://www.pexels.com/@stasknop"
 visual_keyword: "dual-screen retro handheld next to classic game cartridges"
 description: "Retroid teases a DS‑style dual‑screen device while Atari unveils the Ataribox, sparking fresh debate over retro console viability."
-sources_count: 7
+sources_count: 8
 author: "sam-whitfield"
 ---
+
 
 ## Retroid’s dual‑screen prototype
 Retroid posted a blurry render of a handheld that looks like a modern Nintendo DS. The teaser shows two stacked LCDs, a D‑pad, and a set of face buttons that mirror the classic layout. No specs, price, or launch window were disclosed, but the visual cue is enough to set the community buzzing.
@@ -37,3 +39,7 @@ Atari’s inclusion of Ethernet hints at possible streaming or cloud‑gaming in
 Retroid is expected to reveal a full spec sheet within the next quarter; the timing will indicate whether the device aims for a holiday launch or a staggered rollout. Atari has promised “step‑by‑step” updates, so the next community newsletter should clarify the nature of “current” games and whether the console will ship with a pre‑installed OS or require user‑side configuration. Keep an eye on supply‑chain chatter around Raspberry Pi 4 inventory, as any shortage could push DIY alternatives into the spotlight and affect the pricing dynamics of these niche handhelds.
 
 ---
+
+## Updates
+
+- **2026-12-30** — Nvidia funded an explosion of AI companies — now it might leave them hanging ([source](https://www.theverge.com/ai-artificial-intelligence/1063028/nvidia-neocloud-coreweave-financing))

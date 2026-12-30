@@ -1,19 +1,20 @@
 ---
 title: "Google Updates"
 date: 2026-05-12T21:24:45.219Z
-modified_date: 2026-10-12T19:37:20.303Z
+modified_date: 2026-12-30T18:58:28.317Z
 tags: ["Google","Android","Artificial Intelligence"]
 hero_image: "/hero/2026-05-12-google-updates-12b357.jpg"
 hero_image_credit_name: "Firmbee.com"
 hero_image_credit_url: "https://www.pexels.com/@firmbee-com-22729701"
 visual_keyword: "Google"
 description: "Google adds Gemini-powered dictation to Gboard and launches new Android security features"
-sources_count: 14
+sources_count: 15
 audio_path: "/audio/2026-05-12-google-updates-12b357.mp3"
 audio_bytes: 612773
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -61,6 +62,7 @@ As Google continues to update and expand its features, it's essential to keep an
 
 ## Updates
 
+- **2026-12-30** — ChatGPT is not your friend ([source](http://schwitzsplinters.blogspot.com/2026/05/chatgpt-is-not-your-friend-guest-post.html))
 - **2026-10-12** — LineageOS 24 launches based on Android 17 with app redesigns and simple flash tool ([source](https://9to5google.com/2026/10/12/lineageos-24-launches-based-on-android-17-with-app-redesigns-and-simple-flash-tool/))
 - **2026-10-07** — Claude launches Google Docs, Sheets, and Slides integration with sidebar and more ([source](https://9to5google.com/2026/10/06/claude-google-docs-sheet-slides/))
 - **2026-09-24** — The Best Linux Laptops (2026): System76, Framework, and More ([source](https://www.wired.com/story/best-linux-laptops/))

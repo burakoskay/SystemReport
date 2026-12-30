@@ -1,16 +1,17 @@
 ---
 title: "Beyond Earth: Nuclear Power, Subterranean Havens"
 date: 2026-04-15T19:49:01.011Z
-modified_date: 2026-12-08T01:07:55.956Z
+modified_date: 2026-12-30T18:57:34.648Z
 tags: ["space exploration","nasa","nuclear power","commercial space","dark energy"]
 hero_image: "/hero/2026-04-15-beyond-earth-nuclear-power-subterranean-havens-and-the-new-space-race-4b0d6e.jpg"
 hero_image_credit_name: "Ayşe"
 hero_image_credit_url: "https://www.pexels.com/@ayse-58498816"
 visual_keyword: "Lunar nuclear power and subterranean alien habitats"
 description: "From NASA's lunar nuclear reactors to the search for life in alien caves and the shifting dynamics of commercial launches, humanity is charting an ambitious new course in space."
-sources_count: 20
+sources_count: 21
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -33,6 +34,7 @@ is becoming a paramount factor. This competitive landscape is driving innovation
 
 ## Updates
 
+- **2026-12-30** — Customers paid the price for smart gadget companies’ growing pains in 2026 ([source](https://arstechnica.com/gadgets/2026/12/smart-gadget-vendors-made-dumb-devices-feel-smart-in-2026/))
 - **2026-12-08** — Fourth RCs for macOS Sequoia 15.8.4 and macOS Tahoe 26.7.4 rolling out ([source](https://9to5mac.com/2026/12/07/fourth-rcs-for-macos-sequoia-15-8-4-and-macos-tahoe-26-7-4-rolling-out/))
 - **2026-11-27** — 5 Costco Electronics With Deep Discounts For Black Friday 2026 ([source](https://www.engadget.com/2329581/costco-electronics-deep-discounts-black-friday-2026/))
 - **2026-11-19** — Software companies are trying to kill home computing? ([source](https://lateblt.livejournal.com/526188.html))
