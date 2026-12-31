@@ -1,16 +1,17 @@
 ---
 title: "Affordable Gaming Laptops"
 date: 2026-08-08T04:51:56.226Z
-modified_date: 2026-12-16T09:43:11.630Z
+modified_date: 2026-12-31T23:02:17.294Z
 tags: ["Gaming Laptops","Budget Gaming","Lenovo","MSI","Alienware"]
 hero_image: "/hero/2026-08-08-affordable-gaming-laptops-462e3d.jpg"
 hero_image_credit_name: "Castorly Stock"
 hero_image_credit_url: "https://www.pexels.com/@castorlystock"
 visual_keyword: "Gaming Laptop"
 description: "Lenovo, MSI, and Alienware offer gaming laptops with decent performance"
-sources_count: 5
+sources_count: 6
 author: "david-okafor"
 ---
+
 
 
 
@@ -37,6 +38,7 @@ The regulatory environment for gaming laptops is complex, with manufacturers nee
 
 ## Updates
 
+- **2026-12-31** — Are Googlebooks powerful enough to replace your daily laptop? ([source](https://www.engadget.com/2356529/are-googlebooks-powerful-enough-replace-daily-laptop/))
 - **2026-12-16** — You can now edit your Bluesky posts ([source](https://www.engadget.com/2347301/you-can-now-edit-your-bluesky-posts/))
 - **2026-12-11** — Adobe announces integration with Meta's Muse AI agent ([source](https://www.engadget.com/2342602/adobe-announces-integration-with-metas-muse-ai-agent/))
 - **2026-11-09** — How to use your iPhone to take the best picture of the Moon ([source](https://www.engadget.com/2307830/how-to-use-iphone-take-best-picture-of-moon-guide/))

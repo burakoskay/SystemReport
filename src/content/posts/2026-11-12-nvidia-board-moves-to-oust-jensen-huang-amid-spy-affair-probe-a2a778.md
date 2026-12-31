@@ -1,18 +1,20 @@
 ---
 title: "Nvidia board moves to oust Jensen Huang amid spy-affair probe"
 date: 2026-11-12T00:01:37.601Z
+modified_date: 2026-12-31T23:02:11.131Z
 tags: ["nvidia","jensen-huang","corporate-governance","fbi","congress"]
 hero_image: "/hero/2026-11-12-nvidia-board-moves-to-oust-jensen-huang-amid-spy-affair-probe-a2a778.jpg"
 hero_image_credit_name: "Werner Pfennig"
 hero_image_credit_url: "https://www.pexels.com/@werner-pfennig"
 visual_keyword: "Nvidia boardroom tension with CEO silhouette"
 description: "Nvidia’s board is weighing a CEO removal as the FBI probes Jensen Huang’s alleged affair with a suspected Chinese agent and Congress demands answers."
-sources_count: 5
-author: "maya-chen"
+sources_count: 6
 audio_path: "/audio/2026-11-12-nvidia-board-moves-to-oust-jensen-huang-amid-spy-affair-probe-a2a778.mp3"
 audio_bytes: 601487
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Board turmoil erupts on Wednesday
 
@@ -49,3 +51,7 @@ Investors should monitor Nvidia’s SEC filings for any disclosures about the in
 ---
 
 *This piece follows the reporting standards of System Report, with all factual claims drawn from the cited TechCrunch and Ars Technica sources.*
+
+## Updates
+
+- **2026-12-31** — What made California storms bad enough to postpone the Rose Parade ([source](https://www.theverge.com/news/1063877/california-storms-el-nino-rose-parade-new-year))
