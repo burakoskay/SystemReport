@@ -1,16 +1,17 @@
 ---
 title: "Science News Review: Curiosity Drill Issue and Fusion Claims"
 date: 2026-05-09T17:04:40.640Z
-modified_date: 2026-10-07T18:22:26.359Z
+modified_date: 2026-12-31T00:50:00.516Z
 tags: ["NASA","Curiosity rover","fusion energy","LLNL"]
 hero_image: "/hero/2026-05-09-science-news-review-curiosity-drill-issue-and-fusion-claims-5a6130.jpg"
 hero_image_credit_name: "RDNE Stock project"
 hero_image_credit_url: "https://www.pexels.com/@rdne"
 visual_keyword: "Curiosity rover"
 description: "NASA's Curiosity rover faces a drill jam, while LLNL's fusion claim sparks debate on science reporting."
-sources_count: 9
+sources_count: 10
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -80,6 +81,7 @@ The adoption curves for fusion energy will depend on the development of the tech
 
 ## Updates
 
+- **2026-12-31** — Debunking the cats vs. snakes response time myth ([source](https://reptilis.net/2026/12/29/debunking-the-cats-vs-snakes-response-time-myth/))
 - **2026-10-07** — Googlebook Glowbar doesn’t have the ‘knock-knock’ Chromebook Pixel battery gesture ([source](https://9to5google.com/2026/10/07/googlebook-glowbar/))
 - **2026-10-01** — The AI Race Just Got Awkward ([source](https://insufferable.dev/posts/the-ai-race-just-got-awkward/))
 - **2026-09-11** — Rocket Report: Europe joins the commercial launch club; a Ravn X sighting? ([source](https://arstechnica.com/space/2026/09/rocket-report-europe-joins-the-commercial-launch-club-a-ravn-x-sighting/))

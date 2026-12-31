@@ -1,19 +1,20 @@
 ---
 title: "Microsoft Gives Windows Users a Break on Updates"
 date: 2026-04-25T20:46:44.659Z
-modified_date: 2026-12-26T23:18:09.908Z
+modified_date: 2026-12-31T00:49:30.812Z
 tags: ["Microsoft","Windows Updates","Software Updates"]
 hero_image: "/hero/2026-04-25-microsoft-gives-windows-users-a-break-on-updates-782586.jpg"
 hero_image_credit_name: "Image Hunter"
 hero_image_credit_url: "https://www.pexels.com/@image-hunter-281453274"
 visual_keyword: "Windows Update"
 description: "Microsoft now lets users pause Windows updates for up to 35 days. The change aims to make updates less disruptive."
-sources_count: 15
+sources_count: 16
 audio_path: "/audio/2026-04-25-microsoft-gives-windows-users-a-break-on-updates-782586.mp3"
 audio_bytes: 581426
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -79,6 +80,7 @@ In conclusion, Microsoft's new update policy is a welcome change for Windows use
 
 ## Updates
 
+- **2026-12-31** — Where iMessage stands as the NSA pushes for post-quantum encryption ([source](https://9to5mac.com/2026/12/30/imessage-security-nsa-ai-warning/))
 - **2026-12-26** — The reason why your PlayStation 5 has so many firmware updates ([source](https://www.engadget.com/2352744/playstation-5-firmware-updates-reason-why-so-many/))
 - **2026-10-19** — Vibe coding is turning the music gear world upside down ([source](https://www.theverge.com/gadgets/1013493/vibe-coding-ai-music-gear-hacking-custom-firmware))
 - **2026-09-23** — YouTube is building AI creator tools that do almost everything for them ([source](https://www.theverge.com/tech/999140/made-on-youtube-creator-tools-ai-thumbnails-tests))

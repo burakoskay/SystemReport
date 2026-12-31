@@ -1,16 +1,17 @@
 ---
 title: "Google Unleashes Gemini on Mac: A New Era for Seamless Desktop AI"
 date: 2026-04-15T19:44:55.276Z
-modified_date: 2026-12-10T06:04:58.220Z
+modified_date: 2026-12-31T00:49:40.747Z
 tags: ["google","gemini","macos","artificial intelligence","desktop ai"]
 hero_image: "/hero/2026-04-15-google-unleashes-gemini-on-mac-a-new-era-for-seamless-desktop-ai-e9ee61.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "futuristic AI assistant on macOS desktop, floating chat interface, seamless integration"
 description: "Google's native Gemini app for Mac revolutionizes desktop interaction, offering AI assistance with seamless screen and file sharing directly from a shortcut."
-sources_count: 36
+sources_count: 37
 author: "maya-chen"
 ---
+
 
 
 
@@ -55,6 +56,7 @@ This strategic move by Google introduces a dynamic competitor into a space that 
 
 ## Updates
 
+- **2026-12-31** — Claude 5.6 now bans genealogical research? ([source](https://imgur.com/a/3YQon9a))
 - **2026-12-10** — The ‘Gemini Lab’ is coming to Best Buy with Pixel, Samsung, Googlebook, & more ([source](https://9to5google.com/2026/12/09/gemini-lab-best-buy/))
 - **2026-12-03** — Google announces Gemini 4 Live to power Gemini Live, Android XR, & more ([source](https://9to5google.com/2026/12/02/gemini-4-live/))
 - **2026-11-25** — Apple Mail added four convenient new features in iOS 27 ([source](https://9to5mac.com/2026/11/24/heres-everything-new-for-apple-mail-in-ios-27/))
