@@ -1,19 +1,20 @@
 ---
 title: "Tesla's $25B Bet"
 date: 2026-04-23T03:20:19.601Z
-modified_date: 2026-12-01T09:13:21.894Z
+modified_date: 2026-12-31T17:40:29.126Z
 tags: ["tesla","electric vehicles","spending plan"]
 hero_image: "/hero/2026-04-23-tesla-s-25b-bet-aa7db5.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "electric car manufacturing"
 description: "Tesla increases spending plan to $25B, CFO expects negative free cash flow for the year. What's behind the move?"
-sources_count: 25
+sources_count: 26
 audio_path: "/audio/2026-04-23-tesla-s-25b-bet-aa7db5.mp3"
 audio_bytes: 29190418
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -81,6 +82,7 @@ As Tesla continues to invest in new technologies and manufacturing capabilities,
 
 ## Updates
 
+- **2026-12-31** — The Best US Mobile Phone Carrier: AT&T, T-Mobile, and More ([source](https://www.wired.com/gallery/best-mobile-phone-carrier/))
 - **2026-12-01** — Perplexity hit with class action lawsuit over Comet browser's privacy lapse ([source](https://www.engadget.com/2331356/perplexity-hit-with-class-action-lawsuit-over-comet-brower-privacy-lapse/))
 - **2026-11-16** — The pros and cons of using your phone as a mobile hotspot ([source](https://www.engadget.com/2313946/pros-cons-using-phone-mobile-hotspot/))
 - **2026-11-07** — Starlink Mobile: All the news on SpaceX&#8217;s major mobile carrier ambitions ([source](https://www.theverge.com/science/1029162/spacex-starlink-mobile-elon-musk-news))

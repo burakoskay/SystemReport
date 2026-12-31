@@ -1,18 +1,20 @@
 ---
 title: "Cable Lobby Sues FCC as Cities and Ukraine Face Data Battles"
 date: 2026-10-06T08:34:26.829Z
+modified_date: 2026-12-31T17:41:04.165Z
 tags: ["media","regulation","surveillance","cyberwar"]
 hero_image: "/hero/2026-10-06-cable-lobby-sues-fcc-as-cities-and-ukraine-face-data-battles-6b1913.jpg"
 hero_image_credit_name: "Francesco Ungaro"
 hero_image_credit_url: "https://www.pexels.com/@francesco-ungaro"
 visual_keyword: "courtroom with TV antennas and data center"
 description: "Cable firms sue the FCC over a repealed TV ownership cap while a Texas city demands $2 million for police surveillance records and Russian drones hit Ukrainian data hubs."
-sources_count: 8
-author: "elena-marchetti"
+sources_count: 9
 audio_path: "/audio/2026-10-06-cable-lobby-sues-fcc-as-cities-and-ukraine-face-data-battles-6b1913.mp3"
 audio_bytes: 595636
+author: "elena-marchetti"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## FCC repeal triggers industry lawsuit
 
@@ -53,3 +55,7 @@ History offers clues. The 1996 Telecom Act deregulated the industry but also pro
 Policymakers now face a choice. They can reinforce limits on media ownership, enforce reasonable costs for public records, and invest in hardened data‑center designs. Or they can continue the current trajectory of deregulation, risking further concentration, opacity, and vulnerability.
 
 What to watch: the federal court’s ruling on the cable industry’s suit, the Texas city’s response to the newspaper’s challenge, and Ukraine’s next steps to shore up its data‑center defenses. Each decision will shape how power is distributed across the media, municipal, and cyber domains. A misstep could entrench monopolies, silence oversight, or leave critical infrastructure exposed to future attacks.
+
+## Updates
+
+- **2026-12-31** — Google picked the wrong year to try premium laptops again ([source](https://www.engadget.com/2360448/google-shouldnt-have-launched-googlebooks-in-2026/))

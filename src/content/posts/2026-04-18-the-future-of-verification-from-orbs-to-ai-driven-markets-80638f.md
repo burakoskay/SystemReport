@@ -1,16 +1,17 @@
 ---
 title: "The Future of Verification: From Orbs to AI-Driven Markets"
 date: 2026-04-18T01:05:14.216Z
-modified_date: 2026-11-17T06:29:09.881Z
+modified_date: 2026-12-31T17:40:57.202Z
 tags: ["tech","verification","ai"]
 hero_image: "/hero/2026-04-18-the-future-of-verification-from-orbs-to-ai-driven-markets-80638f.jpg"
 hero_image_credit_name: "cottonbro studio"
 hero_image_credit_url: "https://www.pexels.com/@cottonbro"
 visual_keyword: "facial scanning orb"
 description: "Exploring the intersection of tech and verification, from Sam Altman's orbs to AI-driven prediction markets."
-sources_count: 19
+sources_count: 20
 author: "maya-chen"
 ---
+
 
 
 
@@ -35,6 +36,7 @@ From lunar hay fever to satellite images revealing construction delays, the inte
 
 ## Updates
 
+- **2026-12-31** — This Hollywood actress helped pave the way for Wi-Fi and Bluetooth ([source](https://www.engadget.com/2356528/hedy-lamarr-hollywood-actress-invented-wifi-bluetooth/))
 - **2026-11-17** — Carnegie Mellon is putting computer science courses on YouTube for free ([source](https://www.cs.cmu.edu/learn/))
 - **2026-10-08** — Apple announces special event for October 13: ‘Welcome home’ ([source](https://9to5mac.com/2026/10/08/apple-announces-special-event-for-october-13-welcome-home/))
 - **2026-10-07** — 9to5Mac Daily: October 7, 2026 – iOS 27.2 beta 3, Apple + LG smart home partnership ([source](https://9to5mac.com/2026/10/07/daily-october-7-2026/))
