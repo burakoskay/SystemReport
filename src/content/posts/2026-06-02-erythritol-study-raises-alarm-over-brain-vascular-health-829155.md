@@ -1,19 +1,20 @@
 ---
 title: "Erythritol Study Raises Alarm Over Brain Vascular Health"
 date: 2026-06-02T23:56:49.433Z
-modified_date: 2026-09-04T17:21:11.345Z
+modified_date: 2026-12-31T08:53:17.613Z
 tags: ["health","science","nutrition"]
 hero_image: "/hero/2026-06-02-erythritol-study-raises-alarm-over-brain-vascular-health-829155.jpg"
 hero_image_credit_name: "turek"
 hero_image_credit_url: "https://www.pexels.com/@turek3024"
 visual_keyword: "close‑up of brain blood vessel cells under microscope with oxidative stress markers"
 description: "A new cell study links a single serving of erythritol to oxidative stress and reduced nitric oxide, echoing broader concerns about sugar substitutes and health misinformation."
-sources_count: 5
+sources_count: 6
 audio_path: "/audio/2026-06-02-erythritol-study-raises-alarm-over-brain-vascular-health-829155.mp3"
 audio_bytes: 619460
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 ## A single sweetener may sabotage brain vessels
@@ -46,4 +47,5 @@ Track the upcoming FDA review of erythritol’s acceptable daily intake, slated 
 
 ## Updates
 
+- **2026-12-31** — Anthropic replaced the spyware Umber Finch with another: Glistening Summit ([source](https://www.reddit.com/r/Anthropic/comments/1yxbzbi/they_just_replaced_the_spyware_with_another/))
 - **2026-09-04** — Tesla's Cybercab is under federal investigation almost immediately after hitting the streets ([source](https://www.engadget.com/2251066/tesla-cybercab-under-federal-investigation-almost-immediately-after-hitting-streets/))

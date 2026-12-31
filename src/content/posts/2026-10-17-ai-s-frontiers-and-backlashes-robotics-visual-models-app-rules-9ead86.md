@@ -1,18 +1,20 @@
 ---
 title: "AI's Frontiers and Backlashes: Robotics, Visual Models, App Rules"
 date: 2026-10-17T02:35:46.958Z
+modified_date: 2026-12-31T08:53:28.023Z
 tags: ["ai","robotics","privacy","software","regulation"]
 hero_image: "/hero/2026-10-17-ai-s-frontiers-and-backlashes-robotics-visual-models-app-rules-9ead86.jpg"
 hero_image_credit_name: "Pavel Danilyuk"
 hero_image_credit_url: "https://www.pexels.com/@pavel-danilyuk"
 visual_keyword: "futuristic lab with robots, AI visual model interface, and a laptop showcasing RTX Spark"
 description: "Robotics stalls in a Lego phase, visual AI models outpace rivals, and Apple clamps down on nonconsensual AI images amid rising misuse."
-sources_count: 10
-author: "maya-chen"
+sources_count: 11
 audio_path: "/audio/2026-10-17-ai-s-frontiers-and-backlashes-robotics-visual-models-app-rules-9ead86.mp3"
 audio_bytes: 617161
+author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 ## Robotics Still in a Lego Phase
 
@@ -49,3 +51,7 @@ Law enforcement also intervened in a case where a Discord user shared AI‑gener
 ## What to Watch
 
 The next quarter will reveal whether Apple’s nudify ban curtails the proliferation of nonconsensual deepfakes on mobile platforms. Watch for statements from the European Union as it drafts AI‑specific privacy legislation. Nvidia plans to expand RTX Spark to thin‑and‑light devices; performance data from those launches will indicate how quickly local AI inference can replace cloud services. Finally, monitor legal actions against AI‑generated CSAM and crypto‑hacking tools, as they could set enforceable standards for responsible model deployment.
+
+## Updates
+
+- **2026-12-31** — RSS is the modern web at a more sensible pace ([source](https://chrs.wales/posts/rss-is-the-best-social-media-networkplatformprotocol,-heres-why.html))
