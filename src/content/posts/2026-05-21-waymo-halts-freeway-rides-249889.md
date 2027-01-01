@@ -1,16 +1,17 @@
 ---
 title: "Waymo Halts Freeway Rides"
 date: 2026-05-21T21:46:17.747Z
-modified_date: 2026-07-31T13:50:44.104Z
+modified_date: 2027-01-01T14:21:48.814Z
 tags: ["Autonomous Vehicles","Waymo","Robotaxis"]
 hero_image: "/hero/2026-05-21-waymo-halts-freeway-rides-249889.jpg"
 hero_image_credit_name: "Markus Winkler"
 hero_image_credit_url: "https://www.pexels.com/@markus-winkler-1430818"
 visual_keyword: "Waymo"
 description: "Waymo suspends rides due to robotaxis struggles"
-sources_count: 3
+sources_count: 4
 author: "ryan-tanaka"
 ---
+
 
 
 ## Introduction to Waymo's Setbacks
@@ -39,4 +40,5 @@ The recall and suspension of freeway rides by Waymo will have downstream implica
 
 ## Updates
 
+- **2027-01-01** — Tell HN: Opus 5.5 is aggressively checking licenses ([source](https://news.ycombinator.com/item?id=51139671))
 - **2026-07-31** — Sony pushes forward with ditching discs, despite backlash ([source](https://www.theverge.com/tech/973621/sony-playstation-ending-discs-pushing-forward))

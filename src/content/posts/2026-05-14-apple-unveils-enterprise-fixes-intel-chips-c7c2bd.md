@@ -1,16 +1,17 @@
 ---
 title: "Apple Unveils Enterprise Fixes, Intel Chips"
 date: 2026-05-14T21:23:02.634Z
-modified_date: 2026-12-22T18:43:27.227Z
+modified_date: 2027-01-01T14:21:27.535Z
 tags: ["macos","apple-card","intel","carplay","apple-wallet"]
 hero_image: "/hero/2026-05-14-apple-unveils-enterprise-fixes-intel-chips-c7c2bd.jpg"
 hero_image_credit_name: "Tranmautritam"
 hero_image_credit_url: "https://www.pexels.com/@tranmautritam"
 visual_keyword: "technical scene with Apple products and Intel chips in a modern workspace"
 description: "Apple addresses enterprise macOS issues, partners with Intel for iPhone chips, and expands CarPlay audio features as part of ongoing product updates."
-sources_count: 30
+sources_count: 31
 author: "david-okafor"
 ---
+
 
 
 
@@ -60,6 +61,7 @@ The macOS 26.5 fixes will roll out to enterprise users in mid-September. Intel�
 
 ## Updates
 
+- **2027-01-01** — Here’s everything new Apple TV has coming in January ([source](https://9to5mac.com/2027/01/01/heres-everything-new-apple-tv-has-coming-in-january-2/))
 - **2026-12-22** — Here’s everything new Apple TV has coming in January ([source](https://9to5mac.com/2026/12/22/heres-everything-new-apple-tv-has-coming-in-january-2/))
 - **2026-11-20** — Apple Calendar got two feature upgrades it really needed in iOS 27 ([source](https://9to5mac.com/2026/11/20/apple-calendar-got-two-feature-upgrades-it-really-needed-in-ios-27/))
 - **2026-11-13** — This tiny iOS 27 camera feature really makes a huge difference ([source](https://9to5mac.com/2026/11/13/this-tiny-ios-27-camera-feature-really-makes-a-huge-difference/))

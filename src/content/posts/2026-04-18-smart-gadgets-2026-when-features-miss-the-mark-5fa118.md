@@ -1,16 +1,17 @@
 ---
 title: "Smart Gadgets 2026: When Features Miss the Mark"
 date: 2026-04-18T12:44:16.767Z
-modified_date: 2026-12-16T19:46:49.741Z
+modified_date: 2027-01-01T14:20:45.018Z
 tags: ["smart home","gaming laptop","portable speakers","camera accessories"]
 hero_image: "/hero/2026-04-18-smart-gadgets-2026-when-features-miss-the-mark-5fa118.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "smart home"
 description: "Examining 2026's smart home locks, a GPU-less laptop, a flexible camera rig, and portable speakers that deliver on promise."
-sources_count: 25
+sources_count: 26
 author: "david-okafor"
 ---
+
 
 
 
@@ -50,6 +51,7 @@ These product categories reveal a pattern. Manufacturers chase feature different
 
 ## Updates
 
+- **2027-01-01** — Best Humidifier for Home, Travel & More (2026) ([source](https://www.wired.com/story/best-humidifiers/))
 - **2026-12-16** — 5 Costco electronics with deep discounts for December 2026 ([source](https://www.engadget.com/2347523/costco-electronics-deep-discounts-december-2026/))
 - **2026-12-13** — I Tried Google’s Nano Banana 3—and AI’s Editing Era Is Officially Here ([source](https://www.wired.com/story/i-tried-google-nano-banana-3-and-ai-editing-era-is-officially-here/))
 - **2026-11-20** — Visa, Mastercard and JPMorgan Customer Data Leaked by Hackers ([source](https://www.wsj.com/finance/banking/visa-mastercard-and-jpmorgan-customer-data-leaked-by-hackers-3b5a0f87))
