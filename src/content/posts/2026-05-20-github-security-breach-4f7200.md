@@ -1,16 +1,17 @@
 ---
 title: "GitHub Security Breach"
 date: 2026-05-20T07:55:03.998Z
-modified_date: 2026-12-09T14:11:09.987Z
+modified_date: 2027-01-01T21:56:21.977Z
 tags: ["GitHub","Security Breach","Tech Industry"]
 hero_image: "/hero/2026-05-20-github-security-breach-4f7200.jpg"
 hero_image_credit_name: "Christina Morillo"
 hero_image_credit_url: "https://www.pexels.com/@divinetechygirl"
 visual_keyword: "GitHub"
 description: "GitHub investigates unauthorized access to internal repositories"
-sources_count: 12
+sources_count: 13
 author: "ryan-tanaka"
 ---
+
 
 
 
@@ -65,6 +66,7 @@ The security incident at GitHub serves as a reminder of the importance of robust
 
 ## Updates
 
+- **2027-01-01** — Anthropic says it ‘unintentionally’ sent chat and location data to a third party ([source](https://www.theverge.com/ai-artificial-intelligence/1063985/anthropic-claude-chat-location-data-sift))
 - **2026-12-09** — Nothing Ear (note) and Essential pair high-quality earbuds with an AI pin-like device, starts at $199 ([source](https://9to5google.com/2026/12/08/nothing-ear-note-and-essential-pair-high-quality-earbuds-with-an-ai-pin-like-device-starts-at-199/))
 - **2026-10-16** — Replit is no longer working with Anthropic, CEO says ([source](https://techcrunch.com/2026/10/16/replit-is-no-longer-working-with-anthropic-ceo-says/))
 - **2026-10-12** — Beats is collaborating with Pokémon for a Pikachu-themed Pill speaker ([source](https://www.engadget.com/2284137/beats-is-collaborating-with-pokmon-for-a-pikachu-themed-pill-speaker/))

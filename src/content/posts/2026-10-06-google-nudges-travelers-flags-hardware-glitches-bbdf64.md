@@ -1,18 +1,20 @@
 ---
 title: "Google nudges travelers, flags hardware glitches"
 date: 2026-10-06T08:31:05.282Z
+modified_date: 2027-01-01T21:56:12.139Z
 tags: ["google","travel","hardware","wearables","technews"]
 hero_image: "/hero/2026-10-06-google-nudges-travelers-flags-hardware-glitches-bbdf64.jpg"
 hero_image_credit_name: "Donald Tong"
 hero_image_credit_url: "https://www.pexels.com/@donaldtong94"
 visual_keyword: "flight price calendar with smartwatch overlay"
 description: "Google Flights shares booking timing tips, Intel‑based Googlebooks face app issues, and Pixel Watch 5 gets its first Prime Day discount."
-sources_count: 5
-author: "ryan-tanaka"
+sources_count: 6
 audio_path: "/audio/2026-10-06-google-nudges-travelers-flags-hardware-glitches-bbdf64.mp3"
 audio_bytes: 555930
+author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 Google is simultaneously nudging travelers, flagging hardware hiccups, and slashing smartwatch prices.
 
@@ -49,3 +51,7 @@ The three announcements reveal a pattern: Google is leveraging data, hardware, a
 The Pixel Watch 5 discount shows that Google is not shy about price experimentation when market conditions demand it. Observers should track whether future Prime Day promotions expand to other devices such as the Pixel Tablet or Nest Hub.
 
 Next month, Google is slated to release an updated version of Google Flights with AI‑driven price predictions. If that tool proves accurate, it could reinforce the company’s role as a travel‑booking authority and drive more traffic to its ad‑supported services. Watching the adoption rate of the AI feature will indicate whether Google can turn advisory content into a revenue engine.
+
+## Updates
+
+- **2027-01-01** — Google raises Pixel 11 prices by up to $350 ([source](https://www.theverge.com/tech/1063999/google-pixel-11-price-hike))
