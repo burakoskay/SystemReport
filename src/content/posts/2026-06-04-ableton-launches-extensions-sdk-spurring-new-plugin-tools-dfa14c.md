@@ -1,19 +1,20 @@
 ---
 title: "Ableton launches Extensions SDK, spurring new plugin tools"
 date: 2026-06-04T10:09:19.477Z
-modified_date: 2026-11-26T01:30:14.092Z
+modified_date: 2027-01-01T04:58:04.276Z
 tags: ["ableton","plugins","music-production","ai-music","open-source"]
 hero_image: "/hero/2026-06-04-ableton-launches-extensions-sdk-spurring-new-plugin-tools-dfa14c.jpg"
 hero_image_credit_name: "Brett Sayles"
 hero_image_credit_url: "https://www.pexels.com/@brett-sayles"
 visual_keyword: "musician using laptop with audio software and plugin icons"
 description: "Ableton's new Extensions SDK opens Live to custom UI panels, prompting community tools like Presync and The Infinite Crate to accelerate music‑production workflows."
-sources_count: 4
+sources_count: 5
 audio_path: "/audio/2026-06-04-ableton-launches-extensions-sdk-spurring-new-plugin-tools-dfa14c.mp3"
 audio_bytes: 564707
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 Ableton released an Extensions SDK that lets developers embed custom UI panels directly into Live. The move promises tighter integration between the DAW and third‑party tools, a shift that could reshape how producers assemble their workflows.
@@ -46,4 +47,5 @@ Developers, producers, and power users should keep an eye on Ableton’s develop
 
 ## Updates
 
+- **2027-01-01** — Ask HN: Good alternatives to Claude? ([source](https://news.ycombinator.com/item?id=51139409))
 - **2026-11-26** — The New York Times warns photographers not to update Photoshop over AI features ([source](https://www.theverge.com/ai-artificial-intelligence/1041227/the-new-york-times-warns-photographers-not-to-update-photoshop-over-ai-features))
