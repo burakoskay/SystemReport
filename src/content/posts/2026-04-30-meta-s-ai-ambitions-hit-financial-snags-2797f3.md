@@ -1,19 +1,20 @@
 ---
 title: "Meta's AI Ambitions Hit Financial Snags"
 date: 2026-04-30T06:33:49.140Z
-modified_date: 2026-12-28T20:36:53.944Z
+modified_date: 2027-01-02T02:23:44.561Z
 tags: ["Meta","AI","Reality Labs"]
 hero_image: "/hero/2026-04-30-meta-s-ai-ambitions-hit-financial-snags-2797f3.jpg"
 hero_image_credit_name: "Matheus Bertelli"
 hero_image_credit_url: "https://www.pexels.com/@bertellifotografia"
 visual_keyword: "Meta AI"
 description: "Meta's Reality Labs losses mount as AI investments increase spending."
-sources_count: 13
+sources_count: 14
 audio_path: "/audio/2026-04-30-meta-s-ai-ambitions-hit-financial-snags-2797f3.mp3"
 audio_bytes: 598771
 author: "maya-chen"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -75,6 +76,7 @@ As the AI landscape continues to evolve, it will be interesting to see how Meta'
 
 ## Updates
 
+- **2027-01-02** — Ask HN: What tools are you using to avoid AI lock in? ([source](https://news.ycombinator.com/item?id=51147014))
 - **2026-12-28** — Wyze ‘Muscle Scale’ helps GLP-1 users track muscle vs fat loss for $120 ([source](https://9to5google.com/2026/12/28/wyze-muscle-scale-glp-1-users/))
 - **2026-12-22** — House votes in favor of bill banning prediction market bets on deaths and wars ([source](https://www.engadget.com/2353629/house-votes-in-favor-of-death-bets-act/))
 - **2026-10-17** — Meta removes language that raised scraping and AI training concerns ([source](https://techcrunch.com/2026/10/17/meta-removes-language-that-raised-scraping-and-ai-training-concerns/))
