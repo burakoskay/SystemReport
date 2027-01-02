@@ -1,19 +1,20 @@
 ---
 title: "Moto Tag 2 Hits Shelves with UWB and Longer Battery Life"
 date: 2026-05-12T14:37:14.186Z
-modified_date: 2026-12-30T18:57:28.798Z
+modified_date: 2027-01-02T17:48:31.484Z
 tags: ["Motorola","Moto Tag 2","UWB","Android Find Hub"]
 hero_image: "/hero/2026-05-12-moto-tag-2-hits-shelves-with-uwb-and-longer-battery-life-5f77f4.jpg"
 hero_image_credit_name: "Karl Gerber"
 hero_image_credit_url: "https://www.pexels.com/@grunzibaer"
 visual_keyword: "Moto Tag 2"
 description: "Motorola's Moto Tag 2 is now available with UWB support in Android Find Hub and improved battery life. The device helps users locate their belongings."
-sources_count: 15
+sources_count: 16
 audio_path: "/audio/2026-05-12-moto-tag-2-hits-shelves-with-uwb-and-longer-battery-life-5f77f4.mp3"
 audio_bytes: 617579
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -90,6 +91,7 @@ The Moto Tag 2's impact on the market will also be worth watching. The device's 
 
 ## Updates
 
+- **2027-01-02** — How much does it cost to replace your Kindle's battery? ([source](https://www.engadget.com/2357726/kindle-battery-replacement-cost/))
 - **2026-12-30** — The year AI hacked it all ([source](https://www.theverge.com/ai-artificial-intelligence/1061417/ai-security-hugging-face-openai-anthropic))
 - **2026-12-22** — Why the difference between Ethernet cable types and categories matter ([source](https://www.engadget.com/2347333/ethernet-cable-type-vs-categories-differences-explained/))
 - **2026-11-26** — Android app developers will soon have to share their address publicly ([source](https://www.theverge.com/tech/1043228/android-play-store-google-developer-address-eu))

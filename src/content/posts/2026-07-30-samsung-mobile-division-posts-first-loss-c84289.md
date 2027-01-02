@@ -1,19 +1,20 @@
 ---
 title: "Samsung Mobile Division Posts First Loss"
 date: 2026-07-30T08:15:34.667Z
-modified_date: 2026-11-18T18:38:34.931Z
+modified_date: 2027-01-02T17:49:20.183Z
 tags: ["Samsung","Memory Prices","Smartphone Market"]
 hero_image: "/hero/2026-07-30-samsung-mobile-division-posts-first-loss-c84289.jpg"
 hero_image_credit_name: "Andrey Matveev"
 hero_image_credit_url: "https://www.pexels.com/@zeleboba"
 visual_keyword: "Samsung Smartphone"
 description: "Samsung's smartphone arm records its first quarterly loss"
-sources_count: 8
+sources_count: 9
 audio_path: "/audio/2026-07-30-samsung-mobile-division-posts-first-loss-c84289.mp3"
 audio_bytes: 594382
 author: "ryan-tanaka"
 audio_mime: "audio/mpeg"
 ---
+
 
 
 
@@ -41,6 +42,7 @@ The future of the memory market is uncertain, with many factors influencing pric
 
 ## Updates
 
+- **2027-01-02** — iPhone Air 2 is launching this spring, here’s why it has more to prove than ever ([source](https://9to5mac.com/2027/01/02/iphone-air-2-has-a-lot-to-prove-heres-why/))
 - **2026-11-18** — iOS 27.3 adds Siri AI usage limits, here’s what counts toward your limit ([source](https://9to5mac.com/2026/11/18/ios-27-3-adds-siri-ai-usage-limits-heres-what-counts-toward-your-limit/))
 - **2026-10-10** — What's the difference between RAM and ROM memory? ([source](https://www.engadget.com/2278535/ram-vs-rom-difference-between-memory-types/))
 - **2026-09-25** — Why is the liver so weirdly regenerative? ([source](https://dynomight.substack.com/p/liver))

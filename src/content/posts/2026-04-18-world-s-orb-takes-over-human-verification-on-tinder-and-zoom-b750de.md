@@ -1,16 +1,17 @@
 ---
 title: "World's Orb Takes Over Human Verification on Tinder and Zoom"
 date: 2026-04-18T12:43:46.183Z
-modified_date: 2026-12-26T18:36:44.740Z
+modified_date: 2027-01-02T17:48:41.271Z
 tags: ["sam altman","human verification","tinder","zoom","ai safety"]
 hero_image: "/hero/2026-04-18-world-s-orb-takes-over-human-verification-on-tinder-and-zoom-b750de.png"
 hero_image_credit_name: "System Report (Flux Schnell)"
 hero_image_credit_url: "https://developers.cloudflare.com/workers-ai/models/flux-1-schnell/"
 visual_keyword: "digital orb scanning a face in a video call badge"
 description: "Sam Altman's World expands its Orb-based human ID to Tinder and Zoom, sparking privacy debates and new friction for AI‑generated imposters."
-sources_count: 23
+sources_count: 24
 author: "maya-chen"
 ---
+
 
 
 
@@ -70,6 +71,7 @@ The coming months will reveal whether the Orb becomes a ubiquitous gatekeeper or
 
 ## Updates
 
+- **2027-01-02** — The snowflake icon on your CarPlay screen doesn't mean what you might think ([source](https://www.engadget.com/2357697/carplay-snowflake-icon-meaning/))
 - **2026-12-26** — Using ChatGPT in CarPlay is great, but there are some limitations ([source](https://www.engadget.com/2352575/using-chatgpt-in-carplay-great-but-limited/))
 - **2026-11-13** — The unfolding Jensen Huang scandal: a timeline ([source](https://techcrunch.com/2026/11/13/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/))
 - **2026-11-12** — The unfolding Jensen Huang scandal: a timeline ([source](https://techcrunch.com/2026/11/12/nvidia-ceo-jensen-huangs-affair-with-alleged-chinese-spy-a-timeline/))
